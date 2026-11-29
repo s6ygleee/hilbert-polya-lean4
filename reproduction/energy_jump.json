@@ -1,0 +1,31 @@
+{
+ "zeros": [
+  14.134725141734695,
+  21.022039638771556,
+  25.01085758014569
+ ],
+ "rows": [
+  {
+   "sigma": 0.1,
+   "int near gamma_1 / 2pi": 0.8762149312427802,
+   "int near gamma_2 / 2pi": 0.8786646775259468,
+   "int near gamma_3 / 2pi": 0.879538934028187,
+   "int over a gap / 2pi": 0.03769486386427626
+  },
+  {
+   "sigma": 0.03,
+   "int near gamma_1 / 2pi": 0.9624128507890741,
+   "int near gamma_2 / 2pi": 0.9631481482879589,
+   "int near gamma_3 / 2pi": 0.9634105073335807,
+   "int over a gap / 2pi": 0.011325364440687208
+  },
+  {
+   "sigma": 0.01,
+   "int near gamma_1 / 2pi": 0.9874574028698284,
+   "int near gamma_2 / 2pi": 0.9877025129915352,
+   "int near gamma_3 / 2pi": 0.987789968413354,
+   "int over a gap / 2pi": 0.003775618195162892
+  }
+ ],
+ "limit": "2 pi m_gamma near each zero on the line, 0 in the gaps"
+}

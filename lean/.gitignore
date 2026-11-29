@@ -1,0 +1,10 @@
+/.lake/
+/build/
+/report/generated/
+/tools/_nanoda/
+/tools/_lean4export/
+/tools/_con-leche/
+/tools/_lean4lean/
+*.olean
+*.ilean
+*.trace

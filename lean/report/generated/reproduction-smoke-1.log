@@ -1,0 +1,12 @@
+{
+  "tail_fit_gamma_ge_75": {
+    "power_slope": -0.24841433120489181,
+    "log_intercept": -1.50942666717364,
+    "sample_count": 9
+  },
+  "gamma_ge_100": {
+    "max_ratio_per_unit_v": 0.11943560342901437,
+    "max_ratio_for_v_0.1": 0.011943560342901437,
+    "sample_count": 8
+  }
+}

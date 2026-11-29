@@ -1,0 +1,43 @@
+{
+  "run": 1069,
+  "status": "INCONCLUSIVE_UNPIVOTED_LDL_REQUIRES_RISK_SUBSPACE",
+  "precision_bits": 1536,
+  "tail_start": 400,
+  "elapsed_seconds": 43.29879069328308,
+  "checks": {
+    "arithmetic_entire_and_projection_finite": true,
+    "all_twelve_cell_cross_terms_present": true,
+    "combined_tail_gram_finite": true,
+    "effective_positive_after_combined_tail": false
+  },
+  "after_tail_pivot_diagnostic": "LDL inconclusive at pivot 23: [+/- 0.0208]",
+  "representation": "exact potential digamma Gram + exact affine arithmetic Gram + cellwise Jacobi potential/arithmetic cross",
+  "scope": {
+    "all_potential_arithmetic_cross_terms_preserved": true,
+    "Gamma_tail_zero": true,
+    "polar_tail_added": false,
+    "RH_proved": false
+  },
+  "hashes": {
+    "arithmetic_gram": "f7940d5cc8fe9bfa8c517a0156116fb0b95880d985503f5cefddeedc1d36d92f",
+    "arithmetic_projection": "5801791100bcbe4724d8da605abaa58c0ab4a65094a30ef37178f32fe9d3f9a3",
+    "potential_tail": "d2e740a064b8fd605e57d4351890e864bcb9f30b3dfc54d0de88823b1a1f2fd4",
+    "residual_tail": "a9503632049cab373027f72a82212df8ab408e10d82e532cd6a15d72e0c4513f",
+    "effective_after": "fc4c69061e9a4e0310438bde7fc3afd2df07d0de9b66f1929e57906be2d71d1c",
+    "cells": {
+      "0": "9c5c775bbb0f729006200920a19d012cd64d95598b99c5bfbea122d47c437675",
+      "1": "b3e5f339dd0e2a171e7260d6192f58eaa7d895832b44783571e4f5c3e4d9907b",
+      "2": "79cdfab568d2ac00a33261ca84a712a528318599d1684981e5f7e772b30ed82b",
+      "3": "1f553c46d6bcdf79a52cc7f35ab67aefaa1da640a73413d234e4aca269292acb",
+      "4": "ead43f781d0dbf84f3d3a509b463b94b820bf784ea2b6366f73b4356e862d8fd",
+      "5": "0045d6a6c6c7f4c0053937beac576b55484cbc7524bf565d5c4876506da8c146",
+      "6": "a45ea6a6f75f0a49660a07f32f3e6887889d9a53704feba1c7f9d7f57f63b0ac",
+      "7": "a915a7ae04177a652436b09447babdf53f3b0fa8048763ddf8c727a5972da1df",
+      "8": "a4bff7a4afbdbd918c0d94784232d96766df96e52a62c31d82345e1ad23f7bf6",
+      "9": "3a962de573a79987dc4bb050e12a13a2c8947934ed61b78e9c1499798795a13a",
+      "10": "b3e5f339dd0e2a171e7260d6192f58eaa7d895832b44783571e4f5c3e4d9907b",
+      "11": "9c5c775bbb0f729006200920a19d012cd64d95598b99c5bfbea122d47c437675"
+    }
+  },
+  "payload_sha256": "6e2a906741674a78e8d1659ff0e866058987e7e3198fde38fe3dd2ca7d6d0246"
+}

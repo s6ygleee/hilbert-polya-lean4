@@ -1,0 +1,24 @@
+{
+  "status": "blocked",
+  "failed_stage": "comparator",
+  "strict_verify_exit_code": 1,
+  "strict_verify_mode": "full (not local preflight)",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "reason": "The full strict run passed the build, source/scope/mapping/inventory/reproduction/axiom audits, Lean kernel replay, and formalization report, then stopped at comparator. Independent checks cannot execute on this Windows host because both commands require bwrap Linux namespaces.",
+  "required_checkers": ["nanoda", "con-leche", "lean4lean"],
+  "checker_status": "not_executed",
+  "commands": {
+    "comparator": {
+      "command": "lake comparator --config comparator.json --paranoid --json",
+      "strict_exit_code": 2,
+      "output": "lake comparator sandboxes the code it checks with bwrap, which needs Linux namespaces.",
+      "checker_receipt": false
+    },
+    "paranoid_check": {
+      "command": "lake check --paranoid --json",
+      "manual_exit_code": 1,
+      "output": "lake check sandboxes the code it checks with bwrap, which needs Linux namespaces.",
+      "checker_receipt": false
+    }
+  }
+}

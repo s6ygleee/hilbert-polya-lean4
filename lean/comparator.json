@@ -1,0 +1,32 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "IntegratedPaper.indicator_le_quadratic",
+    "IntegratedPaper.codim_constant",
+    "IntegratedPaper.residual_nonnegative",
+    "IntegratedPaper.positive_short",
+    "IntegratedPaper.cofinal_nonnegative",
+    "IntegratedPaper.width_double_exponential",
+    "IntegratedPaper.wave_shape_lower_bound",
+    "IntegratedPaper.scale_free_exp_iff",
+    "IntegratedPaper.critical_line_of_selfAdjoint_HP_candidate",
+    "IntegratedPaper.no_uniform_gap_of_exact_transfer",
+    "IntegratedPaper.resonance_sign_identity",
+    "IntegratedPaper.jump_weightedGram_nonnegative",
+    "IntegratedPaper.continuous_clock_eq_log",
+    "IntegratedPaper.shearFreePairs_card",
+    "IntegratedPaper.fifthPower_lower_bound_incompatible_with_riemann_scale",
+    "IntegratedPaper.counting_growth_conflicts_with_finite_normalized_limit",
+    "IntegratedPaper.oscillator_counting_exponent_ge_five",
+    "IntegratedPaper.rotor_counting_exponent_ge_five",
+    "IntegratedPaper.oscillator_counting_growth_conflicts_with_finite_normalized_limit",
+    "IntegratedPaper.rotor_counting_growth_conflicts_with_finite_normalized_limit",
+    "IntegratedPaper.affine_counting_growth_conflicts_with_finite_normalized_limit"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

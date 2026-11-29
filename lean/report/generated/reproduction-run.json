@@ -1,0 +1,19 @@
+{
+  "profile": "smoke",
+  "commands": [
+    {
+      "command": [
+        "python",
+        "vacuum_well_diagnostic.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "command": [
+        "python",
+        "string_density_fit.py"
+      ],
+      "exit_code": 0
+    }
+  ]
+}

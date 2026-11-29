@@ -1,0 +1,102 @@
+{
+ "s1": 1.314,
+ "s2": 1.0,
+ "s3 (Whittaker term e^{rho/2})": -0.828,
+ "levels": 60,
+ "rows": [
+  {
+   "n": 0,
+   "k_n": 1.474428,
+   "Phi(k_n)/pi - 1/2 (should be n)": -1.8643,
+   "t_n=12k_n": 17.6931,
+   "N0(t_n) (Riemann smooth count)": 0.9744,
+   "n+1 - N0(t_n)": 0.0256
+  },
+  {
+   "n": 6,
+   "k_n": 3.528575,
+   "Phi(k_n)/pi - 1/2 (should be n)": 1.44583,
+   "t_n=12k_n": 42.3429,
+   "N0(t_n) (Riemann smooth count)": 6.9936,
+   "n+1 - N0(t_n)": 0.0064
+  },
+  {
+   "n": 12,
+   "k_n": 5.029114,
+   "Phi(k_n)/pi - 1/2 (should be n)": 5.46825,
+   "t_n=12k_n": 60.3494,
+   "N0(t_n) (Riemann smooth count)": 12.999,
+   "n+1 - N0(t_n)": 0.001
+  },
+  {
+   "n": 18,
+   "k_n": 6.347631,
+   "Phi(k_n)/pi - 1/2 (should be n)": 9.72648,
+   "t_n=12k_n": 76.1716,
+   "N0(t_n) (Riemann smooth count)": 19.0004,
+   "n+1 - N0(t_n)": -0.0004
+  },
+  {
+   "n": 24,
+   "k_n": 7.562848,
+   "Phi(k_n)/pi - 1/2 (should be n)": 14.11975,
+   "t_n=12k_n": 90.7542,
+   "N0(t_n) (Riemann smooth count)": 25.0004,
+   "n+1 - N0(t_n)": -0.0004
+  },
+  {
+   "n": 30,
+   "k_n": 8.708311,
+   "Phi(k_n)/pi - 1/2 (should be n)": 18.60463,
+   "t_n=12k_n": 104.4997,
+   "N0(t_n) (Riemann smooth count)": 31.0,
+   "n+1 - N0(t_n)": -0.0
+  },
+  {
+   "n": 36,
+   "k_n": 9.802198,
+   "Phi(k_n)/pi - 1/2 (should be n)": 23.15738,
+   "t_n=12k_n": 117.6264,
+   "N0(t_n) (Riemann smooth count)": 36.9994,
+   "n+1 - N0(t_n)": 0.0006
+  },
+  {
+   "n": 42,
+   "k_n": 10.855737,
+   "Phi(k_n)/pi - 1/2 (should be n)": 27.76332,
+   "t_n=12k_n": 130.2688,
+   "N0(t_n) (Riemann smooth count)": 42.9986,
+   "n+1 - N0(t_n)": 0.0014
+  },
+  {
+   "n": 48,
+   "k_n": 11.876474,
+   "Phi(k_n)/pi - 1/2 (should be n)": 32.41253,
+   "t_n=12k_n": 142.5177,
+   "N0(t_n) (Riemann smooth count)": 48.9977,
+   "n+1 - N0(t_n)": 0.0023
+  },
+  {
+   "n": 54,
+   "k_n": 12.869781,
+   "Phi(k_n)/pi - 1/2 (should be n)": 37.09795,
+   "t_n=12k_n": 154.4374,
+   "N0(t_n) (Riemann smooth count)": 54.9968,
+   "n+1 - N0(t_n)": 0.0032
+  },
+  {
+   "n": 59,
+   "k_n": 13.679496,
+   "Phi(k_n)/pi - 1/2 (should be n)": 41.0263,
+   "t_n=12k_n": 164.154,
+   "N0(t_n) (Riemann smooth count)": 59.9961,
+   "n+1 - N0(t_n)": 0.0039
+  }
+ ],
+ "max |Phi/pi - 1/2 - n| (exact two-wall phase vs numerics), upper levels": 17.973699588859034,
+ "n+1-N0(12k_n): linear fit in t (slope, intercept), upper levels": [
+  5.707265735132906e-05,
+  -0.005808355182088053
+ ],
+ "std after linear fit": 0.00025076592193066084
+}

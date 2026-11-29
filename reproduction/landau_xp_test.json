@@ -1,0 +1,143 @@
+{
+ "T1 outer cutoff (finite node area)": [
+  {
+   "N": 200,
+   "E": 1.0,
+   "count": 2,
+   "semiclassical": 2.23,
+   "local density dN/dE ~ log(R^2/E)/pi": 1.907
+  },
+  {
+   "N": 200,
+   "E": 5.0,
+   "count": 8,
+   "semiclassical": 8.57,
+   "local density dN/dE ~ log(R^2/E)/pi": 1.395
+  },
+  {
+   "N": 200,
+   "E": 20.0,
+   "count": 26,
+   "semiclassical": 25.43,
+   "local density dN/dE ~ log(R^2/E)/pi": 0.954
+  },
+  {
+   "N": 400,
+   "E": 1.0,
+   "count": 2,
+   "semiclassical": 2.45,
+   "local density dN/dE ~ log(R^2/E)/pi": 2.128
+  },
+  {
+   "N": 400,
+   "E": 5.0,
+   "count": 10,
+   "semiclassical": 9.67,
+   "local density dN/dE ~ log(R^2/E)/pi": 1.615
+  },
+  {
+   "N": 400,
+   "E": 20.0,
+   "count": 30,
+   "semiclassical": 29.85,
+   "local density dN/dE ~ log(R^2/E)/pi": 1.174
+  },
+  {
+   "N": 800,
+   "E": 1.0,
+   "count": 2,
+   "semiclassical": 2.67,
+   "local density dN/dE ~ log(R^2/E)/pi": 2.348
+  },
+  {
+   "N": 800,
+   "E": 5.0,
+   "count": 11,
+   "semiclassical": 10.77,
+   "local density dN/dE ~ log(R^2/E)/pi": 1.836
+  },
+  {
+   "N": 800,
+   "E": 20.0,
+   "count": 34,
+   "semiclassical": 34.26,
+   "local density dN/dE ~ log(R^2/E)/pi": 1.395
+  }
+ ],
+ "T2 inner cutoff vs zero count": [
+  {
+   "E": 20.0,
+   "zeros <= E": 1,
+   "N_BK (inner cutoff)": 1.502,
+   "smooth Riemann-von Mangoldt": 1.377
+  },
+  {
+   "E": 40.0,
+   "zeros <= E": 6,
+   "N_BK (inner cutoff)": 6.418,
+   "smooth Riemann-von Mangoldt": 6.293
+  },
+  {
+   "E": 60.0,
+   "zeros <= E": 13,
+   "N_BK (inner cutoff)": 12.998,
+   "smooth Riemann-von Mangoldt": 12.873
+  },
+  {
+   "E": 80.0,
+   "zeros <= E": 21,
+   "N_BK (inner cutoff)": 20.661,
+   "smooth Riemann-von Mangoldt": 20.536
+  },
+  {
+   "E": 100.0,
+   "zeros <= E": 29,
+   "N_BK (inner cutoff)": 29.127,
+   "smooth Riemann-von Mangoldt": 29.002
+  }
+ ],
+ "T3 orbit amplitudes": [
+  {
+   "n": 2,
+   "Gutzwiller sqrt(n)/(n-1)": 1.41421,
+   "explicit formula 1/sqrt(n)": 0.70711,
+   "ratio": 2.0
+  },
+  {
+   "n": 3,
+   "Gutzwiller sqrt(n)/(n-1)": 0.86603,
+   "explicit formula 1/sqrt(n)": 0.57735,
+   "ratio": 1.5
+  },
+  {
+   "n": 4,
+   "Gutzwiller sqrt(n)/(n-1)": 0.66667,
+   "explicit formula 1/sqrt(n)": 0.5,
+   "ratio": 1.33333
+  },
+  {
+   "n": 5,
+   "Gutzwiller sqrt(n)/(n-1)": 0.55902,
+   "explicit formula 1/sqrt(n)": 0.44721,
+   "ratio": 1.25
+  },
+  {
+   "n": 7,
+   "Gutzwiller sqrt(n)/(n-1)": 0.44096,
+   "explicit formula 1/sqrt(n)": 0.37796,
+   "ratio": 1.16667
+  },
+  {
+   "n": 11,
+   "Gutzwiller sqrt(n)/(n-1)": 0.33166,
+   "explicit formula 1/sqrt(n)": 0.30151,
+   "ratio": 1.1
+  },
+  {
+   "n": 101,
+   "Gutzwiller sqrt(n)/(n-1)": 0.1005,
+   "explicit formula 1/sqrt(n)": 0.0995,
+   "ratio": 1.01
+  }
+ ]
+}

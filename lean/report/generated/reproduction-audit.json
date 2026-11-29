@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "manifest_sha256": "88f15df4cbc6a80978896f07a08298b238292d0ffa93fdac16613830e5f4a8c9",
+  "scripts": [
+    {
+      "path": "R1_analytic.py",
+      "class": "certified-computation",
+      "sha256": "d625c3f71c7c99512d04d64ed64159049a9b6abab63d030bd326593239775b99"
+    },
+    {
+      "path": "R1_arb.py",
+      "class": "certified-computation",
+      "sha256": "9086391521c00b867af21d722e46696510f8690c06be8c61425024b295777564"
+    },
+    {
+      "path": "absorption_check.py",
+      "class": "numerical-reproduction",
+      "sha256": "c3fa324cbb128e0e604fa33cf33dbe0ad439b2a4f76462b7940f3eebc7d44915"
+    },
+    {
+      "path": "archimedean_kernel.py",
+      "class": "numerical-reproduction",
+      "sha256": "203dad265f9424c35f0e1cc6cbd43ef6c95d454bff33f3825559696ba0f0deb1"
+    },
+    {
+      "path": "artin_check.py",
+      "class": "finite-check",
+      "sha256": "2f26b8de11c0fbb2a196b01d98a07e7d5a96a68ae45159e05d7784b388e17e72"
+    },
+    {
+      "path": "beta_and_wall.py",
+      "class": "numerical-reproduction",
+      "sha256": "c650cf911712a7e858ef2f8dd8131c42a2d1c117021a5625a9594f753d025ade"
+    },
+    {
+      "path": "breathing_sqrt_test.py",
+      "class": "exploratory-simulation",
+      "sha256": "efb1f84df74ab3b51c02ac3f72cac822f00a0e519298e6d68c728e2ab5b5372d"
+    },
+    {
+      "path": "casimir_check.py",
+      "class": "numerical-reproduction",
+      "sha256": "a18b2535f83335a8576144d9f118b57c526431fbab170e7f1c45fb7dbc5e793d"
+    },
+    {
+      "path": "contact_neighbours.py",
+      "class": "numerical-reproduction",
+      "sha256": "16df775b2ccf110485472a226ff44b61e8959ac107bc2104126877c71b3f7131"
+    },
+    {
+      "path": "contact_offstrip.py",
+      "class": "numerical-reproduction",
+      "sha256": "1984e3909178ec68faa88afa0d61c64f628930866a7fa4f41051b5eda0cb994a"
+    },
+    {
+      "path": "counting_check.py",
+      "class": "numerical-reproduction",
+      "sha256": "47b3822978afc48cd76a4351645fba6066b398bcec02a595a8bb6420b48e6d29"
+    },
+    {
+      "path": "energy_jump.py",
+      "class": "numerical-reproduction",
+      "sha256": "2127a1582aaff41855cd6c0b353d232918a0a7042c90f98b8238cf08b11ecabd"
+    },
+    {
+      "path": "epstein_check.py",
+      "class": "numerical-reproduction",
+      "sha256": "5a9bf0f6fa36f2495671f397c6cf9415af3bd3b50aae9cea436187e54ba3b610"
+    },
+    {
+      "path": "epstein_vacuum.py",
+      "class": "numerical-reproduction",
+      "sha256": "155503a58745c512bf131251a5f905b9886dc6883f67037eb90912d78673d960"
+    },
+    {
+      "path": "hexagonal_vacuum.py",
+      "class": "finite-check",
+      "sha256": "1e60f8694cfdd857ffca6dcebe5b0e87ee0632dd54dbfd4ae16cdcc9426925b2"
+    },
+    {
+      "path": "hole_sampling.py",
+      "class": "numerical-reproduction",
+      "sha256": "8f17ae98eda966b221442a743f351de208298e8df54cc539d5f1950ab8070b2c"
+    },
+    {
+      "path": "hopf_lift.py",
+      "class": "finite-check",
+      "sha256": "acdc7cc215a84e865cb742a9761115a119864ce91757dded5846a98b327e2832"
+    },
+    {
+      "path": "inverted_oscillator.py",
+      "class": "numerical-reproduction",
+      "sha256": "6f7bcb6c49b92aa9bd2506a77afc9ad3bbe88cebeab7dc8c6055cc37e29b8fe4"
+    },
+    {
+      "path": "landau_xp_test.py",
+      "class": "exploratory-simulation",
+      "sha256": "b82c90e98822167d13490d7e09be977a496df93fdccfd0114c79d4ee914e9682"
+    },
+    {
+      "path": "lemniscate_mirror.py",
+      "class": "finite-check",
+      "sha256": "fdefdf942656af463b3a9f405ee098534e9de662c6b9aa84c104826f1f59e953"
+    },
+    {
+      "path": "marking_check.py",
+      "class": "finite-check",
+      "sha256": "8b04afbabb42946cc0d709fb07d8ada3a1b3d1eeef262c895d663022c6f3fc9b"
+    },
+    {
+      "path": "orbit_check.py",
+      "class": "finite-check",
+      "sha256": "737d8bea1de732c1b2f0b0601eaf93caa42e7281484d6d5df120d23ab83feade"
+    },
+    {
+      "path": "qw_fast.py",
+      "class": "library",
+      "sha256": "d837693aa8765b099d5531d4cbee551edc5adbb6f9ed45b2c362ff1170dd673e"
+    },
+    {
+      "path": "resonant_head/certify_resonant_measure.py",
+      "class": "certified-computation",
+      "sha256": "77a3e1211c43e1dc399ded789c63340610d58abf7bb12a49dbdfc4656f0ea615"
+    },
+    {
+      "path": "resonant_head/certify_resonant_variance.py",
+      "class": "certified-computation",
+      "sha256": "38a3c25e0cd25eef7ca1ffba67ed913a0ddcc88efd37450df535ad2a26f4848e"
+    },
+    {
+      "path": "rotation_sectors.py",
+      "class": "finite-check",
+      "sha256": "a42de44d98e559255fb911ebc4debc4e34e88a0de19fe6a483bff682f9234994"
+    },
+    {
+      "path": "sampling_lower_bound.py",
+      "class": "numerical-reproduction",
+      "sha256": "69b3b6378ed7a00a3e0f68c4a7d5d0df62a311cc67135c792048ab1787f03c84"
+    },
+    {
+      "path": "scale_free.py",
+      "class": "finite-check",
+      "sha256": "5c9849dc35a2bc90222225d0b6acd9d8e72aa6608fdde20982da2baee30676b4"
+    },
+    {
+      "path": "shape_jump.py",
+      "class": "numerical-reproduction",
+      "sha256": "53ba6a96e03b4cfc9c6c0181d6c9764ca14da91fe89e609a1c8c3b295ad6973a"
+    },
+    {
+      "path": "shape_scattering_sim.py",
+      "class": "exploratory-simulation",
+      "sha256": "e9d7a9b191b98dbc280714d3fc5e7b2b922054edb75e43d3efdfa34787195dab"
+    },
+    {
+      "path": "shift_size.py",
+      "class": "numerical-reproduction",
+      "sha256": "3d823742cd5e0ea629887ddbfa0a5b082fb27311a601625405f8cfdcc70a25de"
+    },
+    {
+      "path": "sign_candidates.py",
+      "class": "finite-check",
+      "sha256": "2108527924caa1f7d834d4e79b0bf0ccc5b072adeeaee935c1c048cd23b5f01b"
+    },
+    {
+      "path": "split_check.py",
+      "class": "finite-check",
+      "sha256": "99a8132d313e90f7fba503eac3acfcf228c83a234b6a8eb0c1cbda2c8558a7bf"
+    },
+    {
+      "path": "string_candidates.py",
+      "class": "exploratory-simulation",
+      "sha256": "29e7329d2bc3ad6bdba444b04e72cc38f7cc427a8222738fa82b9108302d5be6"
+    },
+    {
+      "path": "string_density.py",
+      "class": "exploratory-simulation",
+      "sha256": "b0a7c3ebda7c2bb9aacdc27ee7b12e98baa02ad56adbd2f315a941691a3c059e"
+    },
+    {
+      "path": "string_density_fit.py",
+      "class": "exploratory-simulation",
+      "sha256": "8b8fa5fb593d59c8a91db30617a9957ad65071fcf899f43cac42c8243b7be725"
+    },
+    {
+      "path": "theta_check.py",
+      "class": "finite-check",
+      "sha256": "8925281c975f03b5e8356fd4b4d080cc96f1dc91366806782410d1b7ebf5e02f"
+    },
+    {
+      "path": "two_candidates.py",
+      "class": "numerical-reproduction",
+      "sha256": "2b8e380f9861782f88583efe3bb20f7d20f84b1f213a07b3ac2bf6da983c0622"
+    },
+    {
+      "path": "two_sided_rate.py",
+      "class": "numerical-reproduction",
+      "sha256": "428cbbd0340b56b2a155d347a9d54aac87be8c46a107125e78300e6517b3ea6a"
+    },
+    {
+      "path": "vacuum_well_diagnostic.py",
+      "class": "numerical-reproduction",
+      "sha256": "2789e281be42dc90169f5693390a54d50344253c4785514753a26184cd06de6d"
+    },
+    {
+      "path": "vacuum_well_shift.py",
+      "class": "numerical-reproduction",
+      "sha256": "1f1ab7907ad2ecb40165b3368641faa04ef511ef6de2268210d5146f0c0c8e30"
+    },
+    {
+      "path": "wall_near_miss.py",
+      "class": "numerical-reproduction",
+      "sha256": "26aa3470ffeb1e4b202de39508fb5e05ff785d9d97661612dba911a0f83b723f"
+    },
+    {
+      "path": "width_parameters.py",
+      "class": "numerical-reproduction",
+      "sha256": "d85283e26222fa181575cccb63ea61f372e83e9698c4c5a89508a34fc8222c7d"
+    },
+    {
+      "path": "window_christoffel.py",
+      "class": "exploratory-simulation",
+      "sha256": "a1a41088eda7d94aa9459df8c12408d39d62f8069237880813737034b39fdd32"
+    },
+    {
+      "path": "window_consistency.py",
+      "class": "exploratory-simulation",
+      "sha256": "9c2b07ff9d8abbb647074ab1f811054d6141c4e35d7bf9084048c667960545fa"
+    },
+    {
+      "path": "window_slope.py",
+      "class": "exploratory-simulation",
+      "sha256": "cb9597033d65084d74d341285a691088ecbe4fca01509a355c794910949dedc2"
+    },
+    {
+      "path": "window_width.py",
+      "class": "exploratory-simulation",
+      "sha256": "109243751b2b6a85f3362dda3197ccb3ee685c2be7cad8b2806fd210a1189cdd"
+    },
+    {
+      "path": "zeta_prime_threshold.py",
+      "class": "numerical-reproduction",
+      "sha256": "f4b4a16b868e517013d2f633fa165240e69a786fba86197db6ccb06c84e24e54"
+    }
+  ],
+  "declared_outputs": [
+    {
+      "path": "R1_check_grid.jsonl",
+      "sha256": "418b5d3953108e06fbddd48927cb80ea152c50bf96fbf79c7fa2270e4d22cc5d"
+    },
+    {
+      "path": "R1_derivation.md",
+      "sha256": "17d5e8539c61e6a3eeeb172a74b0bc5173562e8f0bf19b41049fc954816f0535"
+    },
+    {
+      "path": "breathing_sqrt_1.314_1.0_-0.828.json",
+      "sha256": "732f6a129bdce32764248de381080f4a1843a6269f2dd97bd5f617deb33e99ba"
+    },
+    {
+      "path": "breathing_sqrt_1.3204_1.0_0.0.json",
+      "sha256": "f99eab8aeb889c0a4faaf9dd519e3ff58d4f7437622b3d73739a569ca5d1f207"
+    },
+    {
+      "path": "contact_neighbours.json",
+      "sha256": "dfc0e8bce9dd650ef0a9347f9a8d31c6e0ffd2630d68491a02d4d4d18e065162"
+    },
+    {
+      "path": "contact_offstrip.json",
+      "sha256": "d070b472f3433a6aec9b71dd3f88e71951dc32df0d1722f4147bd09646c675cf"
+    },
+    {
+      "path": "energy_jump.json",
+      "sha256": "99e4c1e4007ac180b6703975ad5f8c771e66c3c6a08698b0bda609dafa4a1c0d"
+    },
+    {
+      "path": "epstein_vacuum.json",
+      "sha256": "cafae9d57c0392226801eb309bfb4ff2a82b81df608ff1b98e107df75296a599"
+    },
+    {
+      "path": "hexagonal_vacuum.json",
+      "sha256": "16bf61adce965816916ffbc2e2207ff784488fdb4d532e72cc1ed96a678f7a8f"
+    },
+    {
+      "path": "hole_sampling.json",
+      "sha256": "5c4f7402279244819b072873a286c496792dfb5b89360fda36b9f32713dab3c6"
+    },
+    {
+      "path": "hopf_lift.json",
+      "sha256": "be1a316e9e1d3165e36c478ea0f96a0255f2c6fe65996b4a4c97bd3859a2a462"
+    },
+    {
+      "path": "inverted_oscillator.json",
+      "sha256": "ba3ba801f33f89b944ca203bd27757b8edb848d55f233d73e6141881924b6b1f"
+    },
+    {
+      "path": "landau_xp_test.json",
+      "sha256": "420dc64701e6d8ca98518cc83cffa86446c3d5839a3f75b65890e59405f556a1"
+    },
+    {
+      "path": "lemniscate_mirror.json",
+      "sha256": "5d984a171336a22e3f075b270da6b8977cdc9680ba0220e1af69b7522c7f5077"
+    },
+    {
+      "path": "reach.json",
+      "sha256": "6723e05400450c2a5a624b4a75781f72b147803a4f0e16e6f3573cb7ed3df99c"
+    },
+    {
+      "path": "resonant_head/CERTIFICATE.json",
+      "sha256": "db10a3de4f14441cbf3394b15263d85dd6c0b9c624eaea0c62f35a1ae93202b7"
+    },
+    {
+      "path": "resonant_head/VARIANCE_CERTIFICATE.json",
+      "sha256": "54ab0f13f38f8a9b80da80cffdad96e06213ad83c14e4a5248c6d265a461360c"
+    },
+    {
+      "path": "rotation_sectors.json",
+      "sha256": "21569f6790437fb3ad2f641437b80bdeee7d7453b815d0d5ac687936e570aefe"
+    },
+    {
+      "path": "sampling_lower_bound.json",
+      "sha256": "ac69703e9fad2993bd255049647b5eb4c0391ca34f7239aa3718dc3c57f6588f"
+    },
+    {
+      "path": "shape_jump.json",
+      "sha256": "289e5952be9ccd82d4e941cc67cc70440bc7159f956a0c2254b440302868e6d4"
+    },
+    {
+      "path": "shape_scattering_sim_6.0_21.5.json",
+      "sha256": "8354d2d0466e4f15420ffbd7726f7a9c26faef4dbb35fd7d775b9df424ab0cac"
+    },
+    {
+      "path": "shape_scattering_sim_6.0_25.0.json",
+      "sha256": "19a2ec97fd836030df3ff43c34ebee69d201e890dbfaaa3400bc21215249c491"
+    },
+    {
+      "path": "shape_tau_6.0_21.5.dat",
+      "sha256": "4adcff9a21585a7c241f5f2bde7de75bf8d38a42b16dee2583bf97924525041a"
+    },
+    {
+      "path": "shift_size.json",
+      "sha256": "4eff0f35da1209145a7a11cc80261bad83d12c0f907d1ba07d817449cc282c32"
+    },
+    {
+      "path": "two_candidates.json",
+      "sha256": "390d75899e2bd79896f04de616d1663e5659921d54179a9ac999ef85183d69e9"
+    },
+    {
+      "path": "two_sided_rate.json",
+      "sha256": "86a41d3a5e782b822a1a2150ab3cb1a3940abce8d20e2e783a0008bb6a5c3132"
+    },
+    {
+      "path": "vacuum_well_diagnostic.json",
+      "sha256": "cc344de50f57d0974a5e5773ca03b4c16f8a14bd4b0c0fbf057c0e982d942dc3"
+    },
+    {
+      "path": "vacuum_well_shift.json",
+      "sha256": "9a67552468d126dcda7e19e866ecae1294094005ef8d24f64887bf656713bab4"
+    },
+    {
+      "path": "wall_near_miss.json",
+      "sha256": "c4ef8e39212d7ef53368ab8e2a8564439163a31d5dca99c2b79ea5d61a640a59"
+    },
+    {
+      "path": "width_parameters.json",
+      "sha256": "53110a518341ff1ed9d6dcb96d02c4dbf6cd84014536e1ef9b3ae2126b4d69f8"
+    },
+    {
+      "path": "window_slope_lam11_N12.json",
+      "sha256": "6275938f8c47561642750d9e3560fc770b3e4c5c30bfe1c9aadf681637ccd4c1"
+    },
+    {
+      "path": "window_slope_lam4_N12.json",
+      "sha256": "7ac3e7f4f57453dfcf053d835a3f4315d65ec22df6c186b163e0a20378369860"
+    },
+    {
+      "path": "window_slope_lam6_N12.json",
+      "sha256": "dbd5c9fec4c7c93aee465c2f31d81eb6861f876d76417669cfeffb39a49deeea"
+    },
+    {
+      "path": "window_slope_lam8_N12.json",
+      "sha256": "5f0b23721d9bd6327438c6ce1e55c2fd3a259140aba82b57cd1ab5fa60f9b447"
+    },
+    {
+      "path": "window_slope_lam8_N16.json",
+      "sha256": "78405d5099d4bf221392b19261252d120533d48de34eefca660ebee24d3e5d76"
+    },
+    {
+      "path": "window_slope_lam9.5_N12.json",
+      "sha256": "e6e676524aa6070a7dcec7f315cb6e77dc738e75eb3f8104c18f517be42be18a"
+    },
+    {
+      "path": "zeta_prime_threshold.json",
+      "sha256": "229ae9f7aed649d41029f89749df7dad916fc6a04e0a9cf54c24625425362eb3"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,1085 @@
+⚠ [3949/3991] Replayed WindowWeil.Counting
+warning: WindowWeil\Counting.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3950/3991] Ran WindowWeil.Counting:irArts
+warning: WindowWeil\Counting.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Counting.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3967/4093] Replayed WindowWeil.Chain
+warning: WindowWeil\Chain.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Chain.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Chain.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Chain.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [3968/4093] Ran WindowWeil.Chain:irArts
+warning: WindowWeil\Chain.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Chain.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Chain.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Chain.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6367/6405] Replayed WindowWeil.Level3
+warning: WindowWeil\Level3.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Level3.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Level3.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Level3.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6368/6405] Ran WindowWeil.Level3:irArts
+warning: WindowWeil\Level3.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Level3.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Level3.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Level3.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6369/6405] Replayed WindowWeil.Torsion
+warning: WindowWeil\Torsion.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6370/6405] Ran WindowWeil.Torsion:irArts
+warning: WindowWeil\Torsion.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6371/6405] Replayed WindowWeil.Model.WaveGeometryStability
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6372/6405] Ran WindowWeil.Model.WaveGeometryStability:irArts
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\WaveGeometryStability.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6373/6405] Replayed WindowWeil.Model.D4
+warning: WindowWeil\Model\D4.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6374/6405] Ran WindowWeil.Model.D4:irArts
+warning: WindowWeil\Model\D4.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6375/6405] Replayed WindowWeil.Model.D4Roots
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6376/6405] Ran WindowWeil.Model.D4Roots:irArts
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Algebra.BigOperators.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Model\D4Roots.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6377/6405] Replayed WindowWeil.Model.SourceWeight
+warning: WindowWeil\Model\SourceWeight.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Model/SourceWeight.lean:63:4: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WindowWeil/Model/SourceWeight.lean:85:4: Unused tactic linter: `all_goals` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [6378/6405] Ran WindowWeil.Model.SourceWeight:irArts
+warning: WindowWeil\Model\SourceWeight.lean: imports `Mathlib.Tactic.FinCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6379/6405] Replayed WindowWeil.Transfer
+warning: WindowWeil\Transfer.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Transfer.lean: imports `Mathlib.Topology.MetricSpace.Bounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Transfer.lean: imports `Mathlib.Topology.MetricSpace.Bounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Transfer.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6380/6405] Ran WindowWeil.Transfer:irArts
+warning: WindowWeil\Transfer.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Transfer.lean: imports `Mathlib.Topology.MetricSpace.Bounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Transfer.lean: imports `Mathlib.Topology.MetricSpace.Bounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Transfer.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6381/6405] Replayed WindowWeil.Arithmetic
+warning: WindowWeil\Arithmetic.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Arithmetic.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6382/6405] Ran WindowWeil.Arithmetic:irArts
+warning: WindowWeil\Arithmetic.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Arithmetic.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6383/6405] Replayed WindowWeil.ArithmeticShift
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6384/6405] Ran WindowWeil.ArithmeticShift:irArts
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ArithmeticShift.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6385/6405] Replayed WindowWeil.Spectral
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6386/6405] Ran WindowWeil.Spectral:irArts
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Spectral.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6387/6405] Replayed WindowWeil.Resonance
+warning: WindowWeil\Resonance.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Resonance.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Resonance.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6388/6405] Ran WindowWeil.Resonance:irArts
+warning: WindowWeil\Resonance.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Resonance.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Resonance.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6395/6531] Replayed WindowWeil.CountingObstruction
+warning: WindowWeil\CountingObstruction.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\CountingObstruction.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\CountingObstruction.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\CountingObstruction.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6396/6531] Ran WindowWeil.CountingObstruction:irArts
+warning: WindowWeil\CountingObstruction.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\CountingObstruction.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\CountingObstruction.lean: imports `Mathlib.Topology.MetricSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\CountingObstruction.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6397/6531] Replayed WindowWeil.JumpHamiltonian
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Topology.Instances.RealVectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6398/6531] Ran WindowWeil.JumpHamiltonian:irArts
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Topology.Instances.RealVectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\JumpHamiltonian.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6585/6655] Replayed WindowWeil.Hecke
+warning: WindowWeil\Hecke.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Hecke.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Zeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Hecke.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6586/6655] Ran WindowWeil.Hecke:irArts
+warning: WindowWeil\Hecke.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Hecke.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Zeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Hecke.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.Misc` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6619/6761] Replayed WindowWeil.Interfaces
+warning: WindowWeil\Interfaces.lean: imports `Mathlib.Analysis.InnerProductSpace.LinearPMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Interfaces.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6620/6761] Ran WindowWeil.Interfaces:irArts
+warning: WindowWeil\Interfaces.lean: imports `Mathlib.Analysis.InnerProductSpace.LinearPMap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Interfaces.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7827/7925] Replayed WindowWeil.HNF
+warning: WindowWeil\HNF.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.LinearAlgebra.Basis.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/HNF.lean:129:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/HNF.lean:144:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/HNF.lean:222:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [hm', mul_comm]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: WindowWeil/HNF.lean:331:10: This simp argument is unused:
+  hnfMap
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: WindowWeil/HNF.lean:398:0: Definition `WindowWeil.HNF.rowSpanFinite` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: WindowWeil/HNF.lean:398:0: Definition `rowSpanFinite` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+warning: WindowWeil/HNF.lean:433:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/HNF.lean:434:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/HNF.lean:492:0: Definition `WindowWeil.HNF.allHNF_fintype` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: WindowWeil/HNF.lean:501:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/HNF.lean:556:0: Definition `WindowWeil.HNF.shearFreeHNF_fintype` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: WindowWeil/HNF.lean:565:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [7828/7925] Ran WindowWeil.HNF:irArts
+warning: WindowWeil\HNF.lean: imports `Mathlib.GroupTheory.QuotientGroup.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.LinearAlgebra.Basis.Fin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HNF.lean: imports `Mathlib.LinearAlgebra.FreeModule.Finite.CardQuotient` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7829/7925] Replayed WindowWeil.HopfCandidate
+warning: WindowWeil\HopfCandidate.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HopfCandidate.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HopfCandidate.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7830/7925] Ran WindowWeil.HopfCandidate:irArts
+warning: WindowWeil\HopfCandidate.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HopfCandidate.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\HopfCandidate.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7831/7925] Replayed WindowWeil.RotationHolonomy
+warning: WindowWeil\RotationHolonomy.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\RotationHolonomy.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7832/7925] Ran WindowWeil.RotationHolonomy:irArts
+warning: WindowWeil\RotationHolonomy.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\RotationHolonomy.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7833/7925] Replayed WindowWeil.Christoffel
+warning: WindowWeil\Christoffel.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7834/7925] Ran WindowWeil.Christoffel:irArts
+warning: WindowWeil\Christoffel.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7835/7925] Replayed WindowWeil.AffineObstruction
+warning: WindowWeil\AffineObstruction.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7836/7925] Ran WindowWeil.AffineObstruction:irArts
+warning: WindowWeil\AffineObstruction.lean: imports `Mathlib.Tactic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7863/7925] Replayed WindowWeil.Paper.Concrete.TransferShort
+warning: WindowWeil\Paper\Concrete\TransferShort.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferShort.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferShort.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/TransferShort.lean:34:2: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WindowWeil/Paper/Concrete/TransferShort.lean:34:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7864/7925] Ran WindowWeil.Paper.Concrete.TransferShort:irArts
+warning: WindowWeil\Paper\Concrete\TransferShort.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferShort.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferShort.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7865/7925] Replayed WindowWeil.Paper.Concrete.TransferFiniteSchur
+warning: WindowWeil\Paper\Concrete\TransferFiniteSchur.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferFiniteSchur.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferFiniteSchur.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7866/7925] Ran WindowWeil.Paper.Concrete.TransferFiniteSchur:irArts
+warning: WindowWeil\Paper\Concrete\TransferFiniteSchur.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferFiniteSchur.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferFiniteSchur.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7867/7925] Replayed WindowWeil.Paper.Concrete.TransferClosedShort
+warning: WindowWeil\Paper\Concrete\TransferClosedShort.lean: imports `Mathlib.Algebra.Order.Archimedean.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferClosedShort.lean: imports `Mathlib.Order.ConditionallyCompleteLattice.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7868/7925] Ran WindowWeil.Paper.Concrete.TransferClosedShort:irArts
+warning: WindowWeil\Paper\Concrete\TransferClosedShort.lean: imports `Mathlib.Algebra.Order.Archimedean.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\TransferClosedShort.lean: imports `Mathlib.Order.ConditionallyCompleteLattice.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7869/7925] Replayed WindowWeil.Paper.Concrete.WindowGalerkin
+warning: WindowWeil\Paper\Concrete\WindowGalerkin.lean: imports `Mathlib.Topology.Algebra.Module.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowGalerkin.lean: imports `Mathlib.Analysis.Normed.Module.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowGalerkin.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowGalerkin.lean: imports `Mathlib.Topology.Closure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/WindowGalerkin.lean:55:0: automatically included section variable(s) unused in theorem `WindowWeil.Paper.Concrete.Window.nonneg_of_closure`:
+  [AddCommGroup E]
+  [Module ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [AddCommGroup E] [Module ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7870/7925] Ran WindowWeil.Paper.Concrete.WindowGalerkin:irArts
+warning: WindowWeil\Paper\Concrete\WindowGalerkin.lean: imports `Mathlib.Topology.Algebra.Module.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowGalerkin.lean: imports `Mathlib.Analysis.Normed.Module.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowGalerkin.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowGalerkin.lean: imports `Mathlib.Topology.Closure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7892/7978] Replayed WindowWeil.LatticeDirichlet
+warning: WindowWeil\LatticeDirichlet.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7893/7978] Ran WindowWeil.LatticeDirichlet:irArts
+warning: WindowWeil\LatticeDirichlet.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7906/7978] Replayed WindowWeil.ShiftedXi
+warning: WindowWeil\ShiftedXi.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ShiftedXi.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ShiftedXi.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Deligne` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7907/7978] Ran WindowWeil.ShiftedXi:irArts
+warning: WindowWeil\ShiftedXi.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ShiftedXi.lean: imports `Mathlib.NumberTheory.LSeries.Nonvanishing` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\ShiftedXi.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Deligne` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7908/7978] Replayed WindowWeil.Paper.Concrete.Lattice
+warning: WindowWeil\Paper\Concrete\Lattice.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Lattice.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/Lattice.lean:49:0: Definition `WindowWeil.Paper.Concrete.sublatticesOfIndexFintype` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+warning: WindowWeil/Paper/Concrete/Lattice.lean:59:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/Paper/Concrete/Lattice.lean:60:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/Paper/Concrete/Lattice.lean:82:20: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WindowWeil/Paper/Concrete/Lattice.lean:156:2: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WindowWeil/Paper/Concrete/Lattice.lean:156:6: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WindowWeil/Paper/Concrete/Lattice.lean:156:6: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [7909/7978] Ran WindowWeil.Paper.Concrete.Lattice:irArts
+warning: WindowWeil\Paper\Concrete\Lattice.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Lattice.lean: imports `Mathlib.Analysis.Calculus.Deriv.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7910/7978] Replayed WindowWeil.Paper.Concrete.Gaussian
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.NumberTheory.Zsqrtd.GaussianInt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.NumberTheory.Zsqrtd.QuadraticReciprocity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.NumberTheory.SumTwoSquares` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.RingTheory.Ideal.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.LinearAlgebra.Matrix.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.RingTheory.Ideal.Norm.AbsNorm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.LinearAlgebra.Basis.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.LinearAlgebra.FreeModule.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/Gaussian.lean:263:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/Paper/Concrete/Gaussian.lean:751:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: WindowWeil/Paper/Concrete/Gaussian.lean:781:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [7911/7978] Ran WindowWeil.Paper.Concrete.Gaussian:irArts
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.NumberTheory.Zsqrtd.GaussianInt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.NumberTheory.Zsqrtd.QuadraticReciprocity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.NumberTheory.SumTwoSquares` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.RingTheory.Ideal.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.LinearAlgebra.Matrix.Determinant.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.LinearAlgebra.Matrix.Notation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.Data.Matrix.Mul` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.RingTheory.Ideal.Norm.AbsNorm` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.LinearAlgebra.Basis.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Gaussian.lean: imports `Mathlib.LinearAlgebra.FreeModule.Finite.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7918/7978] Replayed WindowWeil.Paper.Concrete.OperatorCore
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Algebra.Order.Archimedean.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Algebra.Order.Group.Abs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Topology.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Topology.Algebra.Ring.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.MeasureTheory.Function.LpSpace.DomAct.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/OperatorCore.lean:73:42: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WindowWeil/Paper/Concrete/OperatorCore.lean:73:42: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WindowWeil/Paper/Concrete/OperatorCore.lean:108:39: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WindowWeil/Paper/Concrete/OperatorCore.lean:108:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WindowWeil/Paper/Concrete/OperatorCore.lean:224:7: Variable name `c` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _c
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WindowWeil/Paper/Concrete/OperatorCore.lean:224:9: Variable name `s` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _s
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WindowWeil/Paper/Concrete/OperatorCore.lean:224:11: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7919/7978] Ran WindowWeil.Paper.Concrete.OperatorCore:irArts
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Analysis.Calculus.BumpFunction.FiniteDimension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Algebra.Order.Archimedean.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Algebra.Order.Group.Abs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Topology.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.Topology.Algebra.Ring.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\OperatorCore.lean: imports `Mathlib.MeasureTheory.Function.LpSpace.DomAct.Continuous` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7920/7978] Replayed WindowWeil.Paper.Concrete.CompletionLaplace
+warning: WindowWeil\Paper\Concrete\CompletionLaplace.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\CompletionLaplace.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\CompletionLaplace.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\CompletionLaplace.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/CompletionLaplace.lean:162:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WindowWeil/Paper/Concrete/CompletionLaplace.lean:198:29: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WindowWeil/Paper/Concrete/CompletionLaplace.lean:181:18: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WindowWeil/Paper/Concrete/CompletionLaplace.lean:181:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: WindowWeil/Paper/Concrete/CompletionLaplace.lean:249:31: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: WindowWeil/Paper/Concrete/CompletionLaplace.lean:266:31: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: WindowWeil/Paper/Concrete/CompletionLaplace.lean:256:20: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: WindowWeil/Paper/Concrete/CompletionLaplace.lean:256:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [7921/7978] Ran WindowWeil.Paper.Concrete.CompletionLaplace:irArts
+warning: WindowWeil\Paper\Concrete\CompletionLaplace.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\CompletionLaplace.lean: imports `Mathlib.Analysis.Normed.Group.Tannery` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\CompletionLaplace.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\CompletionLaplace.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7952/7978] Replayed WindowWeil.Paper.Concrete.WindowDigamma
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Base` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/WindowDigamma.lean:120:34: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7953/7978] Ran WindowWeil.Paper.Concrete.WindowDigamma:irArts
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SumIntegralComparisons` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.NumberTheory.Harmonic.EulerMascheroni` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Base` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowDigamma.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7954/7978] Replayed WindowWeil.Paper.Concrete.WindowFC
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/WindowFC.lean:112:26: Variable name `hκ0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hκ0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WindowWeil/Paper/Concrete/WindowFC.lean:128:64: Variable name `hnf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hnf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [7955/7978] Ran WindowWeil.Paper.Concrete.WindowFC:irArts
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Digamma` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\WindowFC.lean: imports `Mathlib.MeasureTheory.Integral.Bochner.Set` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7956/7978] Replayed WindowWeil.Paper.Concrete.WindowC
+warning: WindowWeil\Paper\Concrete\WindowC.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7957/7978] Ran WindowWeil.Paper.Concrete.WindowC:irArts
+warning: WindowWeil\Paper\Concrete\WindowC.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7958/7978] Replayed WindowWeil.Paper.Concrete.Analytic
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.Normed.Group.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7959/7978] Ran WindowWeil.Paper.Concrete.Analytic:irArts
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.Normed.Group.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.SpecialFunctions.ExpDeriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Analytic.lean: imports `Mathlib.Analysis.InnerProductSpace.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7960/7978] Replayed WindowWeil.Paper.Concrete.RankOne
+warning: WindowWeil\Paper\Concrete\RankOne.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\RankOne.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/RankOne.lean:29:29: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: WindowWeil/Paper/Concrete/RankOne.lean:53:0: automatically included section variable(s) unused in theorem `WindowWeil.Paper.Concrete.bilin_symm`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: WindowWeil/Paper/Concrete/RankOne.lean:76:0: automatically included section variable(s) unused in theorem `WindowWeil.Paper.Concrete.qf_vecMulVec`:
+  [DecidableEq n]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq n] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [7961/7978] Ran WindowWeil.Paper.Concrete.RankOne:irArts
+warning: WindowWeil\Paper\Concrete\RankOne.lean: imports `Mathlib.LinearAlgebra.Matrix.SchurComplement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\RankOne.lean: imports `Mathlib.LinearAlgebra.Matrix.PosDef` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7962/7978] Replayed WindowWeil.Paper.Concrete.Jump
+warning: WindowWeil\Paper\Concrete\Jump.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Jump.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Jump.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Jump.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7963/7978] Ran WindowWeil.Paper.Concrete.Jump:irArts
+warning: WindowWeil\Paper\Concrete\Jump.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Jump.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Jump.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Jump.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7964/7978] Replayed WindowWeil.Paper.Concrete.LeeYang
+warning: WindowWeil\Paper\Concrete\LeeYang.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\LeeYang.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\LeeYang.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Beta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\LeeYang.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7965/7978] Ran WindowWeil.Paper.Concrete.LeeYang:irArts
+warning: WindowWeil\Paper\Concrete\LeeYang.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\LeeYang.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\LeeYang.lean: imports `Mathlib.Analysis.SpecialFunctions.Gamma.Beta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\LeeYang.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7966/7978] Replayed WindowWeil.Paper.Concrete.ZeroSet
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Analysis.Analytic.Uniqueness` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.LinearAlgebra.Complex.FiniteDimensional` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Topology.Compactness.Lindelof` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Topology.DiscreteSubset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7967/7978] Ran WindowWeil.Paper.Concrete.ZeroSet:irArts
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.NumberTheory.LSeries.Dirichlet` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Analysis.Complex.CauchyIntegral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Analysis.Analytic.IsolatedZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Analysis.Analytic.Uniqueness` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Analysis.Normed.Module.Connected` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.LinearAlgebra.Complex.FiniteDimensional` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.MeasureTheory.Measure.Lebesgue.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Topology.Compactness.Lindelof` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\ZeroSet.lean: imports `Mathlib.Topology.DiscreteSubset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7968/7978] Replayed WindowWeil.Paper.Concrete.Interpolation
+warning: WindowWeil\Paper\Concrete\Interpolation.lean: imports `Mathlib.LinearAlgebra.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Interpolation.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Interpolation.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil/Paper/Concrete/Interpolation.lean:58:4: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [7969/7978] Ran WindowWeil.Paper.Concrete.Interpolation:irArts
+warning: WindowWeil\Paper\Concrete\Interpolation.lean: imports `Mathlib.LinearAlgebra.Vandermonde` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Interpolation.lean: imports `Mathlib.Analysis.SpecialFunctions.Complex.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: WindowWeil\Paper\Concrete\Interpolation.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7972/7978] Replayed Challenge
+warning: Challenge.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [7973/7978] Ran Challenge:irArts
+warning: Challenge.lean: imports `Mathlib.NumberTheory.Divisors` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Basic.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Challenge.lean: imports `Mathlib.Algebra.Order.BigOperators.Group.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [7976/7978] Replayed AxiomAudit
+info: AxiomAudit.lean:10:0: 'IntegratedPaper.indicator_le_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:11:0: 'IntegratedPaper.codim_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:12:0: 'IntegratedPaper.residual_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:13:0: 'IntegratedPaper.positive_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:14:0: 'IntegratedPaper.cofinal_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:15:0: 'IntegratedPaper.width_double_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:16:0: 'IntegratedPaper.wave_shape_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:18:0: 'WindowWeil.count_ge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:19:0: 'WindowWeil.coercive_from_spectral_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:20:0: 'WindowWeil.Level3.level3_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:21:0: 'WindowWeil.Level3.integerMatrixSign_eq_chi3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:22:0: 'WindowWeil.Level3.finProjectiveEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:23:0: 'WindowWeil.Level3.projectiveAct_eq_projectiveMobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:24:0: 'WindowWeil.Level3.act_matches_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:25:0: 'WindowWeil.Torsion.sum_exactOrder_eq_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:26:0: 'WindowWeil.Chain.width_double_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:27:0: 'WindowWeil.Transfer.residual_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:28:0: 'WindowWeil.Transfer.residual_lower_bound_of_coercive_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:29:0: 'WindowWeil.Transfer.positive_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:30:0: 'WindowWeil.Transfer.cofinal_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:31:0: 'WindowWeil.Transfer.compact_support_fits_cofinal_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:32:0: 'WindowWeil.Transfer.compact_core_nonnegative_from_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:33:0: 'WindowWeil.Transfer.cofinal_windows_nonnegative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:34:0: 'WindowWeil.RotationHolonomy.d4Rotation_isD4Rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:35:0: 'WindowWeil.RotationHolonomy.fourthPhase_rotation_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:36:0: 'WindowWeil.Christoffel.christoffel_le_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:37:0: 'WindowWeil.Christoffel.zero_coefficient_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:38:0: 'TorusModel.wave_shape_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:39:0: 'TorusModel.wave_shape_eq_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:40:0: 'TorusModel.D4.quartic_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:41:0: 'TorusModel.D4.root_sum_is_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:42:0: 'TorusModel.D4.weighted_root_sum_Q4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:43:0: 'TorusModel.D4.source_weight_definition_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:44:0: 'IntegratedPaper.scale_free_exp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:45:0: 'IntegratedPaper.critical_line_of_selfAdjoint_HP_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:46:0: 'IntegratedPaper.no_uniform_gap_of_exact_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:47:0: 'IntegratedPaper.resonance_sign_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:48:0: 'IntegratedPaper.jump_weightedGram_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:49:0: 'IntegratedPaper.continuous_clock_eq_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:50:0: 'WindowWeil.Arithmetic.scale_free_exp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:51:0: 'WindowWeil.Arithmetic.relationHaarCompletion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:52:0: 'WindowWeil.Arithmetic.exp_translation_invariant_iff_exponent_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:53:0: 'WindowWeil.Arithmetic.all_index_scale_free_exp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:54:0: 'WindowWeil.Spectral.critical_line_of_complete_real_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:55:0: 'WindowWeil.Spectral.no_uniform_gap_of_exact_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:56:0: 'WindowWeil.Spectral.coercive_lower_le_target_upper_of_exact_bottoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:57:0: 'WindowWeil.Spectral.exp_neg_alpha_mul_mul_exp_lt_of_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:58:0: 'WindowWeil.Spectral.exp_neg_alpha_mul_mul_exp_eventually_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:59:0: 'WindowWeil.Spectral.no_exact_coercive_transfer_past_exp_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:60:0: 'WindowWeil.Spectral.higgs_coefficient_arbitrarily_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:61:0: 'WindowWeil.Spectral.fixed_higgs_coefficient_eventually_exceeds_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:62:0: 'WindowWeil.Spectral.no_uniform_positive_higgs_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:63:0: 'WindowWeil.Spectral.effectiveFeshbach_epsilon_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:64:0: 'WindowWeil.AffineObstruction.affine_twoBlock_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:65:0: 'WindowWeil.Resonance.lower_pole_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:66:0: 'WindowWeil.Resonance.spectral_parameter_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:67:0: 'WindowWeil.Resonance.quarter_width_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:68:0: 'WindowWeil.Resonance.uniform_width_iff_all_critical_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:69:0: 'WindowWeil.Resonance.spectral_parameter_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:70:0: 'WindowWeil.Resonance.spectral_parameter_im_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:71:0: 'WindowWeil.Resonance.spectral_parameter_ne_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:72:0: 'WindowWeil.JumpHamiltonian.weightedGram_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:73:0: 'WindowWeil.JumpHamiltonian.continuous_clock_eq_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:74:0: 'WindowWeil.Interfaces.HilbertPolyaCandidate.critical_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:75:0: 'WindowWeil.Interfaces.selfAdjoint_eigenvalue_im_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:76:0: 'WindowWeil.Interfaces.no_selfAdjoint_eigenvector_at_shape_resonance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:77:0: 'IntegratedPaper.shearFreePairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:78:0: 'IntegratedPaper.fifthPower_lower_bound_incompatible_with_riemann_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:79:0: 'WindowWeil.CountingObstruction.fifthPower_lower_bound_incompatible_with_riemann_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:80:0: 'IntegratedPaper.counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:81:0: 'IntegratedPaper.oscillator_counting_exponent_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:82:0: 'IntegratedPaper.rotor_counting_exponent_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:83:0: 'IntegratedPaper.oscillator_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:84:0: 'IntegratedPaper.rotor_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:85:0: 'IntegratedPaper.affine_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:86:0: 'WindowWeil.CountingObstruction.tendsto_eventually_le_abs_limit_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:87:0: 'WindowWeil.CountingObstruction.fifthPower_lower_bound_incompatible_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:88:0: 'WindowWeil.CountingObstruction.fifth_le_rpow_of_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:89:0: 'WindowWeil.CountingObstruction.oscillatorExponent_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:90:0: 'WindowWeil.CountingObstruction.rotorExponent_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:91:0: 'WindowWeil.CountingObstruction.rpow_lower_bound_incompatible_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:92:0: 'WindowWeil.CountingObstruction.oscillator_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:93:0: 'WindowWeil.CountingObstruction.rotor_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:94:0: 'WindowWeil.CountingObstruction.affine_rescaling_preserves_fifth_power_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:95:0: 'WindowWeil.CountingObstruction.affine_rescaling_count_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:96:0: 'WindowWeil.Hecke.shearFreePairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:97:0: 'WindowWeil.Hecke.hnfMatrixCount_eq_divisorSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:98:0: 'WindowWeil.Hecke.hnfMatrixCount_eq_sigma_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:99:0: 'WindowWeil.Hecke.hnfMatrixCount_eq_zeta_mul_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:100:0: 'WindowWeil.Hecke.lseries_hnfMatrixCount_eq_riemannZeta_mul_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:101:0: 'WindowWeil.Hecke.splitCount_eq_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:102:0: 'WindowWeil.HNF.shearFreeHNFEquivFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:103:0: 'WindowWeil.HNF.shearFreeHNF_card_eq_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:104:0: 'WindowWeil.HNF.exists_hnf_rowSpan_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:105:0: 'WindowWeil.HNF.rowSpan_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:106:0: 'WindowWeil.HNF.rowSpan_index_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:107:0: 'WindowWeil.HNF.existsUnique_hnf_rowSpan_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:108:0: 'WindowWeil.HNF.hnfEquivFiniteIndexSublattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:109:0: 'WindowWeil.HNF.quotientCard_eq_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:110:0: 'WindowWeil.HNF.quotientCard_hnfToFiniteIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:111:0: 'WindowWeil.Hecke.tau_eq_zeta_dirichlet_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:112:0: 'WindowWeil.ShiftedXi.completedXi_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:113:0: 'WindowWeil.ShiftedXi.completedXi_eq_entireFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:114:0: 'WindowWeil.ShiftedXi.differentiable_completedXi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:115:0: 'WindowWeil.ShiftedXi.completedXi_zero_iff_riemannZeta_zero_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:116:0: 'WindowWeil.ShiftedXi.completedXi_zero_iff_riemannZeta_zero_of_criticalStrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:117:0: 'WindowWeil.ShiftedXi.completedXi_ne_zero_of_one_le_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:118:0: 'WindowWeil.ShiftedXi.XiZerosOnCriticalLine_iff_RiemannHypothesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:119:0: 'WindowWeil.ShiftedXi.shiftedXiProduct_two_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:120:0: 'WindowWeil.ShiftedXi.shiftedXiProduct_zero_real_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:121:0: 'WindowWeil.ShiftedXi.shiftedXiProduct_zero_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:122:0: 'WindowWeil.HopfCandidate.determinantTwo_misses_prime_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:123:0: 'WindowWeil.HopfCandidate.primePower_orbit_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:124:0: 'WindowWeil.HopfCandidate.hopfConnectionPhi_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:125:0: 'WindowWeil.ArithmeticShift.heckeTranslate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:126:0: 'WindowWeil.ArithmeticShift.symmetricTranslate_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:127:0: 'WindowWeil.ArithmeticShift.finiteSymmetricKernel_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:128:0: 'WindowWeil.ArithmeticShift.finiteSymmetricKernel_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:129:0: 'WindowWeil.ArithmeticShift.compactSupport_shift_overlap_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:132:0: 'WindowWeil.Christoffel.christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:133:0: 'WindowWeil.Christoffel.ratioSet_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:134:0: 'WindowWeil.codim_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:135:0: 'WindowWeil.indicator_le_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:136:0: 'WindowWeil.Interfaces.ExactDictionary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:137:0: 'WindowWeil.Interfaces.HilbertPolyaCandidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:138:0: 'WindowWeil.Transfer.WindowCoreTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:139:0: 'WindowWeil.Paper.all_claims' does not depend on any axioms
+info: AxiomAudit.lean:140:0: 'WindowWeil.Paper.Concrete.finiteIndexSublattice_count_eq_sigma_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:141:0: 'WindowWeil.Paper.Concrete.latticeCount_eq_hnfMatrixCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:142:0: 'WindowWeil.Paper.Concrete.lseries_actual_sublattice_count_eq_riemannZeta_mul_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:143:0: 'WindowWeil.Paper.Concrete.lseries_tau_eq_riemannZeta_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:144:0: 'WindowWeil.Paper.Concrete.negative_log_derivative_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:145:0: 'WindowWeil.Paper.Concrete.split_count_eq_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:146:0: 'WindowWeil.Paper.Concrete.all_lattice_count_differs_from_zeta_coefficient_at_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:147:0: 'WindowWeil.Paper.Concrete.gaussianConjugation_toComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:148:0: 'WindowWeil.Paper.Concrete.gaussianConjugation_preserves_complex_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:149:0: 'WindowWeil.Paper.Concrete.gaussian_multiplication_matrix_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:150:0: 'WindowWeil.Paper.Concrete.gaussian_multiplication_matrix_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:151:0: 'WindowWeil.Paper.Concrete.gaussian_algebra_norm_eq_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:152:0: 'WindowWeil.Paper.Concrete.gaussian_principal_ideal_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:153:0: 'WindowWeil.Paper.Concrete.gaussian_ideal_has_norm_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:154:0: 'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_involutive' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:155:0: 'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_absNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:156:0: 'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span_fixed_iff_associated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:157:0: 'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_fixed_iff_generator_associated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:158:0: 'WindowWeil.Paper.Concrete.gaussian_prime_ideal_over_rational_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:159:0: 'WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_inert_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:160:0: 'WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_split_factor_or' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:161:0: 'WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_ramified_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:162:0: 'WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:163:0: 'WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_mirror_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:164:0: 'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span_natCast' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:165:0: 'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:166:0: 'WindowWeil.Paper.Concrete.gaussian_rational_prime_iff_mod_four_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:167:0: 'WindowWeil.Paper.Concrete.gaussian_rational_prime_not_prime_of_mod_four_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:168:0: 'WindowWeil.Paper.Concrete.gaussian_pair_mul_conjugate' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:169:0: 'WindowWeil.Paper.Concrete.gaussian_split_factorization_of_prime_mod_four_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:170:0: 'WindowWeil.Paper.Concrete.gaussian_irreducible_of_prime_norm' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:171:0: 'WindowWeil.Paper.Concrete.gaussian_prime_of_prime_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:172:0: 'WindowWeil.Paper.Concrete.gaussian_split_factor_primes_of_prime_mod_four_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:173:0: 'WindowWeil.Paper.Concrete.gaussian_two_conjugate_factorization' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:174:0: 'WindowWeil.Paper.Concrete.gaussian_two_factor_is_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:175:0: 'WindowWeil.Paper.Concrete.gaussian_two_conjugate_factors_associated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:176:0: 'WindowWeil.Paper.Concrete.gaussian_two_factors_associated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:177:0: 'WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:178:0: 'WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_isPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:179:0: 'WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:180:0: 'WindowWeil.Paper.Concrete.gaussian_split_prime_ideals_are_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:181:0: 'WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_mirror_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:182:0: 'WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_mirror_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:183:0: 'WindowWeil.Paper.Concrete.gaussian_inert_prime_ideal_of_mod_four_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:184:0: 'WindowWeil.Paper.Concrete.gaussian_rational_prime_ideal_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:185:0: 'WindowWeil.Paper.Concrete.chi3_multiplicative' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:186:0: 'WindowWeil.Paper.Concrete.chi3_sum_units_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:187:0: 'WindowWeil.Paper.Concrete.chi3_sum_all_residues_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:188:0: 'WindowWeil.Paper.Concrete.level3_sign_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:189:0: 'WindowWeil.Paper.Concrete.step_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:190:0: 'WindowWeil.Paper.Concrete.sampling_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:191:0: 'WindowWeil.Paper.Concrete.hole_step_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:192:0: 'WindowWeil.Paper.Concrete.countMain_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:193:0: 'WindowWeil.Paper.Concrete.weighted_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:194:0: 'WindowWeil.Paper.Concrete.weighted_density_shift_invariant_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:195:0: 'WindowWeil.Paper.Concrete.scalefree_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:196:0: 'WindowWeil.Paper.Concrete.scalefree_all_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:197:0: 'WindowWeil.Paper.Concrete.effective_feshbach' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:198:0: 'WindowWeil.Paper.Concrete.christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:199:0: 'WindowWeil.Paper.Concrete.christoffel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:200:0: 'WindowWeil.Paper.Concrete.eigvec_zero_value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:201:0: 'WindowWeil.Paper.Concrete.disc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:202:0: 'WindowWeil.Paper.Concrete.bilin_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:203:0: 'WindowWeil.Paper.Concrete.qf_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:204:0: 'WindowWeil.Paper.Concrete.qf_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:205:0: 'WindowWeil.Paper.Concrete.qf_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:206:0: 'WindowWeil.Paper.Concrete.odd_R_ge_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:207:0: 'WindowWeil.Paper.Concrete.odd_psd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:208:0: 'WindowWeil.Paper.Concrete.even_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:209:0: 'WindowWeil.Paper.Concrete.det_add_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:210:0: 'WindowWeil.Paper.Concrete.jumpCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:211:0: 'WindowWeil.Paper.Concrete.jump_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:212:0: 'WindowWeil.Paper.Concrete.jump_reflection_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:213:0: 'WindowWeil.Paper.Concrete.relation_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:214:0: 'WindowWeil.Paper.Concrete.duality_fixed_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:215:0: 'WindowWeil.Paper.Concrete.zeta_sub_two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:216:0: 'WindowWeil.Paper.Concrete.leeyang_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:217:0: 'WindowWeil.Paper.Concrete.zeta_analyticOnNhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:218:0: 'WindowWeil.Paper.Concrete.zeta_zeros_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:219:0: 'WindowWeil.Paper.Concrete.zeta_zeros_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:220:0: 'WindowWeil.Paper.Concrete.critical_line_zero_set_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:221:0: 'WindowWeil.Paper.Concrete.exp_ne_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:222:0: 'WindowWeil.Paper.Concrete.exists_spacing_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:223:0: 'WindowWeil.Paper.Concrete.finite_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:226:0: 'WindowWeil.Paper.Concrete.Window.quad_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:227:0: 'WindowWeil.Paper.Concrete.Window.galerkin_psd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:228:0: 'WindowWeil.Paper.Concrete.Window.nonneg_of_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:229:0: 'WindowWeil.Paper.Concrete.Window.galerkin_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:230:0: 'WindowWeil.Paper.Concrete.Window.kern_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:231:0: 'WindowWeil.Paper.Concrete.Window.hasDerivAt_antider' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:232:0: 'WindowWeil.Paper.Concrete.Window.kern_antitoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:233:0: 'WindowWeil.Paper.Concrete.Window.integral_kern' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:234:0: 'WindowWeil.Paper.Concrete.Window.antider_le_partialSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:235:0: 'WindowWeil.Paper.Concrete.Window.antider_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:236:0: 'WindowWeil.Paper.Concrete.Window.series_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:237:0: 'WindowWeil.Paper.Concrete.Window.neg_antider_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:238:0: 'WindowWeil.Paper.Concrete.Window.digamma_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:239:0: 'WindowWeil.Paper.Concrete.Window.primePart_le_SigmaL' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:240:0: 'WindowWeil.Paper.Concrete.Window.mult_ge_m0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:241:0: 'WindowWeil.Paper.Concrete.Window.mult_ge_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:242:0: 'WindowWeil.Paper.Concrete.Window.split_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:243:0: 'WindowWeil.Paper.Concrete.Window.spectral_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:244:0: 'WindowWeil.Paper.Concrete.Window.fc_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:245:0: 'WindowWeil.Paper.Concrete.Window.schur_nonneg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:246:0: 'WindowWeil.Paper.Concrete.Window.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:248:0: 'WindowWeil.Paper.Concrete.gaussian_prime_ideal_conjugation_fixed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:249:0: 'WindowWeil.Paper.Concrete.hpCore_tailCompact_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:250:0: 'WindowWeil.Paper.Concrete.hpCore_translate_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:251:0: 'WindowWeil.Paper.Concrete.hpCore_even_translation_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:252:0: 'WindowWeil.Paper.Concrete.hpCore_smoothCompact_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:253:0: 'WindowWeil.Paper.Concrete.hpCore_even_translation_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:254:0: 'WindowWeil.Paper.Concrete.lem_HPcore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:255:0: 'WindowWeil.Paper.Concrete.hpCore_tailCompact_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:256:0: 'WindowWeil.Paper.Concrete.hpCore_even_smoothCompact_translation_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:257:0: 'WindowWeil.Paper.Concrete.hpCore_smoothCompact_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:258:0: 'WindowWeil.Paper.Concrete.hpCore_even_translation_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:259:0: 'WindowWeil.Paper.Concrete.lem_HPcore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:260:0: 'WindowWeil.Paper.Concrete.scalarComplement_square_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:261:0: 'WindowWeil.Paper.Concrete.scalarComplement_attains_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:262:0: 'WindowWeil.Paper.Concrete.scalar_short_nonneg_of_full_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:263:0: 'WindowWeil.Paper.Concrete.gaussianChi4_mul' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:264:0: 'WindowWeil.Paper.Concrete.gaussianChi4_prime_pow' depends on axioms: [propext, Quot.sound]
+info: AxiomAudit.lean:265:0: 'WindowWeil.Paper.Concrete.gaussianChi4_prime_power_local_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:266:0: 'WindowWeil.Paper.Concrete.laplaceCoefficient_zero_of_scaledLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:267:0: 'WindowWeil.Paper.Concrete.laplaceTailCoefficient_zero_of_tannery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:268:0: 'WindowWeil.Paper.Concrete.laplaceCoefficients_zero_of_zeroTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:269:0: 'WindowWeil.Paper.Concrete.finiteMatrix_inverse_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:270:0: 'WindowWeil.Paper.Concrete.finiteMatrix_inverse_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:271:0: 'WindowWeil.Paper.Concrete.finiteMatrixQuadraticForm_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:272:0: 'WindowWeil.Paper.Concrete.finiteComplement_square_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:273:0: 'WindowWeil.Paper.Concrete.finiteMatrixQuadraticForm_nonneg_of_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:274:0: 'WindowWeil.Paper.Concrete.finiteComplement_attains_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:275:0: 'WindowWeil.Paper.Concrete.finiteSchur_short_nonneg_of_full_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:276:0: 'WindowWeil.Paper.Concrete.formFiberShort_nonneg_of_full_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:277:0: 'WindowWeil.Paper.Concrete.formFiberShort_nonneg_of_full_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:278:0: 'WindowWeil.Paper.Concrete.hpCore_l2_translate_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:279:0: 'WindowWeil.Paper.Concrete.hpCore_l2_translate_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: AxiomAudit.lean:280:0: 'WindowWeil.Paper.Concrete.hpCore_l2_translate_ae_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:281:0: 'WindowWeil.Paper.Concrete.hpCore_l2_translate_difference_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:282:0: 'WindowWeil.Paper.Concrete.hpCore_l2_translate_norm_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: AxiomAudit.lean:283:0: 'WindowWeil.Paper.Concrete.hpCore_l2_any_invariant_measure_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (7978 jobs).

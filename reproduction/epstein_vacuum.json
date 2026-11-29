@@ -1,0 +1,14 @@
+{
+ "square tau=i": 8.94012262064646,
+ "hexagonal tau=e^{i pi/3}": 8.79569746601533,
+ "minimum on fundamental-domain grid (value, x, y)": [
+  8.795697,
+  0.5,
+  0.866
+ ],
+ "cusp: Z / (2 zeta(3) y^1.5)": {
+  "2": 1.66886,
+  "5": 1.10387,
+  "10": 1.0246
+ }
+}

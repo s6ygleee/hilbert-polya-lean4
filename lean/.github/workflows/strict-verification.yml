@@ -1,0 +1,42 @@
+name: strict-verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      ELAN_NO_UPDATE_CHECK: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install bubblewrap
+        run: sudo apt-get update && sudo apt-get install -y bubblewrap
+      - name: Install Lean toolchain
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve pinned dependencies
+        run: |
+          lake update
+          git diff --exit-code -- lake-manifest.json
+      - name: Restore Mathlib cache
+        run: lake exe cache get
+      - name: Install numerical smoke-test dependency
+        run: python3 -m pip install --disable-pip-version-check numpy
+      - name: Strict verification
+        run: python3 scripts/strict_verify.py --with-numerics
+      - name: Record full-formalization progress
+        run: python3 scripts/check_full_formalization.py --report-only
+      - name: Upload verification receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: strict-verification-receipts
+          path: report/generated/

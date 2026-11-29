@@ -1,0 +1,125 @@
+{
+ "all_ok": true,
+ "steps": [
+  {
+   "step": "s01_affine_entire_action",
+   "seconds": 0.9,
+   "status": "PASS_AFFINE_ENTIRE_GAMMA_ARITHMETIC_ACTION",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s02_weighted_affine_stream",
+   "seconds": 1.6,
+   "status": "PASS_DINV_AFFINE_LOCAL_WEIGHTED_STREAM",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s03_endpoint9_g44_window16",
+   "seconds": 713.5,
+   "status": "PASS_FINITE_WINDOW16_G44_HEAD_POSITIVE",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s04_residual_shell336_352",
+   "seconds": 680.0,
+   "status": "PASS_NEXT_RESIDUAL_SHELL",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s05_residual_shell352_400",
+   "seconds": 549.8,
+   "status": "PASS_ALL_REMAINING_GAMMA_RESIDUAL_ROWS",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s06_local_potential_multiplier",
+   "seconds": 0.5,
+   "status": "PASS_AFFINE_LOCAL_POTENTIAL_MULTIPLIER",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s07_exact_potential_tail_gram",
+   "seconds": 5.9,
+   "status": "PASS_EXACT_POTENTIAL_INFINITE_TAIL_GRAM",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s08_combined_residual_tail400",
+   "seconds": 631.3,
+   "status": "INCONCLUSIVE_UNPIVOTED_LDL_REQUIRES_RISK_SUBSPACE",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s09_risk_subspace_certificate",
+   "seconds": 56.6,
+   "status": "PASS_RISK_SUBSPACE_COMBINED_TAIL_HEAD_POSITIVE",
+   "matches": {
+    "status": true,
+    "scope": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s10_exact_kernel_transfer",
+   "seconds": 66.2,
+   "status": "PASS_EXACT_KERNEL_COMPLETE_RESIDUAL_AT_ENDPOINT9",
+   "matches": {
+    "status": true,
+    "consequence": true,
+    "checks": true
+   },
+   "ok": true
+  },
+  {
+   "step": "s11_endpoint9_frontier",
+   "seconds": 0.2,
+   "status": "PASS_ENDPOINT9_INFINITE_RESIDUAL_FRONTIER_AUDIT",
+   "matches": {
+    "status": true,
+    "checks": true
+   },
+   "ok": true
+  }
+ ]
+}

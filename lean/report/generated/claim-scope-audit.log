@@ -1,0 +1,7 @@
+CLAIM-SCOPE AUDIT: PASS
+main.tex SHA-256: 0e7a12756b2d8c9d0e39d70f24386b0c847fb6c27a132a07b2a350fc36aabbc3
+remark environments registered: 7/7
+curated claim entries: 40
+formalization-required entries: 27
+Heuristics, numerical observations, conjectures, scope notes, and exposition are not counted as proved mathematics.
+PASS validates registry/hash/coverage only; it does not assert that open mathematical obligations are proved.

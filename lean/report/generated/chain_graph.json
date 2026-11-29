@@ -1,0 +1,467 @@
+{
+ "prop:epstein": {
+  "refs": [],
+  "inputs": [
+   "B3_Epstein_scattering",
+   "R_RH_GRH"
+  ]
+ },
+ "prop:lattice": {
+  "refs": [],
+  "inputs": [
+   "B1_explicit_formula_Weil",
+   "R_RH_GRH"
+  ]
+ },
+ "cor:latticeprojection": {
+  "refs": [
+   "prop:lattice"
+  ],
+  "inputs": []
+ },
+ "lem:splitcount": {
+  "refs": [],
+  "inputs": []
+ },
+ "lem:splitdirichletcoeff": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:split": {
+  "refs": [
+   "lem:splitcount",
+   "lem:splitdirichletcoeff",
+   "prop:lattice"
+  ],
+  "inputs": []
+ },
+ "prop:level3": {
+  "refs": [],
+  "inputs": []
+ },
+ "cor:level3balance": {
+  "refs": [],
+  "inputs": [
+   "EXT_Davenport"
+  ]
+ },
+ "prop:orbits": {
+  "refs": [
+   "prop:level3"
+  ],
+  "inputs": [
+   "B4_similar_sublattices"
+  ]
+ },
+ "prop:mirror": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:beta": {
+  "refs": [
+   "prop:mirror"
+  ],
+  "inputs": [
+   "B11_model_statements"
+  ]
+ },
+ "prop:rotation": {
+  "refs": [
+   "prop:beta",
+   "prop:mirror"
+  ],
+  "inputs": []
+ },
+ "prop:marking": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:scalefree": {
+  "refs": [
+   "prop:beta"
+  ],
+  "inputs": []
+ },
+ "lem:HPcore": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:arithshift": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:primenolower": {
+  "refs": [
+   "prop:arithshift"
+  ],
+  "inputs": []
+ },
+ "thm:windowclosure": {
+  "refs": [
+   "prop:arithshift"
+  ],
+  "inputs": []
+ },
+ "thm:cofinalcore": {
+  "refs": [],
+  "inputs": []
+ },
+ "lem:finiteinterp": {
+  "refs": [],
+  "inputs": []
+ },
+ "thm:HP": {
+  "refs": [
+   "lem:HPcore",
+   "lem:finiteinterp"
+  ],
+  "inputs": []
+ },
+ "prop:density": {
+  "refs": [
+   "thm:HP"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "cor:HPfull": {
+  "refs": [
+   "prop:mirror",
+   "prop:orbits",
+   "thm:HP"
+  ],
+  "inputs": []
+ },
+ "prop:mult": {
+  "refs": [
+   "thm:HP"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "thm:A": {
+  "refs": [],
+  "inputs": [
+   "B1_explicit_formula_Weil",
+   "B2_zero_counting"
+  ]
+ },
+ "prop:inequiv": {
+  "refs": [
+   "lem:HPcore",
+   "thm:A",
+   "thm:HP"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "cor:leeyang": {
+  "refs": [
+   "thm:HP"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "thm:B": {
+  "refs": [],
+  "inputs": [
+   "B1_explicit_formula_Weil",
+   "CERT_log3_interval",
+   "W_odd_Weil_criterion"
+  ]
+ },
+ "prop:LY": {
+  "refs": [
+   "thm:B"
+  ],
+  "inputs": []
+ },
+ "prop:absorbL2nogo": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:absorbclosed": {
+  "refs": [
+   "prop:absorbL2nogo"
+  ],
+  "inputs": []
+ },
+ "prop:riggedzeroreq": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:absorb": {
+  "refs": [],
+  "inputs": [
+   "B8_quotient_construction",
+   "R_RH_GRH"
+  ]
+ },
+ "prop:E": {
+  "refs": [],
+  "inputs": []
+ },
+ "lem:galerkin": {
+  "refs": [],
+  "inputs": [
+   "B1_explicit_formula_Weil"
+  ]
+ },
+ "lem:fc": {
+  "refs": [],
+  "inputs": [
+   "B1_explicit_formula_Weil"
+  ]
+ },
+ "lem:resonantfc": {
+  "refs": [],
+  "inputs": []
+ },
+ "cor:resonant10": {
+  "refs": [],
+  "inputs": []
+ },
+ "thm:C": {
+  "refs": [
+   "lem:fc",
+   "lem:galerkin",
+   "thm:B"
+  ],
+  "inputs": [
+   "B1_explicit_formula_Weil",
+   "CERT_Liu_complex_certificate",
+   "W_odd_Weil_criterion"
+  ]
+ },
+ "prop:D": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:wall": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:windowstate": {
+  "refs": [
+   "prop:density"
+  ],
+  "inputs": [
+   "B5_deBranges_Krein",
+   "R_RH_GRH"
+  ]
+ },
+ "prop:width": {
+  "refs": [],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "thm:width": {
+  "refs": [
+   "prop:windowstate",
+   "thm:A"
+  ],
+  "inputs": []
+ },
+ "thm:transfer": {
+  "refs": [],
+  "inputs": []
+ },
+ "thm:admiss": {
+  "refs": [
+   "thm:transfer"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "cor:rh": {
+  "refs": [
+   "thm:A",
+   "thm:C",
+   "thm:admiss"
+  ],
+  "inputs": [
+   "EXT_Zhu",
+   "R_RH_GRH"
+  ]
+ },
+ "prop:shape": {
+  "refs": [
+   "prop:epstein"
+  ],
+  "inputs": []
+ },
+ "prop:gamow": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:jump": {
+  "refs": [
+   "prop:density"
+  ],
+  "inputs": []
+ },
+ "prop:shapejump": {
+  "refs": [
+   "prop:jump"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "prop:resonancetracking": {
+  "refs": [
+   "prop:shape"
+  ],
+  "inputs": []
+ },
+ "prop:shiftsize": {
+  "refs": [],
+  "inputs": [
+   "B3_Epstein_scattering",
+   "R_RH_GRH"
+  ]
+ },
+ "lem:LW": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:contactall": {
+  "refs": [
+   "lem:LW",
+   "prop:shiftsize"
+  ],
+  "inputs": [
+   "EXT_point_interactions"
+  ]
+ },
+ "prop:boxtracking": {
+  "refs": [
+   "lem:LW"
+  ],
+  "inputs": [
+   "B13_reciprocal_zeta_RH",
+   "B3_Epstein_scattering",
+   "EXT_point_interactions",
+   "R_RH_GRH"
+  ]
+ },
+ "thm:completion": {
+  "refs": [
+   "prop:beta",
+   "prop:density",
+   "prop:marking",
+   "prop:mirror",
+   "prop:riggedzeroreq",
+   "thm:HP"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "prop:bwflow": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:bwdual": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:rqaug": {
+  "refs": [
+   "prop:absorb",
+   "prop:density"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "prop:jumpOS": {
+  "refs": [],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "prop:relativeunique": {
+  "refs": [
+   "prop:beta",
+   "prop:jumpOS",
+   "prop:mirror"
+  ],
+  "inputs": []
+ },
+ "prop:rigidity": {
+  "refs": [
+   "prop:jump"
+  ],
+  "inputs": [
+   "R_RH_GRH"
+  ]
+ },
+ "prop:samplinglower": {
+  "refs": [],
+  "inputs": [
+   "B12_time_band_limiting",
+   "B2_zero_counting",
+   "NUM_gap_check",
+   "R_RH_GRH"
+  ]
+ },
+ "thm:effectiveFeshbach": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:string": {
+  "refs": [
+   "prop:mirror",
+   "thm:HP"
+  ],
+  "inputs": [
+   "B5_deBranges_Krein"
+  ]
+ },
+ "prop:compactshift": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:firstseg": {
+  "refs": [
+   "prop:string",
+   "thm:B"
+  ],
+  "inputs": [
+   "B6_Kato_typeB",
+   "B7_archimedean_positivity"
+  ]
+ },
+ "prop:short": {
+  "refs": [],
+  "inputs": []
+ },
+ "thm:condtransfer": {
+  "refs": [
+   "thm:transfer"
+  ],
+  "inputs": []
+ },
+ "prop:nogap": {
+  "refs": [
+   "thm:A",
+   "thm:transfer"
+  ],
+  "inputs": []
+ },
+ "prop:HP": {
+  "refs": [],
+  "inputs": []
+ },
+ "prop:count": {
+  "refs": [],
+  "inputs": []
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "run": 1062,
+  "status": "PASS_AFFINE_ENTIRE_GAMMA_ARITHMETIC_ACTION",
+  "input_dimension": 6,
+  "output_dimension": 12,
+  "precision_bits": 768,
+  "checks": {
+    "entire_gram_all_entries_overlap_dense": true,
+    "projection_all_entries_overlap_dense": true,
+    "gamma_arithmetic_entire_gram_all_entries_overlap_dense": true,
+    "gamma_arithmetic_projection_all_entries_overlap_dense": true,
+    "entire_gram_entry_checks": 36,
+    "projection_entry_checks": 72,
+    "gamma_arithmetic_entry_checks": 108,
+    "common_cells": 12,
+    "residual_diagonal_nonnegative": true,
+    "no_global_translation_coefficients": true
+  },
+  "representation": "common-cell bounded affine Legendre images; h*Image^*Image",
+  "scope": {
+    "arbitrary_selected_degree_api": true,
+    "large_G44_executed": false,
+    "gamma_arithmetic_combined": true,
+    "potential_pole_combined": false,
+    "RH_proved": false
+  },
+  "payload_sha256": "400daaa5f2ca96d470f658f96582aeebdc02c7d4954beea131a454115625871c"
+}

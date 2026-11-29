@@ -1,0 +1,470 @@
+{
+  "schema_version": 2,
+  "inventory_items": 75,
+  "mapped_with_proof_objects": 7,
+  "scope_review_pending_items": 47,
+  "fully_formalized_items": 6,
+  "open_items": 69,
+  "complete": false,
+  "gaps": [
+    {
+      "id": "prop:epstein",
+      "line": 257,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:lattice",
+      "line": 294,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Define the relevant Weil form and its admissible test class, then prove the stated off-centre-zero consequence., Do not infer indefiniteness from the growth of an extra prime amplitude alone."
+    },
+    {
+      "id": "cor:latticeprojection",
+      "line": 312,
+      "reason": "status=not-formalized; unresolved obligations remain: Give an exact definition of the unprojected torus form, the zeta Weil form, the residual, and the admissible test class., Prove the row/operator identity showing that the zeta(s-1) contribution is exactly the residual term., Construct admissible tests with both signs, or weaken/remove the claim that the residual is indefinite; absence of a termwise fixed sign is insufficient."
+    },
+    {
+      "id": "prop:split",
+      "line": 353,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Instantiate logarithmic differentiation for zeta on the stated nonvanishing domain and track all normalization terms., Define the Weil forms and test class and prove the explicit-formula transform doubles under the squared zeta factor., Formalize the diagonal Hecke action and its identification with the shear-free sector., Formalize the GL1/Bost-Connes interpretation if retained."
+    },
+    {
+      "id": "prop:level3",
+      "line": 383,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Identify the canonical four-point projective chart with the geometric cusp set of Gamma(3)., Formalize that the prime Hecke correspondence acts by the reduction of the stated integer matrix."
+    },
+    {
+      "id": "cor:level3balance",
+      "line": 399,
+      "reason": "status=not-formalized; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:orbits",
+      "line": 419,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Prove that self-similar square-lattice sublattices are exactly principal Gaussian ideals., Count ideals of norm n as sum_{d|n} chi_{-4}(d), and derive the Dedekind-zeta factorization., Prove the primitive-orbit lengths and the corresponding hexagonal-ring statements."
+    },
+    {
+      "id": "prop:mirror",
+      "line": 456,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Derive the ideal-factorization orbit lengths and the norm-ideal counting formula., Derive the mirror quotient orbit lengths; the ideal-theoretic ramification factorization at 2 is already proved., Prove the even/odd orbit traces and their zeta and L-function Dirichlet series."
+    },
+    {
+      "id": "prop:rotation",
+      "line": 510,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:marking",
+      "line": 845,
+      "reason": "status=finite-certificate; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:beta",
+      "line": 876,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "lem:HPcore",
+      "line": 985,
+      "reason": "paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:arithshift",
+      "line": 999,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:primenolower",
+      "line": 1034,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "thm:windowclosure",
+      "line": 1066,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "lem:finiteinterp",
+      "line": 1133,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Construct the bump function and prove the translation rule in Lean."
+    },
+    {
+      "id": "thm:HP",
+      "line": 1156,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:density",
+      "line": 1203,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations remain: Formalize local finiteness and the strictly increasing enumeration of distinct positive ordinates, including the lower endpoint needed by the exponential moment., Derive the coefficient moment from weighted-ell2 and the exponential moment, and instantiate the abstract uniqueness theorem., Connect orthogonality to all evaluation vectors to the zero-transform hypothesis and conclude density."
+    },
+    {
+      "id": "cor:HPfull",
+      "line": 1226,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:mult",
+      "line": 1244,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:inequiv",
+      "line": 1278,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "cor:leeyang",
+      "line": 1372,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Formalize thm:HP."
+    },
+    {
+      "id": "prop:LY",
+      "line": 1402,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:absorbL2nogo",
+      "line": 1465,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Formalize the multiplier formula and the density criterion."
+    },
+    {
+      "id": "prop:absorbclosed",
+      "line": 1485,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:riggedzeroreq",
+      "line": 1508,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:absorb",
+      "line": 1560,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:E",
+      "line": 1658,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Formalize the inertia argument for R with exactly one negative eigenvalue."
+    },
+    {
+      "id": "thm:A",
+      "line": 1685,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "thm:B",
+      "line": 1804,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "lem:galerkin",
+      "line": 1848,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "lem:fc",
+      "line": 1872,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Define the exact multiplier m_L, prime sum Sigma_L, cutoff Omega_L, threshold d_L, and integer J_L, and prove all required positivity/range hypotheses., Prove the digamma lower bounds, including the uniform low-frequency bound and the numerical constant in the high-frequency estimate., Define the zero-extension Fourier map U_L and time-band operator K_L; prove positivity, contraction, trace-class status, eigenvalue bounds, and the trace identity tr(K_L)=2 L Omega_L/pi., Derive the multiplier splitting inequality as a quadratic-form inequality on the stated domain., Use the eigenvalue-count bound to prove the spectral tail estimate after the first J_L eigenvectors, combine it with Ran(F_L), and establish the claimed coercivity on Ran(I-P_L), including domain and projection details."
+    },
+    {
+      "id": "lem:resonantfc",
+      "line": 1918,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "cor:resonant10",
+      "line": 1982,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "thm:C",
+      "line": 2015,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:D",
+      "line": 2137,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:wall",
+      "line": 2159,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:windowstate",
+      "line": 2212,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:width",
+      "line": 2272,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Formalize the Taylor-expansion width reading or restate it as an exact inequality."
+    },
+    {
+      "id": "thm:width",
+      "line": 2320,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "cor:rh",
+      "line": 2405,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:shape",
+      "line": 2451,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Prove the completed-zeta zeros in the stated strip correspond exactly, with multiplicity, to the relevant modular scattering poles., Prove the conjugation symmetry and that the indexed pole family exhausts the resonances quantified in the paper., Formalize the Eisenstein-series continuation and Lax--Phillips decay interpretation."
+    },
+    {
+      "id": "prop:gamow",
+      "line": 2500,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Construct and justify the Eisenstein generalized eigenstate in the stated rigged Hilbert space., Prove the meromorphic continuation, constant-term formula, outgoing condition, and non-L2 assertion., Prove the distributional Green identity and generalized-eigenvector equation on the declared test core., Formalize self-adjointness and nonnegativity of the modular Laplacian on the paper's Hilbert space."
+    },
+    {
+      "id": "prop:shapejump",
+      "line": 2542,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:resonancetracking",
+      "line": 2773,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:shiftsize",
+      "line": 2823,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:contactall",
+      "line": 2872,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "lem:LW",
+      "line": 2935,
+      "reason": "status=not-formalized; no Lean declaration; unresolved obligations remain: Define the hyperbolic Laplacian, its resolvent kernel, the renormalized diagonal value, branch conventions, and the domain on which these objects are defined., Prove the resolvent identity on the diagonal after cancellation of the logarithmic singularity, together with the kernel-vector norm identity used in the estimate., Prove the uniform image-sum estimate at u-prime = 2 + i t, including the Legendre-Q bound and the contribution of the identity and distinguished S images., Transfer the estimate from u-prime to the full strip uniformly and justify the uniform digamma difference bound."
+    },
+    {
+      "id": "prop:boxtracking",
+      "line": 2964,
+      "reason": "status=not-formalized; no Lean declaration; unresolved obligations remain: Define H_v, its resonances with multiplicity, the renormalized Green function, the Eisenstein term E(i,s), and the holomorphic function D used in the proof., Formalize the uniform RH/GRH-dependent bounds for zeta, L(s, chi_{-4}), E(i,s), and zeta(2s) in each stated strip, including pole and zero exclusions., Prove the off-center exclusion estimate for D and justify every uniform constant and region restriction., Formalize the argument-principle/Jensen step on the chosen rectangles and establish N_v(T) = N(T) + O(log T), including multiplicity and boundary-height conventions."
+    },
+    {
+      "id": "thm:completion",
+      "line": 3101,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:bwflow",
+      "line": 3128,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:bwdual",
+      "line": 3150,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:rqaug",
+      "line": 3171,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:jump",
+      "line": 3220,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:jumpOS",
+      "line": 3265,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Formalize the Osterwalder-Schrader reconstruction, density and the unitary uniqueness."
+    },
+    {
+      "id": "prop:relativeunique",
+      "line": 3310,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Complete prop:jumpOS uniqueness and prop:mirror."
+    },
+    {
+      "id": "prop:rigidity",
+      "line": 3385,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:samplinglower",
+      "line": 3470,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Replay the zero-gap check and the Lambda_0 eigenvalue bound in Lean or by a certified external computation."
+    },
+    {
+      "id": "prop:string",
+      "line": 4067,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:compactshift",
+      "line": 4142,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:firstseg",
+      "line": 4187,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "thm:transfer",
+      "line": 4312,
+      "reason": "status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:short",
+      "line": 4328,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "thm:condtransfer",
+      "line": 4340,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "thm:admiss",
+      "line": 4356,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "prop:nogap",
+      "line": 4425,
+      "reason": "status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited"
+    },
+    {
+      "id": "def:HPcandidate",
+      "line": 4464,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Define detReg as the regularized determinant of the stated operator and prove its analytic hypotheses., Replace primePowerTrace : Prop with the explicit prime-power trace formula, including Gamma and pole terms., Construct a candidate from the torus model and prove the spectral and trace data."
+    },
+    {
+      "id": "prop:HP",
+      "line": 4478,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Make the trace and determinant predicates in def:HPcandidate mathematically precise., Construct a torus candidate satisfying the stated spectral and arithmetic conditions."
+    },
+    {
+      "id": "prop:count",
+      "line": 4528,
+      "reason": "status=conditional-kernel; unresolved obligations remain: Prove the operator-specific lower bounds N_Hwg(E) >= c E^(11n/2) and N_Hwr(E) >= c E^(6n) from a fully specified Hamiltonian and operator domain., Formalize the min--max comparison and compact-box Dirichlet/oscillator counting estimates used to derive those lower bounds., Specify and justify the four real oscillator coordinates per node needed for the E^4 factor; the model text states two Fourier modes but does not make the real-coordinate multiplicity explicit in the Hamiltonian domain., Define the rotor edge weights g_e and the constant J, and prove the bound 0 <= V_rot <= 2 J |E| used in the H_wr comparison., Specify the shape-space chart or orbifold domain on which the compact box K=[-1,1]^3 and Dirichlet restriction are valid., Formalize or explicitly import the Riemann--von Mangoldt asymptotic with the exact counting convention, yielding a finite limit for N_zeta(E)/(E log E)."
+    }
+  ],
+  "curated_scope_claims": 27,
+  "fully_formalized_scope_claims": 5,
+  "scope_claim_gaps": [
+    {
+      "id": "r1_nonpointwise",
+      "line": 1457,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "r1_regularized_quotient",
+      "line": 1459,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "r2_window_jets",
+      "line": 1545,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "r2_xi_growth",
+      "line": 1547,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "r2_hw_under_rh",
+      "line": 1550,
+      "reason": "declaration absent from AxiomAudit.lean; outstanding obligation remains"
+    },
+    {
+      "id": "r4_certificate_extension",
+      "line": 1835,
+      "reason": "declaration absent from AxiomAudit.lean; outstanding obligation remains"
+    },
+    {
+      "id": "r5_local_dimension",
+      "line": 2035,
+      "reason": "declaration absent from AxiomAudit.lean; outstanding obligation remains"
+    },
+    {
+      "id": "r6_chain_endpoint_rule",
+      "line": 4095,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "r6_q92_point_mass",
+      "line": 4118,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "r6_translation_norm",
+      "line": 4126,
+      "reason": "outstanding obligation remains"
+    },
+    {
+      "id": "r6_restricted_shift_norm",
+      "line": 4131,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "r6_nonanalytic_family",
+      "line": 4134,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "r6_form_topology",
+      "line": 4136,
+      "reason": "declaration absent from AxiomAudit.lean; outstanding obligation remains"
+    },
+    {
+      "id": "r7_sufficient_transfer",
+      "line": 4453,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "nearby_exact_realization_no_go",
+      "line": 1442,
+      "reason": "declaration absent from AxiomAudit.lean; outstanding obligation remains"
+    },
+    {
+      "id": "nearby_window_rate",
+      "line": 1612,
+      "reason": "declaration absent from AxiomAudit.lean; outstanding obligation remains"
+    },
+    {
+      "id": "nearby_galerkin_real_zero_spectrum",
+      "line": 1598,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "nearby_fixed_radius_certificates",
+      "line": 1841,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "nearby_eh_equivalences",
+      "line": 2049,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "nearby_local_gauge_obstruction",
+      "line": 2070,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "nearby_place_coupling_obstruction",
+      "line": 2070,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    },
+    {
+      "id": "nearby_termwise_failure",
+      "line": 2070,
+      "reason": "no Lean declaration; outstanding obligation remains"
+    }
+  ]
+}

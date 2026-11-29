@@ -1,0 +1,2421 @@
+{
+  "allowed": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "forbidden_or_unlisted": [],
+  "expected_declarations": 268,
+  "mapped_declarations": 231,
+  "mapped_declarations_missing_from_audit": [],
+  "reported_declarations": 264,
+  "missing_declarations": [],
+  "unexpected_declarations": [],
+  "per_declaration": [
+    {
+      "name": "IntegratedPaper.indicator_le_quadratic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.codim_constant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.residual_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.positive_short",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.cofinal_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.width_double_exponential",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.wave_shape_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.count_ge_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.coercive_from_spectral_tail",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Level3.level3_sign",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Level3.integerMatrixSign_eq_chi3",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Level3.finProjectiveEquiv",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Level3.projectiveAct_eq_projectiveMobius",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Level3.act_matches_projective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Torsion.sum_exactOrder_eq_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Chain.width_double_exponential",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Transfer.residual_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Transfer.residual_lower_bound_of_coercive_decomposition",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Transfer.positive_short",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Transfer.cofinal_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Transfer.compact_support_fits_cofinal_window",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Transfer.compact_core_nonnegative_from_restrictions",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Transfer.cofinal_windows_nonnegative_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.RotationHolonomy.d4Rotation_isD4Rotation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.RotationHolonomy.fourthPhase_rotation_invariant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Christoffel.christoffel_le_test",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Christoffel.zero_coefficient_sq_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "TorusModel.wave_shape_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "TorusModel.wave_shape_eq_two_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "TorusModel.D4.quartic_formula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "TorusModel.D4.root_sum_is_grouped",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "TorusModel.D4.weighted_root_sum_Q4",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "TorusModel.D4.source_weight_definition_exact",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.scale_free_exp_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.critical_line_of_selfAdjoint_HP_candidate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.no_uniform_gap_of_exact_transfer",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.resonance_sign_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.jump_weightedGram_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.continuous_clock_eq_log",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Arithmetic.scale_free_exp_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Arithmetic.relationHaarCompletion_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Arithmetic.exp_translation_invariant_iff_exponent_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Arithmetic.all_index_scale_free_exp_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.critical_line_of_complete_real_spectrum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.no_uniform_gap_of_exact_transfer",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.coercive_lower_le_target_upper_of_exact_bottoms",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.exp_neg_alpha_mul_mul_exp_lt_of_threshold",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.exp_neg_alpha_mul_mul_exp_eventually_lt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.no_exact_coercive_transfer_past_exp_threshold",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.higgs_coefficient_arbitrarily_small",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.fixed_higgs_coefficient_eventually_exceeds_exp",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.no_uniform_positive_higgs_coefficient",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Spectral.effectiveFeshbach_epsilon_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.AffineObstruction.affine_twoBlock_counterexample",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Resonance.lower_pole_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Resonance.spectral_parameter_identity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Resonance.quarter_width_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Resonance.uniform_width_iff_all_critical_on",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Resonance.spectral_parameter_im",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Resonance.spectral_parameter_im_neg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Resonance.spectral_parameter_ne_real",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.JumpHamiltonian.weightedGram_nonnegative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.JumpHamiltonian.continuous_clock_eq_log",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Interfaces.HilbertPolyaCandidate.critical_line",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Interfaces.selfAdjoint_eigenvalue_im_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Interfaces.no_selfAdjoint_eigenvector_at_shape_resonance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.shearFreePairs_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.fifthPower_lower_bound_incompatible_with_riemann_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.fifthPower_lower_bound_incompatible_with_riemann_scale",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.counting_growth_conflicts_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.oscillator_counting_exponent_ge_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.rotor_counting_exponent_ge_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.oscillator_counting_growth_conflicts_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.rotor_counting_growth_conflicts_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "IntegratedPaper.affine_counting_growth_conflicts_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.tendsto_eventually_le_abs_limit_add_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.fifthPower_lower_bound_incompatible_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.fifth_le_rpow_of_ge_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.oscillatorExponent_ge_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.rotorExponent_ge_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.rpow_lower_bound_incompatible_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.oscillator_counting_growth_conflicts_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.rotor_counting_growth_conflicts_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.affine_rescaling_preserves_fifth_power_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.CountingObstruction.affine_rescaling_count_conflicts_with_finite_normalized_limit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Hecke.shearFreePairs_card",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Hecke.hnfMatrixCount_eq_divisorSum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Hecke.hnfMatrixCount_eq_sigma_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Hecke.hnfMatrixCount_eq_zeta_mul_id",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Hecke.lseries_hnfMatrixCount_eq_riemannZeta_mul_shift",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Hecke.splitCount_eq_tau",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.shearFreeHNFEquivFactors",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.shearFreeHNF_card_eq_tau",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.exists_hnf_rowSpan_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.rowSpan_injective",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.rowSpan_index_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.existsUnique_hnf_rowSpan_eq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.hnfEquivFiniteIndexSublattice",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.quotientCard_eq_index",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HNF.quotientCard_hnfToFiniteIndex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Hecke.tau_eq_zeta_dirichlet_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.completedXi_one_sub",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.completedXi_eq_entireFormula",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.differentiable_completedXi",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.completedXi_zero_iff_riemannZeta_zero_of_pos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.completedXi_zero_iff_riemannZeta_zero_of_criticalStrip",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.completedXi_ne_zero_of_one_le_re",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.XiZerosOnCriticalLine_iff_RiemannHypothesis",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.shiftedXiProduct_two_sub",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.shiftedXiProduct_zero_real_part",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ShiftedXi.shiftedXiProduct_zero_distance",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HopfCandidate.determinantTwo_misses_prime_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HopfCandidate.primePower_orbit_length",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.HopfCandidate.hopfConnectionPhi_hasDerivAt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ArithmeticShift.heckeTranslate_mul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ArithmeticShift.symmetricTranslate_cos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ArithmeticShift.finiteSymmetricKernel_cos",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ArithmeticShift.finiteSymmetricKernel_constant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.ArithmeticShift.compactSupport_shift_overlap_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Christoffel.christoffel",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Christoffel.ratioSet_bddBelow",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.codim_constant",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.indicator_le_quadratic",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Interfaces.ExactDictionary",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Interfaces.HilbertPolyaCandidate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Transfer.WindowCoreTest",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.all_claims",
+      "axioms": [],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finiteIndexSublattice_count_eq_sigma_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.latticeCount_eq_hnfMatrixCount",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.lseries_actual_sublattice_count_eq_riemannZeta_mul_shift",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.lseries_tau_eq_riemannZeta_sq",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.negative_log_derivative_square",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.split_count_eq_tau",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.all_lattice_count_differs_from_zeta_coefficient_at_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianConjugation_toComplex",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianConjugation_preserves_complex_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_multiplication_matrix_apply",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_multiplication_matrix_det",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_algebra_norm_eq_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_principal_ideal_index",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_ideal_has_norm_generator",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_involutive",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_absNorm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span_fixed_iff_associated",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_fixed_iff_generator_associated",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_prime_ideal_over_rational_prime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_inert_prime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_split_factor_or",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_ramified_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_classification",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_mirror_orbit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span_natCast",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_rational_prime_iff_mod_four_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_rational_prime_not_prime_of_mod_four_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_pair_mul_conjugate",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_split_factorization_of_prime_mod_four_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_irreducible_of_prime_norm",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_prime_of_prime_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_split_factor_primes_of_prime_mod_four_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_two_conjugate_factorization",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_two_factor_is_prime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_two_conjugate_factors_associated",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_two_factors_associated",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_isPrime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_factorization",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_split_prime_ideals_are_distinct",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_mirror_pair",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_mirror_fixed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_inert_prime_ideal_of_mod_four_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_rational_prime_ideal_classification",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.chi3_multiplicative",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.chi3_sum_units_mod_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.chi3_sum_all_residues_mod_three",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.level3_sign_concrete",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.step_norm_lower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.sampling_lower_bound",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hole_step_norm_lower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.countMain_hasDerivAt",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.weighted_density",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.weighted_density_shift_invariant_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.scalefree_similarity",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.scalefree_all_index",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.effective_feshbach",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.christoffel",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.christoffel_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.eigvec_zero_value_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.disc_le",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.bilin_symm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.qf_add_smul",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.qf_cauchy_schwarz",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.qf_vecMulVec",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.odd_R_ge_Q",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.odd_psd_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.even_structure",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.det_add_rank_one",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.jumpCov",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.jump_gram",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.jump_reflection_positive",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.relation_length",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.duality_fixed_line",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.zeta_sub_two_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.leeyang_line",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.zeta_analyticOnNhd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.zeta_zeros_isolated",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.zeta_zeros_countable",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.critical_line_zero_set_null",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.exp_ne_of_small",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.exists_spacing_det_ne_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finite_interpolation",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.quad_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.galerkin_psd_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.nonneg_of_closure",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.galerkin_criterion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.kern_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.hasDerivAt_antider",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.kern_antitoneOn",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.integral_kern",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.antider_le_partialSum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.antider_lower",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.series_ge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.neg_antider_ge",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.digamma_bounds",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.primePart_le_SigmaL",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.mult_ge_m0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.mult_ge_beta",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.split_integral",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.spectral_tail",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.fc_final",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.schur_nonneg_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.Window.theoremC",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussian_prime_ideal_conjugation_fixed_iff",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_tailCompact_translate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_translate_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_even_translation_obstruction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_smoothCompact_translate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_even_translation_witness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.lem_HPcore",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_tailCompact_of_hasCompactSupport",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_even_smoothCompact_translation_obstruction",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_smoothCompact_translate",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_even_translation_witness",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.lem_HPcore",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.scalarComplement_square_completion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.scalarComplement_attains_short",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.scalar_short_nonneg_of_full_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianChi4_mul",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianChi4_prime_pow",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.gaussianChi4_prime_power_local_sum",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.laplaceCoefficient_zero_of_scaledLimit",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.laplaceTailCoefficient_zero_of_tannery",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.laplaceCoefficients_zero_of_zeroTransform",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finiteMatrix_inverse_unique",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finiteMatrix_inverse_transpose",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finiteMatrixQuadraticForm_add",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finiteComplement_square_completion",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finiteMatrixQuadraticForm_nonneg_of_posDef",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finiteComplement_attains_short",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.finiteSchur_short_nonneg_of_full_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.formFiberShort_nonneg_of_full_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.formFiberShort_nonneg_of_full_nonneg",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_l2_translate_continuous",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_l2_translate_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_l2_translate_ae_representative",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_l2_translate_difference_le_two",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_l2_translate_norm_tendsto_zero",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    },
+    {
+      "name": "WindowWeil.Paper.Concrete.hpCore_l2_any_invariant_measure_norm",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "unlisted_axioms": []
+    }
+  ],
+  "lean_exit_code": 0
+}

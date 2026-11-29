@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "lean-kernel-proof": "Checked by Lean; may discharge only the declaration stated in the paper--Lean ledger.",
+    "certified-computation": "Outward-rounded or exact certificate with an independently checkable finite claim.",
+    "finite-check": "Deterministic finite or symbolic check; evidence for the stated finite instance, not an infinite theorem.",
+    "numerical-reproduction": "High-precision numerical reproduction; not a proof.",
+    "exploratory-simulation": "Model exploration or fit; not a proof and not a certificate.",
+    "library": "Shared implementation imported by other scripts; it makes no standalone claim."
+  },
+  "groups": [
+    {
+      "class": "certified-computation",
+      "paper_scope": "Theorem A: certified bounds on the grid L = 3, 3.5, ..., 8, 9, ..., 12 and the uniform bound for L >= 13",
+      "scripts": [
+        "R1_arb.py",
+        "R1_analytic.py"
+      ],
+      "outputs": [
+        "R1_check_grid.jsonl",
+        "R1_derivation.md"
+      ],
+      "commands": [
+        "python R1_arb.py 3 3.5 4 4.5 5 5.5 6 6.5 7 7.5 8 9 10 11 12 > R1_check_grid.jsonl",
+        "python R1_analytic.py 1 0.448 0.22 13",
+        "python R1_analytic.py 1.1 0.47 0.15 13"
+      ],
+      "expected": "every row ok, grid_chain_ok true, part C ok; alpha_min 0.2269 and C 8.11 for the first bound"
+    },
+    {
+      "class": "certified-computation",
+      "paper_scope": "Certified resonant-head cover and variance bound",
+      "scripts": [
+        "resonant_head/certify_resonant_measure.py",
+        "resonant_head/certify_resonant_variance.py"
+      ],
+      "outputs": [
+        "resonant_head/CERTIFICATE.json",
+        "resonant_head/VARIANCE_CERTIFICATE.json"
+      ]
+    },
+    {
+      "class": "finite-check",
+      "paper_scope": "Finite arithmetic, orbit, marking, and symmetry identities",
+      "scripts": [
+        "artin_check.py",
+        "hexagonal_vacuum.py",
+        "hopf_lift.py",
+        "lemniscate_mirror.py",
+        "marking_check.py",
+        "orbit_check.py",
+        "rotation_sectors.py",
+        "scale_free.py",
+        "sign_candidates.py",
+        "split_check.py",
+        "theta_check.py"
+      ],
+      "outputs": [
+        "hexagonal_vacuum.json",
+        "hopf_lift.json",
+        "lemniscate_mirror.json",
+        "rotation_sectors.json"
+      ]
+    },
+    {
+      "class": "numerical-reproduction",
+      "paper_scope": "Numerical checks of analytic formulas and displayed constants",
+      "scripts": [
+        "absorption_check.py",
+        "archimedean_kernel.py",
+        "beta_and_wall.py",
+        "casimir_check.py",
+        "contact_neighbours.py",
+        "contact_offstrip.py",
+        "counting_check.py",
+        "energy_jump.py",
+        "epstein_check.py",
+        "epstein_vacuum.py",
+        "hole_sampling.py",
+        "inverted_oscillator.py",
+        "sampling_lower_bound.py",
+        "shift_size.py",
+        "shape_jump.py",
+        "two_candidates.py",
+        "two_sided_rate.py",
+        "vacuum_well_diagnostic.py",
+        "vacuum_well_shift.py",
+        "wall_near_miss.py",
+        "width_parameters.py",
+        "zeta_prime_threshold.py"
+      ],
+      "outputs": [
+        "contact_neighbours.json",
+        "contact_offstrip.json",
+        "energy_jump.json",
+        "epstein_vacuum.json",
+        "hole_sampling.json",
+        "inverted_oscillator.json",
+        "sampling_lower_bound.json",
+        "shape_jump.json",
+        "shift_size.json",
+        "two_candidates.json",
+        "two_sided_rate.json",
+        "vacuum_well_diagnostic.json",
+        "vacuum_well_shift.json",
+        "wall_near_miss.json",
+        "width_parameters.json",
+        "zeta_prime_threshold.json"
+      ]
+    },
+    {
+      "class": "exploratory-simulation",
+      "paper_scope": "Candidate Hamiltonians, scattering simulation, fits, and finite-window diagnostics",
+      "scripts": [
+        "breathing_sqrt_test.py",
+        "landau_xp_test.py",
+        "shape_scattering_sim.py",
+        "string_candidates.py",
+        "string_density.py",
+        "string_density_fit.py",
+        "window_christoffel.py",
+        "window_consistency.py",
+        "window_slope.py",
+        "window_width.py"
+      ],
+      "outputs": [
+        "breathing_sqrt_1.314_1.0_-0.828.json",
+        "breathing_sqrt_1.3204_1.0_0.0.json",
+        "landau_xp_test.json",
+        "reach.json",
+        "shape_scattering_sim_6.0_21.5.json",
+        "shape_scattering_sim_6.0_25.0.json",
+        "shape_tau_6.0_21.5.dat",
+        "window_slope_lam11_N12.json",
+        "window_slope_lam4_N12.json",
+        "window_slope_lam6_N12.json",
+        "window_slope_lam8_N12.json",
+        "window_slope_lam8_N16.json",
+        "window_slope_lam9.5_N12.json"
+      ]
+    },
+    {
+      "class": "library",
+      "paper_scope": "Shared window-form Galerkin assembly",
+      "scripts": [
+        "qw_fast.py"
+      ],
+      "outputs": []
+    }
+  ],
+  "smoke_commands": [
+    [
+      "python",
+      "vacuum_well_diagnostic.py"
+    ],
+    [
+      "python",
+      "string_density_fit.py"
+    ]
+  ]
+}

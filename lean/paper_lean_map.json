@@ -1,0 +1,1215 @@
+{
+  "schema_version": 1,
+  "paper": "integrated",
+  "lean_version": "4.36.0",
+  "mathlib_tag": "v4.36.0",
+  "statuses": [
+    "proved",
+    "conditional-kernel",
+    "finite-certificate",
+    "not-formalized"
+  ],
+  "entries": [
+    {
+      "paper": "Lemma finite codimension: scalar counting inequality",
+      "label": "lem:fc",
+      "lean": [
+        "WindowWeil.indicator_le_quadratic",
+        "WindowWeil.count_ge_le",
+        "WindowWeil.codim_constant",
+        "WindowWeil.coercive_from_spectral_tail",
+        "WindowWeil.Paper.Concrete.Window.primePart_le_SigmaL",
+        "WindowWeil.Paper.Concrete.Window.digamma_bounds",
+        "WindowWeil.Paper.Concrete.Window.mult_ge_m0",
+        "WindowWeil.Paper.Concrete.Window.mult_ge_beta",
+        "WindowWeil.Paper.Concrete.Window.split_integral",
+        "WindowWeil.Paper.Concrete.Window.spectral_tail",
+        "WindowWeil.Paper.Concrete.Window.fc_final"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "finite eigenvalue family",
+        "each eigenvalue lies in [0,1]",
+        "d > 0"
+      ],
+      "missing": "The scalar threshold count, digamma comparison under the stated series/constant hypotheses, multiplier estimates under the digamma lower bounds, abstract integral split, summable spectral-tail estimate, and final algebraic coercivity step are formalized. The concrete prolate operator, exact multiplier split, certified constants, Bessel/head orthogonality estimates, and coercivity on the actual complement remain open.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Define the exact multiplier m_L, prime sum Sigma_L, cutoff Omega_L, threshold d_L, and integer J_L, and prove all required positivity/range hypotheses.",
+        "Prove the digamma lower bounds, including the uniform low-frequency bound and the numerical constant in the high-frequency estimate.",
+        "Define the zero-extension Fourier map U_L and time-band operator K_L; prove positivity, contraction, trace-class status, eigenvalue bounds, and the trace identity tr(K_L)=2 L Omega_L/pi.",
+        "Derive the multiplier splitting inequality as a quadratic-form inequality on the stated domain.",
+        "Use the eigenvalue-count bound to prove the spectral tail estimate after the first J_L eigenvectors, combine it with Ran(F_L), and establish the claimed coercivity on Ran(I-P_L), including domain and projection details."
+      ],
+      "scope_note": "The Lean declarations formalize the finite scalar threshold count and the final algebraic coercivity implication, conditional on the multiplier split and spectral-tail estimate; they do not prove those analytic hypotheses or Lemma lem:fc as stated."
+    },
+    {
+      "paper": "Proposition level-3 Hecke sign",
+      "label": "prop:level3",
+      "lean": [
+        "WindowWeil.Level3.level3_sign",
+        "WindowWeil.Level3.integerMatrixSign_eq_chi3",
+        "WindowWeil.Level3.finProjectiveEquiv",
+        "WindowWeil.Level3.projectiveAct_eq_projectiveMobius",
+        "WindowWeil.Level3.act_matches_projective",
+        "WindowWeil.Paper.Concrete.level3_sign_concrete",
+        "WindowWeil.Paper.Concrete.chi3_multiplicative",
+        "WindowWeil.Paper.Concrete.chi3_sum_units_mod_three",
+        "WindowWeil.Paper.Concrete.chi3_sum_all_residues_mod_three"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "prime p with p != 3",
+        "integer 2x2 matrix with determinant p",
+        "reduction of the matrix modulo 3"
+      ],
+      "missing": "The geometric identification of the four points with the cusps of Gamma(3), and the Hecke-correspondence-to-matrix-action bridge, are not formalized.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Identify the canonical four-point projective chart with the geometric cusp set of Gamma(3).",
+        "Formalize that the prime Hecke correspondence acts by the reduction of the stated integer matrix."
+      ],
+      "scope_note": "The finite projective-chart sign theorem is proved, including the integer determinant p and chi_3(p) formula; the manuscript's modular-curve realization remains open."
+    },
+    {
+      "paper": "Torsion marking identity",
+      "label": "prop:marking",
+      "lean": [
+        "WindowWeil.Torsion.sum_exactOrder_eq_sq"
+      ],
+      "status": "finite-certificate",
+      "assumptions": [
+        "1 <= n <= 12"
+      ],
+      "missing": "The general Jordan-totient identity for all n is not formalized here."
+    },
+    {
+      "paper": "Width of concentration plus Theorem A input",
+      "label": "prop:width",
+      "lean": [
+        "WindowWeil.Christoffel.christoffel",
+        "WindowWeil.Christoffel.christoffel_le_test",
+        "WindowWeil.Christoffel.ratioSet_bddBelow",
+        "WindowWeil.Christoffel.zero_coefficient_sq_le",
+        "WindowWeil.Paper.Concrete.christoffel",
+        "WindowWeil.Paper.Concrete.christoffel_le",
+        "WindowWeil.Paper.Concrete.eigvec_zero_value_le"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "Under RH, W[g] is the zero sum sum m_rho |g^(gamma_rho)|^2 (external, explicit formula with the cited RH)."
+      ],
+      "missing": "The third statement (order-of-magnitude peak width via Taylor expansion) is not formalized.",
+      "scope_note": "The abstract Christoffel variational inequalities are formalized. The manuscript's concrete test-class identification, RH-dependent zero-sum input, and quantitative width estimate remain open.",
+      "unresolved_obligations": [
+        "Formalize the Taylor-expansion width reading or restate it as an exact inequality."
+      ],
+      "claim_scope_verified": true
+    },
+    {
+      "paper": "Positive short",
+      "label": "prop:short",
+      "lean": [
+        "WindowWeil.Transfer.positive_short",
+        "IntegratedPaper.positive_short",
+        "WindowWeil.Paper.Concrete.scalarComplement_square_completion",
+        "WindowWeil.Paper.Concrete.scalarComplement_attains_short",
+        "WindowWeil.Paper.Concrete.scalar_short_nonneg_of_full_nonneg",
+        "WindowWeil.Paper.Concrete.finiteMatrix_inverse_unique",
+        "WindowWeil.Paper.Concrete.finiteMatrix_inverse_transpose",
+        "WindowWeil.Paper.Concrete.finiteMatrixQuadraticForm_add",
+        "WindowWeil.Paper.Concrete.finiteComplement_square_completion",
+        "WindowWeil.Paper.Concrete.finiteMatrixQuadraticForm_nonneg_of_posDef",
+        "WindowWeil.Paper.Concrete.finiteComplement_attains_short",
+        "WindowWeil.Paper.Concrete.finiteSchur_short_nonneg_of_full_nonneg",
+        "WindowWeil.Paper.Concrete.formFiberShort_nonneg_of_full_nonneg"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "Broad operator/block statement remains conditional on a minimizer and identification of the short.",
+        "For the proved codimension-one specialization, the eliminated scalar coefficient c is strictly positive and the full scalar block form is nonnegative."
+      ],
+      "missing": "The abstract form-domain lower envelope is proved nonnegative on every nonempty complement fiber from nonnegativity of the full form. This order implication needs neither closedness, coercivity, nor attainment. It does not identify a concrete operator domain or show that the fiber infimum equals its operator Schur complement. The separate finite-dimensional and scalar kernels have their stated hypotheses; the manuscript closed form, domain matching, complement coercivity, and infinite-dimensional minimizer remain open.",
+      "scope_note": "The scalar specialization does not discharge the full Proposition prop:short."
+    },
+    {
+      "paper": "Admissibility of microscopic actions",
+      "label": "thm:admiss",
+      "lean": [
+        "WindowWeil.Transfer.residual_nonnegative",
+        "IntegratedPaper.residual_nonnegative"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "exact pullback decomposition",
+        "Weil-form positivity",
+        "nonnegative residual"
+      ],
+      "missing": "Under RH and the manuscript odd Weil criterion, positivity follows from an exact linear pullback and a nonnegative residual decomposition. The source-native dictionary and residual bound are not constructed. The equality clause additionally needs the pullback to extend as a form isometry; the limit clause additionally assumes uniform lower boundedness and Mosco convergence."
+    },
+    {
+      "paper": "Cofinal positivity passage",
+      "label": "thm:condtransfer",
+      "lean": [
+        "WindowWeil.Transfer.cofinal_nonnegative",
+        "IntegratedPaper.cofinal_nonnegative"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "every vector is assigned a compatible scale",
+        "exact agreement at that scale",
+        "positivity at every scale"
+      ],
+      "missing": "At fixed scale the implication assumes an exact dictionary and nonnegative closed torus form. The limit conclusion further assumes compatible dictionaries along an exhaustion and Mosco convergence to the stated closed form. The dictionaries, torus positivity, and convergence result are not constructed here."
+    },
+    {
+      "paper": "All-index translations and compact-core local finiteness",
+      "label": "prop:arithshift",
+      "lean": [
+        "WindowWeil.ArithmeticShift.heckeTranslate_mul",
+        "WindowWeil.ArithmeticShift.finiteSymmetricKernel_cos",
+        "WindowWeil.ArithmeticShift.compactSupport_shift_overlap_zero"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "finite index family for the multiplier identity",
+        "compact support for local finiteness"
+      ],
+      "missing": "The L2 adjoint statement and the manuscript's analytic prime weights are not formalized."
+    },
+    {
+      "paper": "Prime block has no cutoff-uniform lower bound",
+      "label": "prop:primenolower",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "Euler divergence and the Fourier-packet approximation are proved only in the manuscript."
+    },
+    {
+      "paper": "Unconditional fixed-window closure",
+      "label": "thm:windowclosure",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "Digamma multiplier bounds and bounded-perturbation form theory are not formalized."
+    },
+    {
+      "paper": "Cofinal positivity needs no uniform gap",
+      "label": "thm:cofinalcore",
+      "lean": [
+        "WindowWeil.Transfer.WindowCoreTest",
+        "WindowWeil.Transfer.compact_support_fits_cofinal_window",
+        "WindowWeil.Transfer.cofinal_windows_nonnegative_iff",
+        "IntegratedPaper.cofinal_nonnegative"
+      ],
+      "status": "proved",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [],
+      "scope_note": "Exact compact-core positivity equivalence under cofinal radii and restriction consistency; no positivity or concrete Weil-form instantiation is asserted by this theorem.",
+      "assumptions": [
+        "cofinal anchor radii",
+        "window forms are exact restrictions of the global form",
+        "window tests are compactly supported members of the chosen core"
+      ],
+      "missing": "The compact-core equivalence itself is proved. Instantiating the generic core and forms with the manuscript's concrete C_c^infinity Weil forms, and proving their positivity, are separate obligations; this theorem assumes no positivity."
+    },
+    {
+      "paper": "Square-torus wave-shape minimum",
+      "label": "sec:model",
+      "lean": [
+        "TorusModel.wave_shape_lower_bound",
+        "TorusModel.wave_shape_eq_two_iff"
+      ],
+      "status": "proved",
+      "assumptions": [],
+      "missing": "This is the finite analytic model identity, not operator self-adjointness or a spectral theorem."
+    },
+    {
+      "paper": "D4 quartic and source weight",
+      "label": "sec:model",
+      "lean": [
+        "TorusModel.D4.quartic_formula",
+        "TorusModel.D4.weighted_root_sum_Q4",
+        "TorusModel.D4.source_weight_definition_exact"
+      ],
+      "status": "proved",
+      "assumptions": [
+        "beta = 1 is a model input"
+      ],
+      "missing": "The physical derivation of beta = 1 is not proved."
+    },
+    {
+      "paper": "Theorem A collapse",
+      "label": "thm:A",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "Analytic estimates and interval certificates are outside the current Lean project."
+    },
+    {
+      "paper": "Theorem B positivity at log 3",
+      "label": "thm:B",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "The Arb certificate has not been imported into Lean."
+    },
+    {
+      "paper": "Theorem C effective-head equivalence",
+      "label": "thm:C",
+      "lean": [
+        "WindowWeil.Paper.Concrete.Window.schur_nonneg_iff",
+        "WindowWeil.Paper.Concrete.Window.theoremC"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "RH-to-core positivity and the converse Weil criterion",
+        "surjective residual map and exact kernel/coupling identities",
+        "core positivity equivalent to positivity on the declared form domain",
+        "finite-anchor certificates for 2 ≤ k ≤ 9"
+      ],
+      "missing": "The abstract Schur-complement equivalence and anchor-tail implication are formalized conditionally. The exact manuscript operators, residual surjectivity, core-to-form identity, explicit-formula/Weil inputs, and finite-anchor certificates must still be supplied and verified; this is not a full proof of Theorem C."
+    },
+    {
+      "paper": "Resonant-set finite codimension",
+      "label": "lem:resonantfc",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "The arbitrary measurable-band trace-class projector and its eigenvalue count are proved on paper and by Arb certificates, not in Lean."
+    },
+    {
+      "paper": "Certified resonant head at the first open anchor",
+      "label": "cor:resonant10",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [
+        "exact k=10 multiplier",
+        "Arb outward-rounded sublevel cover",
+        "Si/Ci variance identity"
+      ],
+      "missing": "The certificate bounds the complement codimension but does not prove positivity of the remaining 17127-dimensional head."
+    },
+    {
+      "paper": "Effective Feshbach lower bound",
+      "label": "thm:effectiveFeshbach",
+      "lean": [
+        "WindowWeil.Paper.Concrete.effective_feshbach",
+        "WindowWeil.Spectral.effectiveFeshbach_epsilon_bounds"
+      ],
+      "status": "proved",
+      "assumptions": [
+        "Functional calculus of C: R = C^{1/2} with <Cy,y> = |Ry|^2 and T* = C^{-1/2}B* with Re<By,x> = <Ry,T*x> (external)."
+      ],
+      "missing": "Nothing beyond the external inputs listed under assumptions.",
+      "scope_note": "Stated over real inner product spaces, which covers complex Hilbert spaces through the real part of the inner product. The manuscript constant is proved unchanged.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": []
+    },
+    {
+      "paper": "Unitary transfer of closed forms",
+      "label": "thm:transfer",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "The present project formalizes only the elementary positivity kernel, not Kato representation theory."
+    },
+    {
+      "paper": "Corrected Hilbert--Polya core",
+      "label": "thm:HP",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [
+        "standing external RH input in the manuscript"
+      ],
+      "missing": "Rigged-space construction, multiplicities, and spectral realization are not formalized."
+    },
+    {
+      "paper": "Scale-free relations select the Hagedorn point",
+      "label": "prop:scalefree",
+      "lean": [
+        "IntegratedPaper.scale_free_exp_iff",
+        "WindowWeil.Arithmetic.all_index_scale_free_exp_iff",
+        "WindowWeil.Arithmetic.exp_translation_invariant_iff_exponent_zero",
+        "WindowWeil.Arithmetic.relationHaarCompletion_iff",
+        "WindowWeil.Arithmetic.scale_free_exp_iff",
+        "WindowWeil.Paper.Concrete.countMain_hasDerivAt",
+        "WindowWeil.Paper.Concrete.scalefree_all_index",
+        "WindowWeil.Paper.Concrete.scalefree_similarity",
+        "WindowWeil.Paper.Concrete.weighted_density",
+        "WindowWeil.Paper.Concrete.weighted_density_shift_invariant_iff"
+      ],
+      "status": "proved",
+      "assumptions": [
+        "Main terms of the counts: #ideals of Z[i] of norm <= X ~ (pi/4) X, and sum_{n<=X} sigma_1(n) ~ (pi^2/12) X^2 (external, Input B.4 and the divisor-sum asymptotic)."
+      ],
+      "missing": "Nothing beyond the external inputs listed under assumptions.",
+      "claim_scope_verified": true,
+      "scope_note": "The density is the derivative of the main term in the clock shift; the error terms of the counts are not used by the proposition.",
+      "unresolved_obligations": []
+    },
+    {
+      "paper": "No uniform gap under exact dictionaries",
+      "label": "prop:nogap",
+      "lean": [
+        "WindowWeil.Spectral.no_uniform_gap_of_exact_transfer",
+        "IntegratedPaper.no_uniform_gap_of_exact_transfer"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "exact equality of torus and Weil spectral bottoms",
+        "the window collapse bound"
+      ],
+      "missing": "Requires exact zero-residual form or unitary dictionaries onto the full form or the even channel covered by Theorem A, identifying the spectral bottoms, and the Theorem A collapse estimate for every scale in the sequence. The dictionary sequence and its identification with the window parameter are conditional inputs."
+    },
+    {
+      "paper": "Conditional Hilbert--Polya spectral route",
+      "label": "prop:HP",
+      "lean": [
+        "WindowWeil.Interfaces.selfAdjoint_eigenvalue_im_zero",
+        "WindowWeil.Interfaces.HilbertPolyaCandidate.critical_line",
+        "IntegratedPaper.critical_line_of_selfAdjoint_HP_candidate"
+      ],
+      "status": "conditional-kernel",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Make the trace and determinant predicates in def:HPcandidate mathematically precise.",
+        "Construct a torus candidate satisfying the stated spectral and arithmetic conditions."
+      ],
+      "scope_note": "The old real-energy premise has been removed: complex eigenvalues are shown real from self-adjointness. The zero-to-spectrum map and exact multiplicity fibers remain hypotheses.",
+      "assumptions": [
+        "self-adjoint partial operator",
+        "nonzero domain eigenvectors satisfying the eigen-equation",
+        "exact zero multiplicity fibers and complete zero-to-spectrum correspondence"
+      ],
+      "missing": "Assumes a Hilbert-Polya candidate with a closed self-adjoint operator, multiplicity-safe zero-to-spectrum correspondence, and determinant/trace identity reproducing the prime-power explicit formula including Gamma and pole terms. The candidate construction and these identities are not established by this conditional proposition."
+    },
+    {
+      "paper": "Rotation holonomy and O(2) sectors",
+      "label": "prop:rotation",
+      "lean": [
+        "WindowWeil.RotationHolonomy.d4Rotation_isD4Rotation",
+        "WindowWeil.RotationHolonomy.fourthPhase_rotation_invariant"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "the phase is represented by normalized complex phase"
+      ],
+      "missing": "D4 invariance of the normalized fourth-power phase is proved. The identification with Gaussian-ideal holonomy, Hecke-character decomposition, and scalar-sector pole claim remain unformalized."
+    },
+    {
+      "paper": "Split Hecke sector: shear-free finite count",
+      "label": "prop:split",
+      "lean": [
+        "WindowWeil.HNF.shearFreeHNFEquivFactors",
+        "WindowWeil.HNF.shearFreeHNF_card_eq_tau",
+        "WindowWeil.Hecke.splitCount_eq_tau",
+        "WindowWeil.Hecke.shearFreePairs_card",
+        "IntegratedPaper.shearFreePairs_card",
+        "WindowWeil.Hecke.tau_eq_zeta_dirichlet_square",
+        "WindowWeil.Paper.Concrete.lseries_tau_eq_riemannZeta_sq",
+        "WindowWeil.Paper.Concrete.negative_log_derivative_square",
+        "WindowWeil.Paper.Concrete.split_count_eq_tau"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [],
+      "missing": "The finite count and the analytic identity sum tau(n)n^(-s)=zeta(s)^2 for Re(s)>1 are proved. The generic log-derivative scaling is proved, but the paper's Weil-form scaling and geometric torus/Hecke identification are not.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Instantiate logarithmic differentiation for zeta on the stated nonvanishing domain and track all normalization terms.",
+        "Define the Weil forms and test class and prove the explicit-formula transform doubles under the squared zeta factor.",
+        "Formalize the diagonal Hecke action and its identification with the shear-free sector.",
+        "Formalize the GL1/Bost-Connes interpretation if retained."
+      ],
+      "scope_note": "Lean proves the finite shear-free count, the analytic tau Dirichlet-series identity in Re(s)>1, and a generic log-derivative identity under differentiability and nonvanishing hypotheses. No Weil-form or physical torus realization is claimed."
+    },
+    {
+      "paper": "Double-exponential width at the first zero",
+      "label": "thm:width",
+      "lean": [
+        "WindowWeil.Chain.width_double_exponential",
+        "IntegratedPaper.width_double_exponential"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "Theorem A collapse bound",
+        "Rayleigh bound",
+        "nonzero slope lower bound"
+      ],
+      "missing": "The explicit test function, certified constants, zero simplicity input, tail product, and curvature estimates are not formalized."
+    },
+    {
+      "paper": "Torus spectral zeta and shape-space scattering",
+      "label": "prop:epstein",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Lattice counting gives an off-centre $L$-function",
+      "label": "prop:lattice",
+      "lean": [
+        "WindowWeil.Hecke.hnfMatrixCount_eq_divisorSum",
+        "WindowWeil.Hecke.hnfMatrixCount_eq_sigma_one",
+        "WindowWeil.Hecke.hnfMatrixCount_eq_zeta_mul_id",
+        "WindowWeil.Hecke.lseries_hnfMatrixCount_eq_riemannZeta_mul_shift",
+        "WindowWeil.HNF.exists_hnf_rowSpan_eq",
+        "WindowWeil.HNF.rowSpan_injective",
+        "WindowWeil.HNF.rowSpan_index_eq",
+        "WindowWeil.HNF.existsUnique_hnf_rowSpan_eq",
+        "WindowWeil.HNF.hnfEquivFiniteIndexSublattice",
+        "WindowWeil.HNF.quotientCard_eq_index",
+        "WindowWeil.HNF.quotientCard_hnfToFiniteIndex",
+        "WindowWeil.ShiftedXi.completedXi_one_sub",
+        "WindowWeil.ShiftedXi.completedXi_eq_entireFormula",
+        "WindowWeil.ShiftedXi.differentiable_completedXi",
+        "WindowWeil.ShiftedXi.completedXi_zero_iff_riemannZeta_zero_of_pos",
+        "WindowWeil.ShiftedXi.completedXi_zero_iff_riemannZeta_zero_of_criticalStrip",
+        "WindowWeil.ShiftedXi.completedXi_ne_zero_of_one_le_re",
+        "WindowWeil.ShiftedXi.XiZerosOnCriticalLine_iff_RiemannHypothesis",
+        "WindowWeil.ShiftedXi.shiftedXiProduct_two_sub",
+        "WindowWeil.ShiftedXi.shiftedXiProduct_zero_real_part",
+        "WindowWeil.ShiftedXi.shiftedXiProduct_zero_distance",
+        "WindowWeil.Paper.Concrete.finiteIndexSublattice_count_eq_sigma_one",
+        "WindowWeil.Paper.Concrete.latticeCount_eq_hnfMatrixCount",
+        "WindowWeil.Paper.Concrete.lseries_actual_sublattice_count_eq_riemannZeta_mul_shift"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "Positive integer index when interpreting the finite HNF count as a sublattice count"
+      ],
+      "missing": "The actual finite-index sublattice count and its Dirichlet series are now connected to the HNF proofs. The completed-xi and zero-correspondence kernels remain conditional formal statements; the exact Weil test-class criterion, the asserted off-centre indefiniteness, and RH are not proved.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Define the relevant Weil form and its admissible test class, then prove the stated off-centre-zero consequence.",
+        "Do not infer indefiniteness from the growth of an extra prime amplitude alone."
+      ],
+      "scope_note": "Lean identifies normalized HNF data with actual finite-index sublattices of Z^2, proves the sigma_1 count, and proves the actual-count Dirichlet series identity for Re(s)>2. The xi-zero critical-line equivalence is a reformulation, not a proof of RH. The Weil form and its full test class remain open."
+    },
+    {
+      "paper": "Prime orbits of the square and hexagonal tori",
+      "label": "prop:orbits",
+      "lean": [
+        "WindowWeil.Paper.Concrete.gaussian_pair_mul_conjugate",
+        "WindowWeil.Paper.Concrete.gaussian_multiplication_matrix_apply",
+        "WindowWeil.Paper.Concrete.gaussian_multiplication_matrix_det",
+        "WindowWeil.Paper.Concrete.gaussian_algebra_norm_eq_norm",
+        "WindowWeil.Paper.Concrete.gaussian_principal_ideal_index",
+        "WindowWeil.Paper.Concrete.gaussian_ideal_has_norm_generator",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_over_rational_prime",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_inert_prime",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_split_factor_or",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_ramified_two",
+        "WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_classification",
+        "WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_mirror_orbit",
+        "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span",
+        "WindowWeil.Paper.Concrete.gaussian_split_factorization_of_prime_mod_four_one",
+        "WindowWeil.Paper.Concrete.gaussian_rational_prime_iff_mod_four_three",
+        "WindowWeil.Paper.Concrete.gaussian_irreducible_of_prime_norm",
+        "WindowWeil.Paper.Concrete.gaussian_prime_of_prime_norm",
+        "WindowWeil.Paper.Concrete.gaussian_split_factor_primes_of_prime_mod_four_one",
+        "WindowWeil.Paper.Concrete.gaussian_two_conjugate_factorization",
+        "WindowWeil.Paper.Concrete.gaussian_two_factor_is_prime",
+        "WindowWeil.Paper.Concrete.gaussian_two_conjugate_factors_associated",
+        "WindowWeil.Paper.Concrete.gaussian_two_factors_associated",
+        "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_factorization",
+        "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_isPrime",
+        "WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_factorization",
+        "WindowWeil.Paper.Concrete.gaussian_split_prime_ideals_are_distinct",
+        "WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_mirror_pair",
+        "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_mirror_fixed",
+        "WindowWeil.Paper.Concrete.gaussian_inert_prime_ideal_of_mod_four_three",
+        "WindowWeil.Paper.Concrete.gaussian_rational_prime_ideal_classification",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_conjugation_fixed_iff",
+        "WindowWeil.Paper.Concrete.gaussianChi4_mul",
+        "WindowWeil.Paper.Concrete.gaussianChi4_prime_pow",
+        "WindowWeil.Paper.Concrete.gaussianChi4_prime_power_local_sum"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [],
+      "missing": "The exact multiplication matrix, algebraic norm identity, and principal-ideal quotient-cardinality formula are proved; every Gaussian ideal also has a generator whose norm equals its ideal norm. Nonzero prime ideals and their mirror behavior are classified. The modulo-four quadratic character is multiplicative, its prime-power values are proved, and the split/inert/ramified local divisor-sum factors are verified. The global ideal-count formula, Dedekind-zeta identity, primitive-orbit statements, and hexagonal analogue remain open.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Prove that self-similar square-lattice sublattices are exactly principal Gaussian ideals.",
+        "Count ideals of norm n as sum_{d|n} chi_{-4}(d), and derive the Dedekind-zeta factorization.",
+        "Prove the primitive-orbit lengths and the corresponding hexagonal-ring statements."
+      ],
+      "scope_note": "Local Gaussian prime factorization and the principal-ideal index/norm bridge are formalized. The proposition's global ideal counting and orbit statements remain open."
+    },
+    {
+      "paper": "Mirror quotient: every prime once, and $\\zeta$ exactly",
+      "label": "prop:mirror",
+      "lean": [
+        "WindowWeil.Paper.Concrete.gaussianConjugation_toComplex",
+        "WindowWeil.Paper.Concrete.gaussianConjugation_preserves_complex_norm",
+        "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_involutive",
+        "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_absNorm",
+        "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span_fixed_iff_associated",
+        "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_fixed_iff_generator_associated",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_over_rational_prime",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_inert_prime",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_split_factor_or",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_ramified_two",
+        "WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_classification",
+        "WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_mirror_orbit",
+        "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span_natCast",
+        "WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span",
+        "WindowWeil.Paper.Concrete.gaussian_rational_prime_iff_mod_four_three",
+        "WindowWeil.Paper.Concrete.gaussian_split_factorization_of_prime_mod_four_one",
+        "WindowWeil.Paper.Concrete.gaussian_split_factor_primes_of_prime_mod_four_one",
+        "WindowWeil.Paper.Concrete.gaussian_two_conjugate_factorization",
+        "WindowWeil.Paper.Concrete.gaussian_two_factor_is_prime",
+        "WindowWeil.Paper.Concrete.gaussian_two_conjugate_factors_associated",
+        "WindowWeil.Paper.Concrete.gaussian_two_factors_associated",
+        "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_factorization",
+        "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_isPrime",
+        "WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_factorization",
+        "WindowWeil.Paper.Concrete.gaussian_split_prime_ideals_are_distinct",
+        "WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_mirror_pair",
+        "WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_mirror_fixed",
+        "WindowWeil.Paper.Concrete.gaussian_inert_prime_ideal_of_mod_four_three",
+        "WindowWeil.Paper.Concrete.gaussian_rational_prime_ideal_classification",
+        "WindowWeil.Paper.Concrete.gaussian_prime_ideal_conjugation_fixed_iff"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [],
+      "missing": "Every nonzero prime ideal has an explicit classified mirror orbit: the split pair above p = 1 mod 4 consists of two distinct factors exchanged by conjugation, while the ramified ideal above 2 and inert ideals above p = 3 mod 4 are fixed. Conjugation preserves all ideal norms and fixed ideals have the proved generator-association criterion. The global mirror-orbit decomposition, orbit lengths, and zeta/L-function trace identities remain open.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Derive the ideal-factorization orbit lengths and the norm-ideal counting formula.",
+        "Derive the mirror quotient orbit lengths; the ideal-theoretic ramification factorization at 2 is already proved.",
+        "Prove the even/odd orbit traces and their zeta and L-function Dirichlet series."
+      ],
+      "scope_note": "The concrete involution, all-ideal norm preservation, a principal-generator criterion for fixed ideals, and local Gaussian-prime behavior are verified. The every-prime-once ideal classification is formalized; quotient orbit lengths and exact trace assertions remain unformalized."
+    },
+    {
+      "paper": "Hagedorn point and duality line",
+      "label": "prop:beta",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Translation-invariant Weil core",
+      "label": "lem:HPcore",
+      "lean": [
+        "WindowWeil.Paper.Concrete.hpCore_tailCompact_translate",
+        "WindowWeil.Paper.Concrete.hpCore_translate_add",
+        "WindowWeil.Paper.Concrete.hpCore_even_translation_obstruction",
+        "WindowWeil.Paper.Concrete.hpCore_l2_translate_continuous",
+        "WindowWeil.Paper.Concrete.hpCore_l2_translate_norm",
+        "WindowWeil.Paper.Concrete.hpCore_l2_any_invariant_measure_norm",
+        "WindowWeil.Paper.Concrete.hpCore_l2_translate_ae_representative",
+        "WindowWeil.Paper.Concrete.hpCore_l2_translate_difference_le_two",
+        "WindowWeil.Paper.Concrete.hpCore_l2_translate_norm_tendsto_zero",
+        "WindowWeil.Paper.Concrete.hpCore_smoothCompact_translate",
+        "WindowWeil.Paper.Concrete.hpCore_even_translation_witness",
+        "WindowWeil.Paper.Concrete.lem_HPcore",
+        "WindowWeil.Paper.Concrete.hpCore_tailCompact_of_hasCompactSupport",
+        "WindowWeil.Paper.Concrete.hpCore_even_smoothCompact_translation_obstruction"
+      ],
+      "status": "proved",
+      "assumptions": [
+        "Function modeled as ℝ → ℂ with explicit bounded-support predicate; parity is pointwise evenness."
+      ],
+      "missing": "The full stated lemma is formalized: C-infinity compact support is translation invariant; the L2 family is the standard DomAddAct group action and its orbit maps are continuous; and for every nonzero shift an even compactly supported core function cannot remain even unless it vanishes. The support-to-tail implication and universal parity obstruction are explicit Lean theorems.",
+      "scope_note": "The complete Translation-invariant Weil core statement is kernel-checked for Lebesgue d-rho: smooth compact core invariance, a strongly continuous L2 translation group, and the universal compact-support parity obstruction. The group law is inherited from the DomAddAct action; the compact-to-tail bridge and its use are proved explicitly."
+    },
+    {
+      "paper": "Finite Fourier interpolation, and its exact limitation",
+      "label": "lem:finiteinterp",
+      "lean": [
+        "WindowWeil.Paper.Concrete.exists_spacing_det_ne_zero",
+        "WindowWeil.Paper.Concrete.exp_ne_of_small",
+        "WindowWeil.Paper.Concrete.finite_interpolation"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "A bump function in C_c^infty with nonvanishing Fourier transform at the gamma_j, and the translation rule of the Fourier transform (external)."
+      ],
+      "missing": "The analytic part (bump function, translation rule) is an input; the limitation remark is not formalized.",
+      "unresolved_obligations": [
+        "Construct the bump function and prove the translation rule in Lean."
+      ],
+      "claim_scope_verified": true
+    },
+    {
+      "paper": "Density of the evaluation map",
+      "label": "prop:density",
+      "lean": [
+        "WindowWeil.Paper.Concrete.laplaceCoefficients_zero_of_zeroTransform"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "Appendix B zero-counting estimate N(T)=O(T log T), used to derive exponential summability of the positive ordinates and their multiplicities.",
+        "The Fourier/Laplace transform identity for the manuscript's evaluation-map core, used to identify orthogonality with vanishing of the discrete Laplace transform."
+      ],
+      "missing": "The abstract discrete Laplace uniqueness lemma is proved under strict increase of the exponents, a summable coefficient-weighted exponential moment, and vanishing of the transform for all positive times. Still open: derive the moment for coefficients m_gamma*conj(h_gamma) from the manuscript weighted-ell2 hypothesis by Cauchy-Schwarz; derive the required exponential moment from the zero-counting estimate; and prove the orthogonality-to-transform identity with the manuscript's convergence conventions.",
+      "unresolved_obligations": [
+        "Formalize local finiteness and the strictly increasing enumeration of distinct positive ordinates, including the lower endpoint needed by the exponential moment.",
+        "Derive the coefficient moment from weighted-ell2 and the exponential moment, and instantiate the abstract uniqueness theorem.",
+        "Connect orthogonality to all evaluation vectors to the zero-transform hypothesis and conclude density."
+      ],
+      "scope_note": "This is an abstract coefficient-extraction kernel, not yet the weighted-ell2 density proposition for the manuscript's zero set."
+    },
+    {
+      "paper": "Full torus orbit systems",
+      "label": "cor:HPfull",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Multiplicities without simplicity",
+      "label": "prop:mult",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Same translation group, inequivalent Hilbert structures",
+      "label": "prop:inequiv",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Lee--Yang line of the marking ensemble",
+      "label": "cor:leeyang",
+      "lean": [
+        "WindowWeil.Paper.Concrete.leeyang_line",
+        "WindowWeil.Paper.Concrete.zeta_sub_two_ne_zero"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "mathlib's RiemannHypothesis (cited RH)."
+      ],
+      "missing": "The last sentence (identification with the spectrum of the area-flow generator) depends on thm:HP, which is not formalized.",
+      "unresolved_obligations": [
+        "Formalize thm:HP."
+      ],
+      "scope_note": "Stated for mathlib's riemannZeta and RiemannHypothesis.",
+      "claim_scope_verified": true
+    },
+    {
+      "paper": "Lee--Yang structure of the marking ensemble",
+      "label": "prop:LY",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Ordinary $L^2$ quotient no-go",
+      "label": "prop:absorbL2nogo",
+      "lean": [
+        "WindowWeil.Paper.Concrete.critical_line_zero_set_null",
+        "WindowWeil.Paper.Concrete.zeta_analyticOnNhd",
+        "WindowWeil.Paper.Concrete.zeta_zeros_countable",
+        "WindowWeil.Paper.Concrete.zeta_zeros_isolated"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "A maximal multiplication operator on L^2 has dense range iff its multiplier vanishes only on a null set (external)."
+      ],
+      "missing": "The multiplier formula for the Mellin-regularized operator and the multiplication-operator density step are not formalized.",
+      "unresolved_obligations": [
+        "Formalize the multiplier formula and the density criterion."
+      ],
+      "scope_note": "The null zero set is proved for mathlib's riemannZeta without hypothesis.",
+      "claim_scope_verified": true
+    },
+    {
+      "paper": "Maximal multiplier realization is closed",
+      "label": "prop:absorbclosed",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Minimal rigged-space requirement for a nontrivial zero quotient",
+      "label": "prop:riggedzeroreq",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Regularized absorption realization in the breathing space",
+      "label": "prop:absorb",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Locality of the string",
+      "label": "prop:string",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Real-analyticity on the first segment",
+      "label": "prop:firstseg",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Compact-core continuity across branch births",
+      "label": "prop:compactshift",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "Compact embedding of the logarithmic form domain and norm-resolvent continuity are proved in the manuscript but not yet formalized in Lean."
+    },
+    {
+      "paper": "The archimedean data as a breathing wall",
+      "label": "prop:wall",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Physical window states",
+      "label": "prop:windowstate",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "proposition at main.tex:1622",
+      "label": "prop:E",
+      "lean": [
+        "WindowWeil.Paper.Concrete.bilin_symm",
+        "WindowWeil.Paper.Concrete.det_add_rank_one",
+        "WindowWeil.Paper.Concrete.disc_le",
+        "WindowWeil.Paper.Concrete.even_structure",
+        "WindowWeil.Paper.Concrete.odd_R_ge_Q",
+        "WindowWeil.Paper.Concrete.odd_psd_iff",
+        "WindowWeil.Paper.Concrete.qf_add_smul",
+        "WindowWeil.Paper.Concrete.qf_cauchy_schwarz",
+        "WindowWeil.Paper.Concrete.qf_vecMulVec"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [],
+      "missing": "The final even-channel equivalence Q >= 0 iff 1 + v^T R^{-1} v <= 0 (needs the inertia of R) is not formalized.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Formalize the inertia argument for R with exactly one negative eigenvalue."
+      ],
+      "scope_note": "These are finite real-matrix kernels only; they do not establish an unbounded operator realization."
+    },
+    {
+      "paper": "Galerkin criterion",
+      "label": "lem:galerkin",
+      "lean": [
+        "WindowWeil.Paper.Concrete.Window.quad_sum",
+        "WindowWeil.Paper.Concrete.Window.galerkin_psd_iff",
+        "WindowWeil.Paper.Concrete.Window.nonneg_of_closure",
+        "WindowWeil.Paper.Concrete.Window.galerkin_criterion"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "continuity of each quadratic form",
+        "density of finite sine sums in each core",
+        "RH-to-core positivity and the odd Weil criterion",
+        "finite sine sums belong to the declared core"
+      ],
+      "missing": "The abstract Galerkin equivalence is formalized: finite Gram positivity is equivalent to core positivity under continuity, density, and core-membership hypotheses. Instantiation to the manuscript test spaces, proof of those hypotheses, and the Appendix B explicit-formula/Weil-criterion inputs remain open."
+    },
+    {
+      "paper": "proposition at main.tex:1986",
+      "label": "prop:D",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "corollary at main.tex:2012",
+      "label": "cor:rh",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Completion of the physical realization",
+      "label": "thm:completion",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "(BW) from the area flow",
+      "label": "prop:bwflow",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "(BW) from the torus duality",
+      "label": "prop:bwdual",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "(RQ) under the cited RH",
+      "label": "prop:rqaug",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "No Lean declaration currently covers this manuscript item; its full statement and dependencies remain to be formalized."
+    },
+    {
+      "paper": "Counting obstruction",
+      "label": "prop:count",
+      "lean": [
+        "WindowWeil.CountingObstruction.fifthPower_lower_bound_incompatible_with_riemann_scale",
+        "WindowWeil.CountingObstruction.tendsto_eventually_le_abs_limit_add_one",
+        "WindowWeil.CountingObstruction.fifthPower_lower_bound_incompatible_with_finite_normalized_limit",
+        "WindowWeil.CountingObstruction.fifth_le_rpow_of_ge_five",
+        "WindowWeil.CountingObstruction.oscillatorExponent_ge_five",
+        "WindowWeil.CountingObstruction.rotorExponent_ge_five",
+        "WindowWeil.CountingObstruction.rpow_lower_bound_incompatible_with_finite_normalized_limit",
+        "IntegratedPaper.fifthPower_lower_bound_incompatible_with_riemann_scale",
+        "IntegratedPaper.counting_growth_conflicts_with_finite_normalized_limit",
+        "IntegratedPaper.oscillator_counting_exponent_ge_five",
+        "IntegratedPaper.rotor_counting_exponent_ge_five",
+        "IntegratedPaper.oscillator_counting_growth_conflicts_with_finite_normalized_limit",
+        "IntegratedPaper.rotor_counting_growth_conflicts_with_finite_normalized_limit",
+        "WindowWeil.CountingObstruction.affine_rescaling_preserves_fifth_power_lower_bound",
+        "WindowWeil.CountingObstruction.affine_rescaling_count_conflicts_with_finite_normalized_limit",
+        "IntegratedPaper.affine_counting_growth_conflicts_with_finite_normalized_limit"
+      ],
+      "status": "conditional-kernel",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Prove the operator-specific lower bounds N_Hwg(E) >= c E^(11n/2) and N_Hwr(E) >= c E^(6n) from a fully specified Hamiltonian and operator domain.",
+        "Formalize the min--max comparison and compact-box Dirichlet/oscillator counting estimates used to derive those lower bounds.",
+        "Specify and justify the four real oscillator coordinates per node needed for the E^4 factor; the model text states two Fourier modes but does not make the real-coordinate multiplicity explicit in the Hamiltonian domain.",
+        "Define the rotor edge weights g_e and the constant J, and prove the bound 0 <= V_rot <= 2 J |E| used in the H_wr comparison.",
+        "Specify the shape-space chart or orbifold domain on which the compact box K=[-1,1]^3 and Dirichlet restriction are valid.",
+        "Formalize or explicitly import the Riemann--von Mangoldt asymptotic with the exact counting convention, yielding a finite limit for N_zeta(E)/(E log E)."
+      ],
+      "scope_note": "Lean proves that both stated exponents exceed five for positive node count, that positive affine rescaling preserves a fifth-power lower bound up to its constant/cutoff, and that such growth contradicts a finite limit of N(E)/(E log E). It does not prove either Hamiltonian Weyl lower bound or the Riemann--von Mangoldt asymptotic.",
+      "assumptions": [
+        "counting function has a positive fifth-power lower bound for all sufficiently large E",
+        "normalized counting function N(E)/(E log E) is eventually bounded"
+      ],
+      "missing": "The operator definitions/domains, component counting estimates, min--max step, and the Riemann--von Mangoldt limit remain unformalized."
+    },
+    {
+      "paper": "Energy jump across the self-dual line",
+      "label": "prop:jump",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "Distributional boundary limits, zero multiplicities, and the spectral completion are not formalized."
+    },
+    {
+      "paper": "Reflection-positive reconstruction of the jump Hamiltonian",
+      "label": "prop:jumpOS",
+      "lean": [
+        "IntegratedPaper.jump_weightedGram_nonnegative",
+        "WindowWeil.JumpHamiltonian.weightedGram_nonnegative",
+        "WindowWeil.Paper.Concrete.jumpCov",
+        "WindowWeil.Paper.Concrete.jump_gram",
+        "WindowWeil.Paper.Concrete.jump_reflection_positive",
+        "WindowWeil.Paper.Concrete.laplaceTailCoefficient_zero_of_tannery"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "Summability of sum m_gamma e^{-gamma a} for a > 0, from N(T) = O(T log T) (external)."
+      ],
+      "missing": "A general Tannery coefficient-extraction lemma is formalized, but its summable domination and pointwise rescaled limits have not been derived from the manuscript weighted l2 hypotheses. Density of the exponential vectors, the generator and its domain, and uniqueness of the minimal reconstruction remain unformalized.",
+      "unresolved_obligations": [
+        "Formalize the Osterwalder-Schrader reconstruction, density and the unitary uniqueness."
+      ],
+      "claim_scope_verified": true
+    },
+    {
+      "paper": "Relative universality and the uniqueness boundary",
+      "label": "prop:relativeunique",
+      "lean": [
+        "IntegratedPaper.continuous_clock_eq_log",
+        "WindowWeil.JumpHamiltonian.continuous_clock_eq_log",
+        "WindowWeil.Paper.Concrete.duality_fixed_line",
+        "WindowWeil.Paper.Concrete.relation_length"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [],
+      "missing": "The unitary equivalence of minimal reconstructions (via prop:jumpOS) and the mirror-even orbit statement (prop:mirror) are not formalized here.",
+      "unresolved_obligations": [
+        "Complete prop:jumpOS uniqueness and prop:mirror."
+      ],
+      "claim_scope_verified": true
+    },
+    {
+      "paper": "Rigidity of flow-covariant realizations",
+      "label": "prop:rigidity",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "The spectral theorem and the classification of covariant realizations are not formalized."
+    },
+    {
+      "paper": "Zeros as resonances of the shape sector",
+      "label": "prop:shape",
+      "lean": [
+        "WindowWeil.Resonance.lower_pole_identity",
+        "WindowWeil.Resonance.quarter_width_iff",
+        "WindowWeil.Resonance.uniform_width_iff_all_critical_on",
+        "IntegratedPaper.resonance_sign_identity"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "the completed-zeta zero rho gives a pole of the modular scattering matrix at rho/2",
+        "complex-conjugate zeros give the outgoing lower representative"
+      ],
+      "missing": "The indexed algebraic equivalence is kernel-checked. To identify this with the paper's statement about every shape resonance, one still needs the complete zero-to-scattering-pole correspondence (including multiplicities and the absence of extra relevant poles) and its conjugation symmetry. The Eisenstein continuation and Lax--Phillips interpretation are not formalized.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Prove the completed-zeta zeros in the stated strip correspond exactly, with multiplicity, to the relevant modular scattering poles.",
+        "Prove the conjugation symmetry and that the indexed pole family exhausts the resonances quantified in the paper.",
+        "Formalize the Eisenstein-series continuation and Lax--Phillips decay interpretation."
+      ]
+    },
+    {
+      "paper": "Resonances as generalized eigenvalues of the shape Hamiltonian",
+      "label": "prop:gamow",
+      "lean": [
+        "WindowWeil.Resonance.lower_pole_identity",
+        "WindowWeil.Resonance.spectral_parameter_identity",
+        "WindowWeil.Resonance.spectral_parameter_im",
+        "WindowWeil.Resonance.spectral_parameter_im_neg",
+        "WindowWeil.Resonance.spectral_parameter_ne_real",
+        "WindowWeil.Interfaces.no_selfAdjoint_eigenvector_at_shape_resonance"
+      ],
+      "status": "conditional-kernel",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Construct and justify the Eisenstein generalized eigenstate in the stated rigged Hilbert space.",
+        "Prove the meromorphic continuation, constant-term formula, outgoing condition, and non-L2 assertion.",
+        "Prove the distributional Green identity and generalized-eigenvector equation on the declared test core.",
+        "Formalize self-adjointness and nonnegativity of the modular Laplacian on the paper's Hilbert space."
+      ],
+      "scope_note": "Lean proves the exact complex spectral parameter is non-real for beta < 1 and gamma > 0, hence cannot be an ordinary eigenvalue of a self-adjoint operator. It does not prove existence of the paper's generalized eigenstate.",
+      "assumptions": [
+        "the Eisenstein series has the stated meromorphic continuation and constant term",
+        "the scattering functional equation identifies the outgoing state"
+      ],
+      "missing": "The algebraic spectral parameter is kernel-checked. Self-adjointness on the modular surface, the rigged Hilbert space, Green's formula on the core, and the generalized-eigenvector assertion remain unformalized."
+    },
+    {
+      "paper": "The Hilbert--Polya norm from shape scattering",
+      "label": "prop:shapejump",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "The distributional jump, Hadamard expansion with multiplicities, Poisson smoothing, and identification with the Weil form are not formalized; the accompanying Python output is numerical reproduction, not proof."
+    },
+    {
+      "paper": "Contour criterion for asymptotic resonance tracking",
+      "label": "prop:resonancetracking",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "Rouche's theorem with multiplicity, holomorphic inverse-scattering coefficients, and the contour zero-count transfer are not yet formalized in Lean."
+    },
+    {
+      "paper": "Projection required for the full lattice-counting sector",
+      "label": "cor:latticeprojection",
+      "lean": [
+        "WindowWeil.Paper.Concrete.all_lattice_count_differs_from_zeta_coefficient_at_two"
+      ],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "The paper does not define the residual form or its test class precisely enough for the asserted indefiniteness to be checked. The growing prime amplitude alone does not prove that a quadratic form takes both signs.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Give an exact definition of the unprojected torus form, the zeta Weil form, the residual, and the admissible test class.",
+        "Prove the row/operator identity showing that the zeta(s-1) contribution is exactly the residual term.",
+        "Construct admissible tests with both signs, or weaken/remove the claim that the residual is indefinite; absence of a termwise fixed sign is insufficient."
+      ],
+      "scope_note": "A coefficient-level mismatch is proved at index 2. It does not define the residual form or prove its indefiniteness; the manuscript's signed-residual claim remains open."
+    },
+    {
+      "paper": "Balance of the level-three sign sectors",
+      "label": "cor:level3balance",
+      "lean": [
+        "WindowWeil.Paper.Concrete.chi3_multiplicative",
+        "WindowWeil.Paper.Concrete.chi3_sum_units_mod_three",
+        "WindowWeil.Paper.Concrete.chi3_sum_all_residues_mod_three"
+      ],
+      "status": "not-formalized",
+      "assumptions": [],
+      "missing": "The finite character identities are proved. The prime-weight asymptotic and its unconditional and GRH error bounds require prime-number-theorem-in-arithmetic-progressions inputs not formalized in this project.",
+      "scope_note": "Only the exact local character table and cancellation over residues modulo 3 are formalized; no prime-sum asymptotic is claimed."
+    },
+    {
+      "paper": "Split Dirichlet coefficient identity",
+      "label": "lem:splitdirichletcoeff",
+      "lean": [
+        "WindowWeil.Hecke.tau_eq_zeta_dirichlet_square"
+      ],
+      "status": "proved",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [],
+      "scope_note": "Exact pointwise coefficient identity in the manuscript; convergence and analytic series multiplication are explicitly outside this lemma.",
+      "assumptions": [],
+      "missing": "The coefficient convolution identity is proved. Absolute convergence and multiplication of the analytic Dirichlet series, followed by the Weil-form scaling, are not included in this coefficient lemma."
+    },
+    {
+      "paper": "Finite split-sector count",
+      "label": "lem:splitcount",
+      "lean": [
+        "WindowWeil.HNF.shearFreeHNFEquivFactors",
+        "WindowWeil.HNF.shearFreeHNF_card_eq_tau",
+        "WindowWeil.Hecke.splitCount_eq_tau"
+      ],
+      "status": "proved",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [],
+      "scope_note": "The HNF entry structure is explicitly identified with factor pairs; the analytic Dirichlet series and Weil-form scaling are outside this finite lemma.",
+      "assumptions": [
+        "positive natural-number index"
+      ],
+      "missing": "The finite shear-free HNF count is formalized. The infinite Dirichlet-series identity and Weil-form scaling remain separate Proposition prop:split obligations."
+    },
+    {
+      "paper": "Exact torus--Weil dictionary definition",
+      "label": "def:exactdictionary",
+      "lean": [
+        "WindowWeil.Interfaces.ExactDictionary"
+      ],
+      "status": "proved",
+      "assumptions": [],
+      "missing": "The definition is formalized as an abstract typed record. The record does not assert existence or instantiate a source-native torus model.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [],
+      "scope_note": "The Lean structure records the dense cores, Hilbert-space isometry, core-image equality, and exact form pullback for the supplied Hilbert spaces. It is a definition only; no torus--Weil dictionary inhabitant is asserted."
+    },
+    {
+      "paper": "Hilbert--Polya torus candidate definition",
+      "label": "def:HPcandidate",
+      "lean": [
+        "WindowWeil.Interfaces.HilbertPolyaCandidate"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "closed self-adjoint partial operator",
+        "nonzero eigenvectors in the operator domain with eigen-equations",
+        "zero multiplicity equals the exact cardinality of each spectral-index fiber"
+      ],
+      "missing": "The regularized determinant is still an arbitrary supplied function and primePowerTrace is an unstructured proposition; no torus-model inhabitant is constructed.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Define detReg as the regularized determinant of the stated operator and prove its analytic hypotheses.",
+        "Replace primePowerTrace : Prop with the explicit prime-power trace formula, including Gamma and pole terms.",
+        "Construct a candidate from the torus model and prove the spectral and trace data."
+      ],
+      "scope_note": "Typed conditional interface only. The spectral portion now uses self-adjointness, domain eigenvectors, complex eigenvalues, and exact multiplicity fibers."
+    },
+    {
+      "paper": "Size of the first-order displacement",
+      "label": "prop:shiftsize",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [
+        "cited RH and GRH inputs",
+        "simple nontrivial zeta zero",
+        "first-order contact perturbation formula"
+      ],
+      "missing": "The Gamma-ratio asymptotics, zeta and Dirichlet-L bounds, uniform constants, and the perturbation estimate are not formalized. The numerical script is reproduction evidence, not a proof."
+    },
+    {
+      "paper": "Contact well to all orders",
+      "label": "prop:contactall",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [
+        "self-adjoint point-interaction extension",
+        "renormalized Green-function meromorphic expansion",
+        "Krein resolvent formula"
+      ],
+      "missing": "The extension construction, resolvent identity, cancellation of free poles, and the claimed all-orders resonance equation are not formalized."
+    },
+    {
+      "paper": "Lemma the physical-sheet term",
+      "label": "lem:LW",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [
+        "u = a + i t with 5/8 <= a <= 2 and |t| >= 2",
+        "the manuscript definitions of the hyperbolic Laplacian, renormalized diagonal resolvent, and spectral parameter lambda = u(1-u)"
+      ],
+      "missing": "No Lean declaration formalizes the uniform estimate G^ren_u(i,i) = -psi(u)/pi + O(1).",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Define the hyperbolic Laplacian, its resolvent kernel, the renormalized diagonal value, branch conventions, and the domain on which these objects are defined.",
+        "Prove the resolvent identity on the diagonal after cancellation of the logarithmic singularity, together with the kernel-vector norm identity used in the estimate.",
+        "Prove the uniform image-sum estimate at u-prime = 2 + i t, including the Legendre-Q bound and the contribution of the identity and distinguished S images.",
+        "Transfer the estimate from u-prime to the full strip uniformly and justify the uniform digamma difference bound."
+      ],
+      "scope_note": "The manuscript states a uniform O(1) asymptotic on a two-parameter strip. The claim has been inventoried, but no analytic resolvent machinery or proof is present in Lean."
+    },
+    {
+      "paper": "Proposition effective lower bound on small windows",
+      "label": "prop:samplinglower",
+      "lean": [
+        "WindowWeil.Paper.Concrete.hole_step_norm_lower",
+        "WindowWeil.Paper.Concrete.sampling_lower_bound",
+        "WindowWeil.Paper.Concrete.step_norm_lower"
+      ],
+      "status": "conditional-kernel",
+      "assumptions": [
+        "Wirtinger inequality on cells, Bernstein inequality, Plancherel, Slepian concentration (external)",
+        "Zero-gap check and value of Lambda_0 (numerical certificates)."
+      ],
+      "missing": "The gap check above T >= 12.5 (Trudgian bound plus listed zeros) and the numerical value of Lambda_0 are numerical certificates, not Lean proofs.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Replay the zero-gap check and the Lambda_0 eigenvalue bound in Lean or by a certified external computation."
+      ],
+      "scope_note": "The manuscript proof explicitly assumes RH and invokes an external zero-count error bound plus initial numerical gap checks. Neither that analytic input nor the sampling argument is yet formalized."
+    },
+    {
+      "paper": "Proposition resonances under the contact well",
+      "label": "prop:boxtracking",
+      "lean": [],
+      "status": "not-formalized",
+      "assumptions": [
+        "the Riemann Hypothesis",
+        "GRH for L(s, chi_{-4})",
+        "the manuscript contact-well resonance and renormalized Green-function definitions",
+        "fixed well parameter v and 0 < delta <= 1/8"
+      ],
+      "missing": "No Lean declaration formalizes the conditional high-energy resonance localization and counting statement.",
+      "claim_scope_verified": true,
+      "unresolved_obligations": [
+        "Define H_v, its resonances with multiplicity, the renormalized Green function, the Eisenstein term E(i,s), and the holomorphic function D used in the proof.",
+        "Formalize the uniform RH/GRH-dependent bounds for zeta, L(s, chi_{-4}), E(i,s), and zeta(2s) in each stated strip, including pole and zero exclusions.",
+        "Prove the off-center exclusion estimate for D and justify every uniform constant and region restriction.",
+        "Formalize the argument-principle/Jensen step on the chosen rectangles and establish N_v(T) = N(T) + O(log T), including multiplicity and boundary-height conventions."
+      ],
+      "scope_note": "The manuscript proposition is conditional on RH and GRH and uses substantial analytic estimates and a resonance-counting argument. It is not a consequence of the finite Lean certificates."
+    }
+  ]
+}

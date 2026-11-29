@@ -1,0 +1,24 @@
+{
+  "run": 1068,
+  "status": "PASS_EXACT_POTENTIAL_INFINITE_TAIL_GRAM",
+  "precision_bits": 768,
+  "head_dimension": 320,
+  "tail_start": 400,
+  "trace": "[0.255548530779262355549986074703006856027290546822863228213231240983849715022586104137261769942541344642257415687394996081550696484189995442948610737134126810295665064497799388003749317127881514385805281057141771695286267270748 +/- 5.50e-226]",
+  "checks": {
+    "finite_shell_difference_all_entries_overlap": true,
+    "audit_entry_checks": 81,
+    "N320_trace_overlaps_independent_scalar_formula": true,
+    "actual_gram_all_entries_finite": true,
+    "no_infinite_numerical_sum": true
+  },
+  "identity": "off-diagonal rational tail = -sum(residue*digamma(start-pole)); diagonal uses zeta(2) tails",
+  "hashes": {
+    "actual_gram": "d2e740a064b8fd605e57d4351890e864bcb9f30b3dfc54d0de88823b1a1f2fd4"
+  },
+  "scope": {
+    "combined_arithmetic_cross_added": false,
+    "RH_proved": false
+  },
+  "payload_sha256": "57e6c057f201b85f283fa75818e891ce564bbbe1b558bf95134c47d971d45c4c"
+}

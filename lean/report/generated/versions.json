@@ -1,0 +1,13 @@
+{
+  "platform": "Windows-11-10.0.26100-SP0",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lake": "Lake version 5.0.0-src+611c117 (Lean version 4.36.0)",
+  "mathlib": {
+    "repository": "https://github.com/leanprover-community/mathlib4.git",
+    "revision": "v4.36.0",
+    "manifest_sha256": "8c104c7b7dc993bf96b65345c3cab9223e92dd454dfcf82786b8a91c93a6a39b"
+  },
+  "external_kernels": "bundled with the pinned Lean toolchain; see independent-kernels.json receipts"
+}

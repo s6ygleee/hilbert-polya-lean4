@@ -1,0 +1,11 @@
+{
+ "lam2": "6",
+ "N": 12,
+ "lambda_min": "1.80773e-20",
+ "abs_ehat_gamma1": "3.24345e-19",
+ "kappa": "0.00440176",
+ "predicted_width": "2.15986e-8",
+ "measured_halfwidth": "2.15948e-8",
+ "measured/predicted": "0.999824",
+ "sqrt_lambda": "1.34452e-10"
+}

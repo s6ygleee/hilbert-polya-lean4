@@ -1,0 +1,34 @@
+{
+  "run": 1077,
+  "status": "PASS_ANALYTIC_NORMALIZED_RADIUS_DERIVATIVE_PRODUCER",
+  "lambda_squared": "9.5",
+  "dimension": 8,
+  "precision_digits": 85,
+  "central_difference_epsilon": "0.000000000000000000000001",
+  "value_matrix_max_error": "3.860668192101021688604214130103766726456284685925967120389805795327689559681308444428e-85",
+  "derivative_matrix_max_error": "4.0007701582157163652909779546493814932288946851618806012090465525868927143315896834e-45",
+  "relative_derivative_matrix_error": "1.614901953669347924383748845300592601371067931630820470170552450133818676318142365363e-46",
+  "finite_ground_eigenvalue": "0.00000000000000000234919681827886239609154875561810364539150679140540424198357786902762732380893476527",
+  "finite_ground_relative_ratio": "9.403127425957933398016458669122496974215482799251035685349208838916587053754806684423",
+  "relative_derivative_operator_bottom": "-62972527.40217179040483044956515705787666637872200444428382169154769782570842841140917",
+  "finite_all_vector_required_C": "6628687.094965451621561099954227058723859618812842573082507546478705034285097727516755",
+  "proved_delta": [
+    "normalized autocorrelation is radius independent",
+    "archimedean derivative is taken before quadrature",
+    "polar and arithmetic derivatives are analytic",
+    "no subtraction of neighboring full matrices is needed by the producer"
+  ],
+  "remaining_obligation": "prove dQ/da + C exp(2a) Q >= 0 uniformly on the infinite form domain, including one-sided branch-threshold limits",
+  "checks": {
+    "value_matches_independent_qw": true,
+    "analytic_derivative_matches_small_central_difference": true,
+    "finite_ground_positive": true,
+    "finite_relative_ratio_positive": true,
+    "finite_all_vector_relative_constant_finite": true,
+    "all_radius_form_inequality_proved": false,
+    "cofinal_positivity_proved": false,
+    "RH_proved": false
+  },
+  "source_sha256": "431f0d16b920ac58744a3e986ea38724eb64fbace2d75b5a5d736423dab57e73",
+  "payload_sha256": "b60b2a7fe1678b6100fdf2106cc6adf6e810b72061a1e3adca2854af80d79032"
+}

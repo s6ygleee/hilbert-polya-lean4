@@ -1,0 +1,982 @@
+{
+ "items": [
+  {
+   "label": "prop:epstein",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [
+    "B3_Epstein_scattering",
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:lattice",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [
+    "B1_explicit_formula_Weil",
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "cor:latticeprojection",
+   "kind": "corollary",
+   "has_proof": true,
+   "refs": [
+    "prop:lattice"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "lem:splitcount",
+   "kind": "lemma",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "lem:splitdirichletcoeff",
+   "kind": "lemma",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:split",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "lem:splitcount",
+    "lem:splitdirichletcoeff",
+    "prop:lattice"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:level3",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "cor:level3balance",
+   "kind": "corollary",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [
+    "EXT_Davenport"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:orbits",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:level3"
+   ],
+   "inputs": [
+    "B4_similar_sublattices"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:mirror",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:rotation",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:beta",
+    "prop:mirror"
+   ],
+   "inputs": [],
+   "other_cites": [
+    "Hecke"
+   ],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:marking",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [
+    "ConnesMarcolli"
+   ],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:beta",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:mirror"
+   ],
+   "inputs": [
+    "B11_model_statements"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:scalefree",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:beta"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "lem:HPcore",
+   "kind": "lemma",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:arithshift",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:primenolower",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:arithshift"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:windowclosure",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [
+    "prop:arithshift"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:cofinalcore",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "lem:finiteinterp",
+   "kind": "lemma",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:HP",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [
+    "lem:HPcore",
+    "lem:finiteinterp"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:density",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "thm:HP"
+   ],
+   "inputs": [
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "cor:HPfull",
+   "kind": "corollary",
+   "has_proof": true,
+   "refs": [
+    "prop:mirror",
+    "prop:orbits",
+    "thm:HP"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:mult",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "thm:HP"
+   ],
+   "inputs": [
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:inequiv",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "lem:HPcore",
+    "thm:A",
+    "thm:HP"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "cor:leeyang",
+   "kind": "corollary",
+   "has_proof": true,
+   "refs": [
+    "thm:HP"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:LY",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "thm:B"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:absorbL2nogo",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:absorbclosed",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:absorbL2nogo"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:riggedzeroreq",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:absorb",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [
+    "B8_quotient_construction"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:E",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:A",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [
+    "EXT_Zhu"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:B",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [
+    "CERT_Liu_complex_certificate",
+    "W_odd_Weil_criterion"
+   ],
+   "other_cites": [
+    "Suzuki"
+   ],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "lem:galerkin",
+   "kind": "lemma",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "lem:fc",
+   "kind": "lemma",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "lem:resonantfc",
+   "kind": "lemma",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "cor:resonant10",
+   "kind": "corollary",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:C",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [
+    "lem:fc",
+    "lem:galerkin",
+    "thm:B"
+   ],
+   "inputs": [
+    "CERT_Liu_complex_certificate"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:D",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:wall",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:windowstate",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:density"
+   ],
+   "inputs": [
+    "B5_deBranges_Krein",
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:width",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:width",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [
+    "prop:windowstate",
+    "thm:A"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "cor:rh",
+   "kind": "corollary",
+   "has_proof": true,
+   "refs": [
+    "thm:A",
+    "thm:C",
+    "thm:admiss"
+   ],
+   "inputs": [
+    "EXT_Zhu",
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:shape",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:epstein"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:gamow",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [
+    "BohmGadella"
+   ],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:shapejump",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:jump"
+   ],
+   "inputs": [
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:resonancetracking",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:shape"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:shiftsize",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:contactall",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "lem:LW",
+    "prop:shiftsize"
+   ],
+   "inputs": [
+    "EXT_point_interactions"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "lem:LW",
+   "kind": "lemma",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:boxtracking",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "lem:LW"
+   ],
+   "inputs": [
+    "B13_reciprocal_zeta_RH",
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:completion",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [
+    "prop:beta",
+    "prop:density",
+    "prop:marking",
+    "prop:mirror",
+    "prop:riggedzeroreq",
+    "thm:HP"
+   ],
+   "inputs": [
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:bwflow",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [
+    "BKL"
+   ],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:bwdual",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [
+    "Tate"
+   ],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:rqaug",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:absorb",
+    "prop:density"
+   ],
+   "inputs": [
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:jump",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:density"
+   ],
+   "inputs": [
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:jumpOS",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:relativeunique",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:beta",
+    "prop:jumpOS",
+    "prop:mirror"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:rigidity",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:jump"
+   ],
+   "inputs": [],
+   "other_cites": [
+    "GelfandVilenkin"
+   ],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:samplinglower",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [
+    "B12_time_band_limiting",
+    "B2_zero_counting",
+    "EXT_sampling",
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [
+    "hole_sampling",
+    "sampling_lower_bound"
+   ],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:effectiveFeshbach",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:string",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:mirror",
+    "thm:HP"
+   ],
+   "inputs": [
+    "B5_deBranges_Krein",
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:compactshift",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:firstseg",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "prop:string",
+    "thm:B"
+   ],
+   "inputs": [
+    "B6_Kato_typeB",
+    "B7_archimedean_positivity",
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:transfer",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:short",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:condtransfer",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [
+    "thm:transfer"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "thm:admiss",
+   "kind": "theorem",
+   "has_proof": true,
+   "refs": [
+    "thm:transfer"
+   ],
+   "inputs": [
+    "R_RH_GRH"
+   ],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:nogap",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [
+    "thm:A",
+    "thm:transfer"
+   ],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:HP",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  },
+  {
+   "label": "prop:count",
+   "kind": "proposition",
+   "has_proof": true,
+   "refs": [],
+   "inputs": [],
+   "other_cites": [],
+   "scripts": [],
+   "dangling_refs": []
+  }
+ ],
+ "topo_order": [
+  "prop:epstein",
+  "prop:lattice",
+  "cor:latticeprojection",
+  "lem:splitcount",
+  "lem:splitdirichletcoeff",
+  "prop:split",
+  "prop:level3",
+  "cor:level3balance",
+  "prop:orbits",
+  "prop:mirror",
+  "prop:beta",
+  "prop:rotation",
+  "prop:marking",
+  "prop:scalefree",
+  "lem:HPcore",
+  "prop:arithshift",
+  "prop:primenolower",
+  "thm:windowclosure",
+  "thm:cofinalcore",
+  "lem:finiteinterp",
+  "thm:HP",
+  "prop:density",
+  "cor:HPfull",
+  "prop:mult",
+  "thm:A",
+  "prop:inequiv",
+  "cor:leeyang",
+  "thm:B",
+  "prop:LY",
+  "prop:absorbL2nogo",
+  "prop:absorbclosed",
+  "prop:riggedzeroreq",
+  "prop:absorb",
+  "prop:E",
+  "lem:galerkin",
+  "lem:fc",
+  "lem:resonantfc",
+  "cor:resonant10",
+  "thm:C",
+  "prop:D",
+  "prop:wall",
+  "prop:windowstate",
+  "prop:width",
+  "thm:width",
+  "thm:transfer",
+  "thm:admiss",
+  "cor:rh",
+  "prop:shape",
+  "prop:gamow",
+  "prop:jump",
+  "prop:shapejump",
+  "prop:resonancetracking",
+  "prop:shiftsize",
+  "lem:LW",
+  "prop:contactall",
+  "prop:boxtracking",
+  "thm:completion",
+  "prop:bwflow",
+  "prop:bwdual",
+  "prop:rqaug",
+  "prop:jumpOS",
+  "prop:relativeunique",
+  "prop:rigidity",
+  "prop:samplinglower",
+  "thm:effectiveFeshbach",
+  "prop:string",
+  "prop:compactshift",
+  "prop:firstseg",
+  "prop:short",
+  "thm:condtransfer",
+  "prop:nogap",
+  "prop:HP",
+  "prop:count"
+ ],
+ "cycles": []
+}

@@ -1,0 +1,38 @@
+{
+  "run": 1072,
+  "status": "PASS_ENDPOINT9_INFINITE_RESIDUAL_FRONTIER_AUDIT",
+  "checks": {
+    "affine_Gamma_arithmetic_identity": true,
+    "D_inverse_weighted_stream": true,
+    "actual_N320_G44_finite_head": true,
+    "residual_336_352_paid": true,
+    "residual_352_400_and_Gamma_cutoff_paid": true,
+    "local_potential_cross_identity": true,
+    "exact_potential_tail_gram": true,
+    "combined_tail_all_cross_terms": true,
+    "unpivoted_LDL_inconclusive_not_no_go": true,
+    "risk_subspace_supersedes_LDL_inconclusive": true,
+    "exact_kernel_transfer_complete": true,
+    "endpoint9_exact_infinite_short_positive": true,
+    "no_RH_overclaim": true
+  },
+  "closed": [
+    "D^-1 affine-local streamed G44 representation",
+    "complete model residual Gram on modes 320..infinity",
+    "potential/arithmetic signed infinite-tail cross",
+    "Gamma remainder and polar-tail exact transfer",
+    "endpoint-9 exact infinite-complement short positivity"
+  ],
+  "open": [
+    "transport positivity to a cofinal sequence of radii",
+    "closed-form/test-class limit and multiplicity-safe Weil converse"
+  ],
+  "scores": {
+    "route1_structural": 93,
+    "route2_structural": 92,
+    "global_structural": 93,
+    "interpretation": "audit progress, not probability"
+  },
+  "RH_proved": false,
+  "payload_sha256": "bd6b9b74b64ebbbc5eb431f5e10060aa4881a583dc2fdcf8a9c53885e8efda48"
+}

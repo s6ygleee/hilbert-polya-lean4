@@ -1,0 +1,40 @@
+{
+  "run": 1063,
+  "status": "PASS_DINV_AFFINE_LOCAL_WEIGHTED_STREAM",
+  "precision_bits": 768,
+  "audit": {
+    "tail_start": 6,
+    "window": 8,
+    "extra_rows": 9,
+    "gamma_order": 14
+  },
+  "checks": {
+    "diagonal_strictly_increasing": true,
+    "low_modes_removed_before_tail_bound": true,
+    "finite_extra_rows_dominated_on_probes": true,
+    "probe_count": 3,
+    "streamed_degree_is_44": true,
+    "no_krylov_history_retained": true,
+    "finite_trial_residual_identity": true,
+    "G44_symmetric": true
+  },
+  "streaming": {
+    "degree": 44,
+    "block": 2,
+    "max_live_krylov_entries": 48,
+    "retained_krylov_history": false
+  },
+  "representation": {
+    "low": "exact P_[0,N) E projection removed",
+    "window": "exact D_[N,M)^(-1/2) P_[N,M) E D_[N,M)^(-1/2)",
+    "high": "D_M^(-1) times exact affine-local omitted L2 Gram",
+    "krylov": "Leja-ordered root Richardson product; head columns blocked"
+  },
+  "scope": {
+    "gamma_plus_arithmetic": true,
+    "polar_rank_one_included": false,
+    "endpoint_9_full_N320_G44_executed": false,
+    "RH_proved": false
+  },
+  "payload_sha256": "9dd5a9cf5a4204ac0f7280fc269ff62fc28169e259bf7f85df55677b743d0a3c"
+}

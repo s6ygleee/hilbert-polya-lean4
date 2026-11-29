@@ -1,0 +1,31 @@
+{
+ "N": 1500,
+ "r4 = 8 sigma* mismatches": 0,
+ "Dirichlet series": {
+  "3": {
+   "partial sum n<=N": "14.82320578",
+   "8(1-4^(1-s))zeta(s)zeta(s-1)": "14.82978263"
+  },
+  "4": {
+   "partial sum n<=N": "10.24548396",
+   "8(1-4^(1-s))zeta(s)zeta(s-1)": "10.24548615"
+  }
+ },
+ "fibre-rotation trace / Z(0)": {
+  "t=2pi k (k=0,1,2)": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "t=pi": 0.0,
+  "t=log p (p=2,3,5,7,11,13)": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "pole": "zeta(s-1) has its pole at s = 2: the lifted ensemble has its transition at beta = 2"
+}

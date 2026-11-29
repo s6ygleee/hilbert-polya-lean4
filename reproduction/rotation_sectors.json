@@ -1,0 +1,56 @@
+{
+ "X": 200000,
+ "number of ideals": 157081,
+ "split primes": 17954,
+ "(1) mean cos(4k arg pi) over split primes": {
+  "k=1": -0.00151,
+  "k=2": -0.00274,
+  "k=3": -0.0022,
+  "k=4": -0.00484
+ },
+ "(2) sum psi^{4k}(a) over N(a)<=X, divided by X (k=0 -> pi/4)": {
+  "k=0": 0.78541,
+  "k=1": 3e-05,
+  "k=2": 7e-05,
+  "k=3": -1e-05
+ },
+ "pi/4": 0.7854,
+ "(3) charge-4 coefficients": [
+  {
+   "p": 5,
+   "pi": "2+1i",
+   "lambda(p)=2cos(4arg pi)": -0.56,
+   "a(p)=pi^4+conj^4": -14
+  },
+  {
+   "p": 5,
+   "pi": "1+2i",
+   "lambda(p)=2cos(4arg pi)": -0.56,
+   "a(p)=pi^4+conj^4": -14
+  },
+  {
+   "p": 13,
+   "pi": "3+2i",
+   "lambda(p)=2cos(4arg pi)": -1.408284,
+   "a(p)=pi^4+conj^4": -238
+  },
+  {
+   "p": 13,
+   "pi": "2+3i",
+   "lambda(p)=2cos(4arg pi)": -1.408284,
+   "a(p)=pi^4+conj^4": -238
+  },
+  {
+   "p": 17,
+   "pi": "4+1i",
+   "lambda(p)=2cos(4arg pi)": 1.114187,
+   "a(p)=pi^4+conj^4": 322
+  },
+  {
+   "p": 17,
+   "pi": "1+4i",
+   "lambda(p)=2cos(4arg pi)": 1.114187,
+   "a(p)=pi^4+conj^4": 322
+  }
+ ]
+}

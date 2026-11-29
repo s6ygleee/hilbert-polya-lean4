@@ -1,0 +1,412 @@
+'IntegratedPaper.indicator_le_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.codim_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.residual_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.positive_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.cofinal_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.width_double_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.wave_shape_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.count_ge_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.coercive_from_spectral_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Level3.level3_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Level3.integerMatrixSign_eq_chi3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Level3.finProjectiveEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Level3.projectiveAct_eq_projectiveMobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Level3.act_matches_projective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Torsion.sum_exactOrder_eq_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Chain.width_double_exponential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Transfer.residual_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Transfer.residual_lower_bound_of_coercive_decomposition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Transfer.positive_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Transfer.cofinal_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Transfer.compact_support_fits_cofinal_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Transfer.compact_core_nonnegative_from_restrictions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Transfer.cofinal_windows_nonnegative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.RotationHolonomy.d4Rotation_isD4Rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.RotationHolonomy.fourthPhase_rotation_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Christoffel.christoffel_le_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Christoffel.zero_coefficient_sq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusModel.wave_shape_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusModel.wave_shape_eq_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusModel.D4.quartic_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusModel.D4.root_sum_is_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusModel.D4.weighted_root_sum_Q4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusModel.D4.source_weight_definition_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.scale_free_exp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.critical_line_of_selfAdjoint_HP_candidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.no_uniform_gap_of_exact_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.resonance_sign_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.jump_weightedGram_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.continuous_clock_eq_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Arithmetic.scale_free_exp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Arithmetic.relationHaarCompletion_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Arithmetic.exp_translation_invariant_iff_exponent_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Arithmetic.all_index_scale_free_exp_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Spectral.critical_line_of_complete_real_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Spectral.no_uniform_gap_of_exact_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Spectral.coercive_lower_le_target_upper_of_exact_bottoms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Spectral.exp_neg_alpha_mul_mul_exp_lt_of_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Spectral.exp_neg_alpha_mul_mul_exp_eventually_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Spectral.no_exact_coercive_transfer_past_exp_threshold' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Spectral.higgs_coefficient_arbitrarily_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Spectral.fixed_higgs_coefficient_eventually_exceeds_exp' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Spectral.no_uniform_positive_higgs_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Spectral.effectiveFeshbach_epsilon_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.AffineObstruction.affine_twoBlock_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Resonance.lower_pole_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Resonance.spectral_parameter_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Resonance.quarter_width_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Resonance.uniform_width_iff_all_critical_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Resonance.spectral_parameter_im' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Resonance.spectral_parameter_im_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Resonance.spectral_parameter_ne_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.JumpHamiltonian.weightedGram_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.JumpHamiltonian.continuous_clock_eq_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Interfaces.HilbertPolyaCandidate.critical_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Interfaces.selfAdjoint_eigenvalue_im_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Interfaces.no_selfAdjoint_eigenvector_at_shape_resonance' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntegratedPaper.shearFreePairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.fifthPower_lower_bound_incompatible_with_riemann_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.CountingObstruction.fifthPower_lower_bound_incompatible_with_riemann_scale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntegratedPaper.counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntegratedPaper.oscillator_counting_exponent_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.rotor_counting_exponent_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'IntegratedPaper.oscillator_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntegratedPaper.rotor_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'IntegratedPaper.affine_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.CountingObstruction.tendsto_eventually_le_abs_limit_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.CountingObstruction.fifthPower_lower_bound_incompatible_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.CountingObstruction.fifth_le_rpow_of_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.CountingObstruction.oscillatorExponent_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.CountingObstruction.rotorExponent_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.CountingObstruction.rpow_lower_bound_incompatible_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.CountingObstruction.oscillator_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.CountingObstruction.rotor_counting_growth_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.CountingObstruction.affine_rescaling_preserves_fifth_power_lower_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.CountingObstruction.affine_rescaling_count_conflicts_with_finite_normalized_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Hecke.shearFreePairs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Hecke.hnfMatrixCount_eq_divisorSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Hecke.hnfMatrixCount_eq_sigma_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Hecke.hnfMatrixCount_eq_zeta_mul_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Hecke.lseries_hnfMatrixCount_eq_riemannZeta_mul_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Hecke.splitCount_eq_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.shearFreeHNFEquivFactors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.shearFreeHNF_card_eq_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.exists_hnf_rowSpan_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.rowSpan_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.rowSpan_index_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.existsUnique_hnf_rowSpan_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.hnfEquivFiniteIndexSublattice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.quotientCard_eq_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HNF.quotientCard_hnfToFiniteIndex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Hecke.tau_eq_zeta_dirichlet_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ShiftedXi.completedXi_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ShiftedXi.completedXi_eq_entireFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ShiftedXi.differentiable_completedXi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ShiftedXi.completedXi_zero_iff_riemannZeta_zero_of_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.ShiftedXi.completedXi_zero_iff_riemannZeta_zero_of_criticalStrip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.ShiftedXi.completedXi_ne_zero_of_one_le_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ShiftedXi.XiZerosOnCriticalLine_iff_RiemannHypothesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.ShiftedXi.shiftedXiProduct_two_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ShiftedXi.shiftedXiProduct_zero_real_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ShiftedXi.shiftedXiProduct_zero_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HopfCandidate.determinantTwo_misses_prime_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HopfCandidate.primePower_orbit_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.HopfCandidate.hopfConnectionPhi_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ArithmeticShift.heckeTranslate_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ArithmeticShift.symmetricTranslate_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ArithmeticShift.finiteSymmetricKernel_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ArithmeticShift.finiteSymmetricKernel_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.ArithmeticShift.compactSupport_shift_overlap_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Christoffel.christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Christoffel.ratioSet_bddBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.codim_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.indicator_le_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Interfaces.ExactDictionary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Interfaces.HilbertPolyaCandidate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Transfer.WindowCoreTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.all_claims' does not depend on any axioms
+'WindowWeil.Paper.Concrete.finiteIndexSublattice_count_eq_sigma_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.latticeCount_eq_hnfMatrixCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.lseries_actual_sublattice_count_eq_riemannZeta_mul_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.lseries_tau_eq_riemannZeta_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.negative_log_derivative_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.split_count_eq_tau' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.all_lattice_count_differs_from_zeta_coefficient_at_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianConjugation_toComplex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianConjugation_preserves_complex_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_multiplication_matrix_apply' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_multiplication_matrix_det' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_algebra_norm_eq_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_principal_ideal_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_ideal_has_norm_generator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_involutive' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_absNorm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span_fixed_iff_associated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_fixed_iff_generator_associated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_prime_ideal_over_rational_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_inert_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_split_factor_or' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_prime_ideal_eq_ramified_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_nonzero_prime_ideal_mirror_orbit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span_natCast' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianConjugateIdeal_span' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_rational_prime_iff_mod_four_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_rational_prime_not_prime_of_mod_four_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_pair_mul_conjugate' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_split_factorization_of_prime_mod_four_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_irreducible_of_prime_norm' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_prime_of_prime_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_split_factor_primes_of_prime_mod_four_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_two_conjugate_factorization' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_two_factor_is_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_two_conjugate_factors_associated' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_two_factors_associated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_isPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_factorization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_split_prime_ideals_are_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_split_prime_ideal_mirror_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_two_prime_ideal_mirror_fixed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_inert_prime_ideal_of_mod_four_three' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_rational_prime_ideal_classification' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.chi3_multiplicative' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.chi3_sum_units_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.chi3_sum_all_residues_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.level3_sign_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.step_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.sampling_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.hole_step_norm_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.countMain_hasDerivAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.weighted_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.weighted_density_shift_invariant_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.scalefree_similarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.scalefree_all_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.effective_feshbach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.christoffel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.christoffel_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.eigvec_zero_value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.disc_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.bilin_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.qf_add_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.qf_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.qf_vecMulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.odd_R_ge_Q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.odd_psd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.even_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.det_add_rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.jumpCov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.jump_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.jump_reflection_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.relation_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.duality_fixed_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.zeta_sub_two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.leeyang_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.zeta_analyticOnNhd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.zeta_zeros_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.zeta_zeros_countable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.critical_line_zero_set_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.exp_ne_of_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.exists_spacing_det_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.finite_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.quad_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.galerkin_psd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.nonneg_of_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.galerkin_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.kern_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.hasDerivAt_antider' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.kern_antitoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.integral_kern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.antider_le_partialSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.antider_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.series_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.neg_antider_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.digamma_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.primePart_le_SigmaL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.mult_ge_m0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.mult_ge_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.split_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.spectral_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.fc_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.schur_nonneg_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.Window.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussian_prime_ideal_conjugation_fixed_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_tailCompact_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_translate_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_even_translation_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_smoothCompact_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_even_translation_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.lem_HPcore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_tailCompact_of_hasCompactSupport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_even_smoothCompact_translation_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_smoothCompact_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_even_translation_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.lem_HPcore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.scalarComplement_square_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.scalarComplement_attains_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.scalar_short_nonneg_of_full_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianChi4_mul' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianChi4_prime_pow' depends on axioms: [propext, Quot.sound]
+'WindowWeil.Paper.Concrete.gaussianChi4_prime_power_local_sum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.laplaceCoefficient_zero_of_scaledLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.laplaceTailCoefficient_zero_of_tannery' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.laplaceCoefficients_zero_of_zeroTransform' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.finiteMatrix_inverse_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.finiteMatrix_inverse_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.finiteMatrixQuadraticForm_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.finiteComplement_square_completion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.finiteMatrixQuadraticForm_nonneg_of_posDef' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.finiteComplement_attains_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.finiteSchur_short_nonneg_of_full_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.formFiberShort_nonneg_of_full_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.formFiberShort_nonneg_of_full_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_l2_translate_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_l2_translate_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_l2_translate_ae_representative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_l2_translate_difference_le_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_l2_translate_norm_tendsto_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'WindowWeil.Paper.Concrete.hpCore_l2_any_invariant_measure_norm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

@@ -1,0 +1,19 @@
+{
+  "run": 1067,
+  "status": "PASS_AFFINE_LOCAL_POTENTIAL_MULTIPLIER",
+  "precision_bits": 768,
+  "audit_dimension": 9,
+  "checks": {
+    "all_segment_entries_overlap_origin_moments": true,
+    "entry_checks": 243,
+    "local_multiplier_symmetric": true,
+    "uses_hypergeometric_Q_closed_form": true,
+    "uses_tridiagonal_Jacobi_recurrence": true,
+    "no_global_high_degree_monomials": true
+  },
+  "scope": {
+    "actual_320_by_320_residual_gram_executed": false,
+    "RH_proved": false
+  },
+  "payload_sha256": "1f6e1481d40ced40f35053c2dfd38cdb73fcf18e988ff364c2a33bc8843a49a3"
+}

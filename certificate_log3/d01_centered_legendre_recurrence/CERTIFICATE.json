@@ -1,0 +1,30 @@
+{
+  "RH_proved": false,
+  "all_radii": false,
+  "checks": {
+    "all_archived_origin_coefficients_overlap": true,
+    "all_left_right_boundary_conditions": true,
+    "boundary_check_count": 30,
+    "centered_to_origin_conversion_used_by_new_action": false,
+    "coefficient_overlap_count": 162,
+    "dense_gamma_matrix_allocated_by_new_action": false,
+    "expected_coefficient_overlap_count": 162,
+    "recurrence_uses_sparse_legendre_antiderivative": true
+  },
+  "complexity_per_input_column": "O(order*(input_degree+order))",
+  "dimension": 6,
+  "effective_head_positive": false,
+  "identity": {
+    "kernel": "J_d f=L_d+R_d for (2|x-y|-1)^d",
+    "left": "L_d'=(-1)^d f+2d L_(d-1), L_d(0)=0",
+    "right": "R_d'=-(-1)^d f-2d R_(d-1), R_d(1)=0"
+  },
+  "max_recurrence_length": 27,
+  "order": 14,
+  "payload_sha256": "f29660bdf6ba1c96188c950ab3409272b095f14a8647af60cf3a1cd471809633",
+  "precision_bits": 768,
+  "run": 1041,
+  "scalable_N200_executed": false,
+  "source_sha256": "d55762be0596bc868df78b27b62edbf8f1a44145bc785d5227ea2a36cd6d66cf",
+  "status": "PASS_CENTERED_LEGENDRE_GAMMA_RECURRENCE"
+}

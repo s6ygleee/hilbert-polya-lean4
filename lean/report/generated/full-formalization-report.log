@@ -1,0 +1,43 @@
+full formalization: INCOMPLETE (6/75; 7 mapped proof objects; 47 need scope audit)
+- prop:epstein:257: status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- prop:lattice:294: status=conditional-kernel; unresolved obligations remain: Define the relevant Weil form and its admissible test class, then prove the stated off-centre-zero consequence., Do not infer indefiniteness from the growth of an extra prime amplitude alone.
+- cor:latticeprojection:312: status=not-formalized; unresolved obligations remain: Give an exact definition of the unprojected torus form, the zeta Weil form, the residual, and the admissible test class., Prove the row/operator identity showing that the zeta(s-1) contribution is exactly the residual term., Construct admissible tests with both signs, or weaken/remove the claim that the residual is indefinite; absence of a termwise fixed sign is insufficient.
+- prop:split:353: status=conditional-kernel; unresolved obligations remain: Instantiate logarithmic differentiation for zeta on the stated nonvanishing domain and track all normalization terms., Define the Weil forms and test class and prove the explicit-formula transform doubles under the squared zeta factor., Formalize the diagonal Hecke action and its identification with the shear-free sector., Formalize the GL1/Bost-Connes interpretation if retained.
+- prop:level3:383: status=conditional-kernel; unresolved obligations remain: Identify the canonical four-point projective chart with the geometric cusp set of Gamma(3)., Formalize that the prime Hecke correspondence acts by the reduction of the stated integer matrix.
+- cor:level3balance:399: status=not-formalized; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- prop:orbits:419: status=conditional-kernel; unresolved obligations remain: Prove that self-similar square-lattice sublattices are exactly principal Gaussian ideals., Count ideals of norm n as sum_{d|n} chi_{-4}(d), and derive the Dedekind-zeta factorization., Prove the primitive-orbit lengths and the corresponding hexagonal-ring statements.
+- prop:mirror:456: status=conditional-kernel; unresolved obligations remain: Derive the ideal-factorization orbit lengths and the norm-ideal counting formula., Derive the mirror quotient orbit lengths; the ideal-theoretic ramification factorization at 2 is already proved., Prove the even/odd orbit traces and their zeta and L-function Dirichlet series.
+- prop:rotation:510: status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- prop:marking:845: status=finite-certificate; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- prop:beta:876: status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- lem:HPcore:985: paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- prop:arithshift:999: status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- prop:primenolower:1034: status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- thm:windowclosure:1066: status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- lem:finiteinterp:1133: status=conditional-kernel; unresolved obligations remain: Construct the bump function and prove the translation rule in Lean.
+- thm:HP:1156: status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- prop:density:1203: status=conditional-kernel; paper-to-Lean claim scope not audited; unresolved obligations remain: Formalize local finiteness and the strictly increasing enumeration of distinct positive ordinates, including the lower endpoint needed by the exponential moment., Derive the coefficient moment from weighted-ell2 and the exponential moment, and instantiate the abstract uniqueness theorem., Connect orthogonality to all evaluation vectors to the zero-transform hypothesis and conclude density.
+- cor:HPfull:1226: status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- prop:mult:1244: status=not-formalized; no Lean declaration; paper-to-Lean claim scope not audited; unresolved obligations not explicitly audited
+- ... and 49 more; see report\generated\full-formalization.json
+- scope:r1_nonpointwise:1457: no Lean declaration; outstanding obligation remains
+- scope:r1_regularized_quotient:1459: no Lean declaration; outstanding obligation remains
+- scope:r2_window_jets:1545: no Lean declaration; outstanding obligation remains
+- scope:r2_xi_growth:1547: no Lean declaration; outstanding obligation remains
+- scope:r2_hw_under_rh:1550: declaration absent from AxiomAudit.lean; outstanding obligation remains
+- scope:r4_certificate_extension:1835: declaration absent from AxiomAudit.lean; outstanding obligation remains
+- scope:r5_local_dimension:2035: declaration absent from AxiomAudit.lean; outstanding obligation remains
+- scope:r6_chain_endpoint_rule:4095: no Lean declaration; outstanding obligation remains
+- scope:r6_q92_point_mass:4118: no Lean declaration; outstanding obligation remains
+- scope:r6_translation_norm:4126: outstanding obligation remains
+- scope:r6_restricted_shift_norm:4131: no Lean declaration; outstanding obligation remains
+- scope:r6_nonanalytic_family:4134: no Lean declaration; outstanding obligation remains
+- scope:r6_form_topology:4136: declaration absent from AxiomAudit.lean; outstanding obligation remains
+- scope:r7_sufficient_transfer:4453: no Lean declaration; outstanding obligation remains
+- scope:nearby_exact_realization_no_go:1442: declaration absent from AxiomAudit.lean; outstanding obligation remains
+- scope:nearby_window_rate:1612: declaration absent from AxiomAudit.lean; outstanding obligation remains
+- scope:nearby_galerkin_real_zero_spectrum:1598: no Lean declaration; outstanding obligation remains
+- scope:nearby_fixed_radius_certificates:1841: no Lean declaration; outstanding obligation remains
+- scope:nearby_eh_equivalences:2049: no Lean declaration; outstanding obligation remains
+- scope:nearby_local_gauge_obstruction:2070: no Lean declaration; outstanding obligation remains
+- ... and 2 more curated claims; see report\generated\full-formalization.json

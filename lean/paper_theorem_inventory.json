@@ -1,0 +1,607 @@
+{
+  "schema_version": 1,
+  "source": "../main.tex",
+  "source_sha256": "0e7a12756b2d8c9d0e39d70f24386b0c847fb6c27a132a07b2a350fc36aabbc3",
+  "items": [
+    {
+      "id": "prop:epstein",
+      "line": 257,
+      "kind": "proposition",
+      "title": "Torus spectral zeta and shape-space scattering",
+      "label": "prop:epstein",
+      "section": "Where $\\zeta$ enters a flat torus"
+    },
+    {
+      "id": "prop:lattice",
+      "line": 294,
+      "kind": "proposition",
+      "title": "Lattice counting gives an off-centre $L$-function",
+      "label": "prop:lattice",
+      "section": "Lattice counting, split sublattices and the level-three sign"
+    },
+    {
+      "id": "cor:latticeprojection",
+      "line": 312,
+      "kind": "corollary",
+      "title": "",
+      "label": "cor:latticeprojection",
+      "section": "Lattice counting, split sublattices and the level-three sign"
+    },
+    {
+      "id": "lem:splitcount",
+      "line": 330,
+      "kind": "lemma",
+      "title": "Finite split-sector count",
+      "label": "lem:splitcount",
+      "section": "Lattice counting, split sublattices and the level-three sign"
+    },
+    {
+      "id": "lem:splitdirichletcoeff",
+      "line": 341,
+      "kind": "lemma",
+      "title": "Split Dirichlet coefficient identity",
+      "label": "lem:splitdirichletcoeff",
+      "section": "Lattice counting, split sublattices and the level-three sign"
+    },
+    {
+      "id": "prop:split",
+      "line": 353,
+      "kind": "proposition",
+      "title": "Split Hecke sector",
+      "label": "prop:split",
+      "section": "Lattice counting, split sublattices and the level-three sign"
+    },
+    {
+      "id": "prop:level3",
+      "line": 383,
+      "kind": "proposition",
+      "title": "Level-3 Hecke sign",
+      "label": "prop:level3",
+      "section": "Lattice counting, split sublattices and the level-three sign"
+    },
+    {
+      "id": "cor:level3balance",
+      "line": 399,
+      "kind": "corollary",
+      "title": "Balance of the sign sectors",
+      "label": "cor:level3balance",
+      "section": "Lattice counting, split sublattices and the level-three sign"
+    },
+    {
+      "id": "prop:orbits",
+      "line": 419,
+      "kind": "proposition",
+      "title": "Prime orbits of the square and hexagonal tori",
+      "label": "prop:orbits",
+      "section": "Prime orbits of CM tori"
+    },
+    {
+      "id": "prop:mirror",
+      "line": 456,
+      "kind": "proposition",
+      "title": "Mirror quotient: every prime once, and $\\zeta$ exactly",
+      "label": "prop:mirror",
+      "section": "Prime orbits of CM tori"
+    },
+    {
+      "id": "prop:rotation",
+      "line": 510,
+      "kind": "proposition",
+      "title": "Rotation holonomy and the $O(2)$ sectors",
+      "label": "prop:rotation",
+      "section": "Prime orbits of CM tori"
+    },
+    {
+      "id": "prop:marking",
+      "line": 845,
+      "kind": "proposition",
+      "title": "The absorption sign from the marking structure",
+      "label": "prop:marking",
+      "section": "Torsion markings, the absorption sign and the relation weight"
+    },
+    {
+      "id": "prop:beta",
+      "line": 876,
+      "kind": "proposition",
+      "title": "Hagedorn point and duality line",
+      "label": "prop:beta",
+      "section": "Torsion markings, the absorption sign and the relation weight"
+    },
+    {
+      "id": "prop:scalefree",
+      "line": 910,
+      "kind": "proposition",
+      "title": "Scale-free relations select the Hagedorn point",
+      "label": "prop:scalefree",
+      "section": "Torsion markings, the absorption sign and the relation weight"
+    },
+    {
+      "id": "lem:HPcore",
+      "line": 985,
+      "kind": "lemma",
+      "title": "Translation-invariant Weil core",
+      "label": "lem:HPcore",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "prop:arithshift",
+      "line": 999,
+      "kind": "proposition",
+      "title": "All-index translations and compact-core local finiteness",
+      "label": "prop:arithshift",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "prop:primenolower",
+      "line": 1034,
+      "kind": "proposition",
+      "title": "The prime block has no cutoff-uniform lower bound",
+      "label": "prop:primenolower",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "thm:windowclosure",
+      "line": 1066,
+      "kind": "theorem",
+      "title": "Unconditional fixed-window closure",
+      "label": "thm:windowclosure",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "thm:cofinalcore",
+      "line": 1101,
+      "kind": "theorem",
+      "title": "Cofinal positivity needs no uniform gap",
+      "label": "thm:cofinalcore",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "lem:finiteinterp",
+      "line": 1133,
+      "kind": "lemma",
+      "title": "Finite Fourier interpolation, and its exact limitation",
+      "label": "lem:finiteinterp",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "thm:HP",
+      "line": 1156,
+      "kind": "theorem",
+      "title": "Hilbert--P\\'olya core statement",
+      "label": "thm:HP",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "prop:density",
+      "line": 1203,
+      "kind": "proposition",
+      "title": "Density of the evaluation map",
+      "label": "prop:density",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "cor:HPfull",
+      "line": 1226,
+      "kind": "corollary",
+      "title": "Full torus orbit systems",
+      "label": "cor:HPfull",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "prop:mult",
+      "line": 1244,
+      "kind": "proposition",
+      "title": "Multiplicities without simplicity",
+      "label": "prop:mult",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "prop:inequiv",
+      "line": 1278,
+      "kind": "proposition",
+      "title": "Same translation group, inequivalent Hilbert structures",
+      "label": "prop:inequiv",
+      "section": "The Hilbert--P\\'olya operator of the torus dilation"
+    },
+    {
+      "id": "cor:leeyang",
+      "line": 1372,
+      "kind": "corollary",
+      "title": "Lee--Yang line of the marking ensemble",
+      "label": "cor:leeyang",
+      "section": "The Lee--Yang structure of the marking ensemble"
+    },
+    {
+      "id": "prop:LY",
+      "line": 1402,
+      "kind": "proposition",
+      "title": "Lee--Yang structure of the marking ensemble",
+      "label": "prop:LY",
+      "section": "The Lee--Yang structure of the marking ensemble"
+    },
+    {
+      "id": "prop:absorbL2nogo",
+      "line": 1465,
+      "kind": "proposition",
+      "title": "Ordinary $L^2$ quotient no-go",
+      "label": "prop:absorbL2nogo",
+      "section": "Quotient (absorption) realizations and their limits"
+    },
+    {
+      "id": "prop:absorbclosed",
+      "line": 1485,
+      "kind": "proposition",
+      "title": "Maximal multiplier realization is closed",
+      "label": "prop:absorbclosed",
+      "section": "Quotient (absorption) realizations and their limits"
+    },
+    {
+      "id": "prop:riggedzeroreq",
+      "line": 1508,
+      "kind": "proposition",
+      "title": "Minimal rigged-space requirement for a nontrivial zero quotient",
+      "label": "prop:riggedzeroreq",
+      "section": "Quotient (absorption) realizations and their limits"
+    },
+    {
+      "id": "prop:absorb",
+      "line": 1560,
+      "kind": "proposition",
+      "title": "Regularized absorption realization in the breathing space",
+      "label": "prop:absorb",
+      "section": "Quotient (absorption) realizations and their limits"
+    },
+    {
+      "id": "prop:E",
+      "line": 1658,
+      "kind": "proposition",
+      "title": "",
+      "label": "prop:E",
+      "section": "Structure of the window form: the rank-one pole"
+    },
+    {
+      "id": "thm:A",
+      "line": 1685,
+      "kind": "theorem",
+      "title": "",
+      "label": "thm:A",
+      "section": "Size of the margin: double-exponential collapse of \\texorpdfstring{$\\lambda(L)$"
+    },
+    {
+      "id": "thm:B",
+      "line": 1804,
+      "kind": "theorem",
+      "title": "",
+      "label": "thm:B",
+      "section": "Certified odd positivity on the window of half-width $\\log 3$"
+    },
+    {
+      "id": "lem:galerkin",
+      "line": 1848,
+      "kind": "lemma",
+      "title": "Galerkin criterion",
+      "label": "lem:galerkin",
+      "section": "Reduction of RH to one inequality per endpoint"
+    },
+    {
+      "id": "lem:fc",
+      "line": 1872,
+      "kind": "lemma",
+      "title": "Finite codimension at every radius",
+      "label": "lem:fc",
+      "section": "Reduction of RH to one inequality per endpoint"
+    },
+    {
+      "id": "lem:resonantfc",
+      "line": 1918,
+      "kind": "lemma",
+      "title": "Resonant-set finite codimension",
+      "label": "lem:resonantfc",
+      "section": "Reduction of RH to one inequality per endpoint"
+    },
+    {
+      "id": "cor:resonant10",
+      "line": 1982,
+      "kind": "corollary",
+      "title": "Certified resonant head at the first uncertified endpoint",
+      "label": "cor:resonant10",
+      "section": "Reduction of RH to one inequality per endpoint"
+    },
+    {
+      "id": "thm:C",
+      "line": 2015,
+      "kind": "theorem",
+      "title": "",
+      "label": "thm:C",
+      "section": "Reduction of RH to one inequality per endpoint"
+    },
+    {
+      "id": "prop:D",
+      "line": 2137,
+      "kind": "proposition",
+      "title": "",
+      "label": "prop:D",
+      "section": "Failure of a proposed inductive step"
+    },
+    {
+      "id": "prop:wall",
+      "line": 2159,
+      "kind": "proposition",
+      "title": "The archimedean data as a breathing wall",
+      "label": "prop:wall",
+      "section": "Window states and the rate of concentration"
+    },
+    {
+      "id": "prop:windowstate",
+      "line": 2212,
+      "kind": "proposition",
+      "title": "Physical window states",
+      "label": "prop:windowstate",
+      "section": "Window states and the rate of concentration"
+    },
+    {
+      "id": "prop:width",
+      "line": 2272,
+      "kind": "proposition",
+      "title": "Width of the concentration",
+      "label": "prop:width",
+      "section": "Window states and the rate of concentration"
+    },
+    {
+      "id": "thm:width",
+      "line": 2320,
+      "kind": "theorem",
+      "title": "Double-exponential width at the first zero",
+      "label": "thm:width",
+      "section": "Window states and the rate of concentration"
+    },
+    {
+      "id": "cor:rh",
+      "line": 2405,
+      "kind": "corollary",
+      "title": "",
+      "label": "cor:rh",
+      "section": "Consequences for the window forms"
+    },
+    {
+      "id": "prop:shape",
+      "line": 2451,
+      "kind": "proposition",
+      "title": "Widths of the shape resonances",
+      "label": "prop:shape",
+      "section": "Zeros as resonances of the shape Hamiltonian"
+    },
+    {
+      "id": "prop:gamow",
+      "line": 2500,
+      "kind": "proposition",
+      "title": "Resonances as generalized eigenvalues of the shape Hamiltonian",
+      "label": "prop:gamow",
+      "section": "Zeros as resonances of the shape Hamiltonian"
+    },
+    {
+      "id": "prop:shapejump",
+      "line": 2542,
+      "kind": "proposition",
+      "title": "The Hilbert--P\\'olya norm from shape scattering",
+      "label": "prop:shapejump",
+      "section": "Zeros as resonances of the shape Hamiltonian"
+    },
+    {
+      "id": "prop:resonancetracking",
+      "line": 2773,
+      "kind": "proposition",
+      "title": "Contour criterion for asymptotic resonance tracking",
+      "label": "prop:resonancetracking",
+      "section": "The shape sector under a vacuum well"
+    },
+    {
+      "id": "prop:shiftsize",
+      "line": 2823,
+      "kind": "proposition",
+      "title": "Size of the first-order displacement",
+      "label": "prop:shiftsize",
+      "section": "The shape sector under a vacuum well"
+    },
+    {
+      "id": "prop:contactall",
+      "line": 2872,
+      "kind": "proposition",
+      "title": "Contact well to all orders",
+      "label": "prop:contactall",
+      "section": "The shape sector under a vacuum well"
+    },
+    {
+      "id": "lem:LW",
+      "line": 2935,
+      "kind": "lemma",
+      "title": "The physical-sheet term",
+      "label": "lem:LW",
+      "section": "The shape sector under a vacuum well"
+    },
+    {
+      "id": "prop:boxtracking",
+      "line": 2964,
+      "kind": "proposition",
+      "title": "Resonances under the contact well",
+      "label": "prop:boxtracking",
+      "section": "The shape sector under a vacuum well"
+    },
+    {
+      "id": "thm:completion",
+      "line": 3101,
+      "kind": "theorem",
+      "title": "Completion of the physical realization",
+      "label": "thm:completion",
+      "section": "Completion conditions"
+    },
+    {
+      "id": "prop:bwflow",
+      "line": 3128,
+      "kind": "proposition",
+      "title": "(BW) from the area flow",
+      "label": "prop:bwflow",
+      "section": "Completion conditions"
+    },
+    {
+      "id": "prop:bwdual",
+      "line": 3150,
+      "kind": "proposition",
+      "title": "(BW) from the torus duality",
+      "label": "prop:bwdual",
+      "section": "Completion conditions"
+    },
+    {
+      "id": "prop:rqaug",
+      "line": 3171,
+      "kind": "proposition",
+      "title": "A completion satisfying (RQ) under the cited RH",
+      "label": "prop:rqaug",
+      "section": "Completion conditions"
+    },
+    {
+      "id": "prop:jump",
+      "line": 3220,
+      "kind": "proposition",
+      "title": "Energy jump across the self-dual line",
+      "label": "prop:jump",
+      "section": "Completion conditions"
+    },
+    {
+      "id": "prop:jumpOS",
+      "line": 3265,
+      "kind": "proposition",
+      "title": "Reflection-positive reconstruction of the jump Hamiltonian",
+      "label": "prop:jumpOS",
+      "section": "Completion conditions"
+    },
+    {
+      "id": "prop:relativeunique",
+      "line": 3310,
+      "kind": "proposition",
+      "title": "Relative universality and the uniqueness boundary",
+      "label": "prop:relativeunique",
+      "section": "Completion conditions"
+    },
+    {
+      "id": "prop:rigidity",
+      "line": 3385,
+      "kind": "proposition",
+      "title": "Rigidity of flow-covariant realizations",
+      "label": "prop:rigidity",
+      "section": "Completion conditions"
+    },
+    {
+      "id": "prop:samplinglower",
+      "line": 3470,
+      "kind": "proposition",
+      "title": "Effective lower bound on small windows",
+      "label": "prop:samplinglower",
+      "section": "What the cited RH gives and what remains"
+    },
+    {
+      "id": "thm:effectiveFeshbach",
+      "line": 3525,
+      "kind": "theorem",
+      "title": "Effective Feshbach lower bound",
+      "label": "thm:effectiveFeshbach",
+      "section": "What the cited RH gives and what remains"
+    },
+    {
+      "id": "prop:string",
+      "line": 4067,
+      "kind": "proposition",
+      "title": "Locality of the string",
+      "label": "prop:string",
+      "section": "The string along the log-area"
+    },
+    {
+      "id": "prop:compactshift",
+      "line": 4142,
+      "kind": "proposition",
+      "title": "Compact-core continuity across branch births",
+      "label": "prop:compactshift",
+      "section": "The string along the log-area"
+    },
+    {
+      "id": "prop:firstseg",
+      "line": 4187,
+      "kind": "proposition",
+      "title": "Real-analyticity on the first segment",
+      "label": "prop:firstseg",
+      "section": "The string along the log-area"
+    },
+    {
+      "id": "def:exactdictionary",
+      "line": 4300,
+      "kind": "definition",
+      "title": "Exact torus--Weil dictionary",
+      "label": "def:exactdictionary",
+      "section": "Exact torus realizations and transfer of quadratic forms"
+    },
+    {
+      "id": "thm:transfer",
+      "line": 4312,
+      "kind": "theorem",
+      "title": "Unitary transfer of closed forms",
+      "label": "thm:transfer",
+      "section": "Exact torus realizations and transfer of quadratic forms"
+    },
+    {
+      "id": "prop:short",
+      "line": 4328,
+      "kind": "proposition",
+      "title": "Positive short",
+      "label": "prop:short",
+      "section": "Exact torus realizations and transfer of quadratic forms"
+    },
+    {
+      "id": "thm:condtransfer",
+      "line": 4340,
+      "kind": "theorem",
+      "title": "Conditional torus-to-Weil transfer",
+      "label": "thm:condtransfer",
+      "section": "Exact torus realizations and transfer of quadratic forms"
+    },
+    {
+      "id": "thm:admiss",
+      "line": 4356,
+      "kind": "theorem",
+      "title": "Admissibility of microscopic actions",
+      "label": "thm:admiss",
+      "section": "Exact torus realizations and transfer of quadratic forms"
+    },
+    {
+      "id": "prop:nogap",
+      "line": 4425,
+      "kind": "proposition",
+      "title": "No uniform gap",
+      "label": "prop:nogap",
+      "section": "Exact realizations have no uniform gap"
+    },
+    {
+      "id": "def:HPcandidate",
+      "line": 4464,
+      "kind": "definition",
+      "title": "Hilbert--P\\'olya torus candidate",
+      "label": "def:HPcandidate",
+      "section": "The model's finite-volume Hamiltonians as candidates"
+    },
+    {
+      "id": "prop:HP",
+      "line": 4478,
+      "kind": "proposition",
+      "title": "Conditional spectral route",
+      "label": "prop:HP",
+      "section": "The model's finite-volume Hamiltonians as candidates"
+    },
+    {
+      "id": "prop:count",
+      "line": 4528,
+      "kind": "proposition",
+      "title": "Counting obstruction",
+      "label": "prop:count",
+      "section": "The model's finite-volume Hamiltonians as candidates"
+    }
+  ]
+}

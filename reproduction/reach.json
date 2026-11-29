@@ -1,0 +1,43 @@
+{
+ "steps (Lambda(n)!=0, n<=12)": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11
+ ],
+ "observed endpoints = path maxima, <=12": 1029,
+ "states explored": 200000,
+ "truncated at state cap": true,
+ "integer endpoints": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "smallest non-integer endpoints": [
+  "9/2",
+  "81/16",
+  "16/3",
+  "27/5",
+  "50/9",
+  "4096/729",
+  "45/8",
+  "256/45",
+  "729/128",
+  "625/108",
+  "375/64",
+  "160/27"
+ ],
+ "t = (1/2) log q of smallest observed non-integer": 0.752039
+}

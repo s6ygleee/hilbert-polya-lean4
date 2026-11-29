@@ -1,0 +1,27 @@
+{
+  "N200_centered_head_executed": false,
+  "RH_proved": false,
+  "all_radii": false,
+  "centered_head_primitives_complete": true,
+  "checks": {
+    "full_interval_checks": 361,
+    "full_interval_orthonormality": true,
+    "offdiagonal_segment_uses_endpoint_wronskian": true,
+    "segment_entry_checks": 361,
+    "segment_gaunt_vs_direct_all_overlap": true,
+    "segment_uses_exact_rational_gaunt_coefficients": true,
+    "translation_all_coefficients_overlap": true,
+    "translation_coefficient_checks": 722,
+    "translation_uses_tridiagonal_t_recurrence": true,
+    "wronskian_fast_checks": 361,
+    "wronskian_fast_vs_gaunt_all_overlap": true
+  },
+  "effective_head_positive": false,
+  "max_degree": 18,
+  "origin_monomials_required_by_scalable_path": false,
+  "payload_sha256": "583874e8f18c801991292b9bd589cf0f129cd93971b48db21551593d985e6cc8",
+  "precision_bits": 768,
+  "run": 1042,
+  "source_sha256": "d55762be0596bc868df78b27b62edbf8f1a44145bc785d5227ea2a36cd6d66cf",
+  "status": "PASS_STABLE_LEGENDRE_TRANSLATION_AND_SEGMENT_GRAM"
+}

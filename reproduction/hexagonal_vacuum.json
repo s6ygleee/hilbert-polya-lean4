@@ -1,0 +1,30 @@
+{
+ "X": 60000,
+ "ideal-count mismatches (n <= X, checked if X <= 5000)": null,
+ "mean density of psi^{6k}, k=0..3 (k=0 -> 0.6046)": {
+  "k=0": 0.60448,
+  "k=1": 6e-05,
+  "k=2": -8e-05,
+  "k=3": 9e-05
+ },
+ "pi/(3 sqrt3)": 0.6046,
+ "mirror-even Euler factors": {
+  "2": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "3": "ramified: (1-p^-s)^-1, trivial part only",
+  "5": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "7": "split: two orbits exchanged by the mirror, trivial part (1-p^-s)^-1",
+  "11": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "13": "split: two orbits exchanged by the mirror, trivial part (1-p^-s)^-1",
+  "17": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "19": "split: two orbits exchanged by the mirror, trivial part (1-p^-s)^-1",
+  "23": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "29": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "31": "split: two orbits exchanged by the mirror, trivial part (1-p^-s)^-1",
+  "37": "split: two orbits exchanged by the mirror, trivial part (1-p^-s)^-1",
+  "41": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "43": "split: two orbits exchanged by the mirror, trivial part (1-p^-s)^-1",
+  "47": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "53": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1",
+  "59": "inert: orbit of length 2 log p, trivial part (1-p^-s)^-1, sign part (1+p^-s)^-1"
+ }
+}

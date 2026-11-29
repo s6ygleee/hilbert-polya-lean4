@@ -1,0 +1,21 @@
+{
+  "anchor_k": 10,
+  "cover_interval_count": 235,
+  "d_threshold": "[0.0024980636913273435792535083653156280530216024121771 +/- 4.57e-53]",
+  "effective_head_rank_upper_including_pole_rank_2": 17127,
+  "full_cover_measure": "371/2",
+  "markov_count_upper": "[27212.987816153693950003122508265933626201884039695 +/- 9.24e-46]",
+  "old_run994_rank_before_poles": 396924,
+  "payload_sha256": "77d04c5490dc37d48b5d1e41bc11d6f6f9d9f60fc8e74506337633f63be38a1a",
+  "rectangle_pair_count": 55225,
+  "run": 1094,
+  "scope": "This certifies the finite-codimension complement at k=10 for the resonant-set cover. It does not certify positivity of the remaining head.",
+  "selected_count_upper": "[17124.79008394577901515840802126956468509428 +/- 3.12e-39]",
+  "source_certificate_sha256": "bc96d27c1a9283c389a5b9782a96a344a373d472a8a98afc871d3a428d93615d",
+  "status": "PASS_OUTWARD_ROUNDED_RESONANT_VARIANCE_COUNT",
+  "trace": "[67.979776796066922965951033922815871250150982433870 +/- 6.43e-49]",
+  "trace2": "[25.37077827791823215075089239510357563363111 +/- 7.75e-42]",
+  "unique_antiderivative_arguments": 34077,
+  "variance": "[42.60899851814869081520014152771229561651988 +/- 5.59e-42]",
+  "variance_count_upper": "[17124.79008394577901515840802126956468509428 +/- 3.12e-39]"
+}

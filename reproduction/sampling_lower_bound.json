@@ -1,0 +1,35 @@
+{
+ "K": 60,
+ "delta = 2 gamma_1": 28.26945028346939,
+ "max gap among first K": 6.887314497036861,
+ "T1 (Trudgian criterion holds above)": 12.5,
+ "gamma_K": 163.030709687182,
+ "list covers T1": true,
+ "L_max = pi/delta": 0.11113030575719561,
+ "rows": [
+  {
+   "L": 0.02,
+   "lower bound": 0.1494593679161588,
+   "Galerkin lambda_12 (upper)": 1.798261707161574,
+   "-ln lambda upper bound": 1.900730709606032
+  },
+  {
+   "L": 0.05,
+   "lower bound": 0.06725283902543858,
+   "Galerkin lambda_12 (upper)": 0.9830416710028528,
+   "-ln lambda upper bound": 2.6992960453996067
+  },
+  {
+   "L": 0.08,
+   "lower bound": 0.017440713942672437,
+   "Galerkin lambda_12 (upper)": 0.6137560248774441,
+   "-ln lambda upper bound": 4.048947924259362
+  },
+  {
+   "L": 0.1,
+   "lower bound": 0.00222952155858062,
+   "Galerkin lambda_12 (upper)": 0.4575375836537905,
+   "-ln lambda upper bound": 6.10596826425046
+  }
+ ]
+}

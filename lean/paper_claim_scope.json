@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "scope": "Curated scope audit of all seven remark environments and nearby theorem-like prose identified in the read-only audit. This registry is deliberately not exhaustive sentence-level NLP coverage.",
+  "source": {
+    "path_from_lean_root": "../main.tex",
+    "sha256": "0e7a12756b2d8c9d0e39d70f24386b0c847fb6c27a132a07b2a350fc36aabbc3"
+  },
+  "remark_environments": [
+    {
+      "id": "remark_absorbreg",
+      "source_anchor": {
+        "line": 1456,
+        "label": "rem:absorbreg",
+        "title": "Regularized meaning of the absorption operator"
+      },
+      "claim_ids": [
+        "r1_nonpointwise",
+        "r1_regularized_quotient"
+      ]
+    },
+    {
+      "id": "remark_k_spaces",
+      "source_anchor": {
+        "line": 1544,
+        "label": null,
+        "title": "Which spaces can serve as $\\mathcal K$"
+      },
+      "claim_ids": [
+        "r2_window_jets",
+        "r2_xi_growth",
+        "r2_hw_under_rh",
+        "r2_intermediate_space"
+      ]
+    },
+    {
+      "id": "remark_after_theorem_A",
+      "source_anchor": {
+        "line": 1793,
+        "label": null,
+        "title": null,
+        "context": "immediately after thm:A"
+      },
+      "claim_ids": [
+        "r3_zhu_numeric",
+        "r3_theorem_A_scope",
+        "r3_landau_widom"
+      ]
+    },
+    {
+      "id": "remark_scope_after_theorem_B",
+      "source_anchor": {
+        "line": 1834,
+        "label": null,
+        "title": "Scope"
+      },
+      "claim_ids": [
+        "r4_certificate_extension",
+        "r4_scope_note"
+      ]
+    },
+    {
+      "id": "remark_finitefamily",
+      "source_anchor": {
+        "line": 2034,
+        "label": "rem:finitefamily",
+        "title": "Local finite reduction, not one global finite problem"
+      },
+      "claim_ids": [
+        "r5_local_dimension",
+        "r5_finite_scans",
+        "r5_candidate_routes"
+      ]
+    },
+    {
+      "id": "remark_regularity",
+      "source_anchor": {
+        "line": 4095,
+        "label": null,
+        "title": "Regularity between the entry points"
+      },
+      "claim_ids": [
+        "r6_chain_endpoint_rule",
+        "r6_endpoint_search",
+        "r6_q92_point_mass",
+        "r6_translation_norm",
+        "r6_restricted_shift_norm",
+        "r6_nonanalytic_family",
+        "r6_form_topology",
+        "r6_no_differentiability_claim"
+      ]
+    },
+    {
+      "id": "remark_after_no_uniform_gap",
+      "source_anchor": {
+        "line": 4445,
+        "label": null,
+        "title": null,
+        "context": "immediately after prop:nogap"
+      },
+      "claim_ids": [
+        "r7_coercive_necessary_condition",
+        "r7_order_one_cutoff",
+        "r7_sufficient_transfer"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "r1_nonpointwise",
+      "remark_id": "remark_absorbreg",
+      "source_anchor": {
+        "line": 1457
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "asserted; no Lean mapping",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Give a concrete Schwartz witness, convergence mode, epsilon range, and treatment of conditional cancellation."
+    },
+    {
+      "id": "r1_regularized_quotient",
+      "remark_id": "remark_absorbreg",
+      "source_anchor": {
+        "line": 1459
+      },
+      "classification": "conditional claim",
+      "formalization_required": true,
+      "current_status": "conditional; realization not formalized",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Choose one continuation or cutoff, define its weighted domain, prove closability, and verify quotient theorem on the closure."
+    },
+    {
+      "id": "r2_window_jets",
+      "remark_id": "remark_k_spaces",
+      "source_anchor": {
+        "line": 1545
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "not formalized",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define the window norm and prove continuity of every stated zero-jet evaluation."
+    },
+    {
+      "id": "r2_xi_growth",
+      "remark_id": "remark_k_spaces",
+      "source_anchor": {
+        "line": 1547
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "not formalized; function class needs sharpening",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Specify F and finite exponential type precisely; prove or qualify the Xi F obstruction and M_Xi domain claim."
+    },
+    {
+      "id": "r2_hw_under_rh",
+      "remark_id": "remark_k_spaces",
+      "source_anchor": {
+        "line": 1550
+      },
+      "classification": "conditional claim",
+      "formalization_required": true,
+      "current_status": "not formalized; thm:HP and prop:density are open",
+      "lean_declaration": "none; paper map lists thm:HP and prop:density open",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Under explicit RH and zero-counting hypotheses, prove evaluation-map density with multiplicities and identify the weighted completion."
+    },
+    {
+      "id": "r2_intermediate_space",
+      "remark_id": "remark_k_spaces",
+      "source_anchor": {
+        "line": 1552
+      },
+      "classification": "scope note",
+      "formalization_required": false,
+      "current_status": "informal classification, not a defined theorem",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "No obligation as exposition; otherwise define the topology/order, inclusions, and L2_delta realization."
+    },
+    {
+      "id": "r3_zhu_numeric",
+      "remark_id": "remark_after_theorem_A",
+      "source_anchor": {
+        "line": 1794
+      },
+      "classification": "numerical observation",
+      "formalization_required": false,
+      "current_status": "cited numerical comparison; no local replay recorded",
+      "lean_declaration": "none",
+      "evidence_artifact": "Zhu citation only; no local replay artifact recorded",
+      "outstanding_obligation": "Record trial function, version, inputs, precision, and reproducible certificate if independently verified."
+    },
+    {
+      "id": "r3_theorem_A_scope",
+      "remark_id": "remark_after_theorem_A",
+      "source_anchor": {
+        "line": 1795
+      },
+      "classification": "exposition",
+      "formalization_required": false,
+      "current_status": "description of theorem purpose",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "No separate obligation; Theorem A is tracked separately."
+    },
+    {
+      "id": "r3_landau_widom",
+      "remark_id": "remark_after_theorem_A",
+      "source_anchor": {
+        "line": 1796
+      },
+      "classification": "heuristic",
+      "formalization_required": false,
+      "current_status": "explicitly labeled heuristic",
+      "lean_declaration": "none",
+      "evidence_artifact": "Zhu citation",
+      "outstanding_obligation": "Keep heuristic and do not use as a proof premise."
+    },
+    {
+      "id": "r4_certificate_extension",
+      "remark_id": "remark_scope_after_theorem_B",
+      "source_anchor": {
+        "line": 1835
+      },
+      "classification": "certificate",
+      "formalization_required": true,
+      "current_status": "A replay report in release/certificate_log3 records all 11 stages as matching stored status/scope/checks; the archive checksum matches. This is computational certificate evidence, not Lean formalization.",
+      "lean_declaration": "none; paper map lists thm:B open",
+      "evidence_artifact": "release/certificate_log3/replay_report.json; release_zenodo/certificate_log3.tar.gz; SHA-256 39d79c714e06a8dcd533c9e014e7951c99d0a64676bd687320479560dfe7e520",
+      "outstanding_obligation": "Check same odd channel, normalization, test class, and zero-extension; replay portable outward-rounded arithmetic or formalize it."
+    },
+    {
+      "id": "r4_scope_note",
+      "remark_id": "remark_scope_after_theorem_B",
+      "source_anchor": {
+        "line": 1835
+      },
+      "classification": "scope note",
+      "formalization_required": false,
+      "current_status": "scope metadata",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "No separate obligation beyond the linked certificate claim."
+    },
+    {
+      "id": "r5_local_dimension",
+      "remark_id": "remark_finitefamily",
+      "source_anchor": {
+        "line": 2035
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "thm:C is not formalized in paper map",
+      "lean_declaration": "none; paper map lists thm:C open",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Prove radius-dependent finite reduction and dim(S_k) <= J_{a_k}+2 from stated hypotheses."
+    },
+    {
+      "id": "r5_finite_scans",
+      "remark_id": "remark_finitefamily",
+      "source_anchor": {
+        "line": 2037
+      },
+      "classification": "scope note",
+      "formalization_required": false,
+      "current_status": "logical limitation statement",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Finite endpoint checks do not establish the universal endpoint claim."
+    },
+    {
+      "id": "r5_candidate_routes",
+      "remark_id": "remark_finitefamily",
+      "source_anchor": {
+        "line": 2039
+      },
+      "classification": "scope note",
+      "formalization_required": false,
+      "current_status": "possible routes, not an exhaustive theorem",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "No obligation as possibilities; do not claim the list is exhaustive without proof."
+    },
+    {
+      "id": "r6_chain_endpoint_rule",
+      "remark_id": "remark_regularity",
+      "source_anchor": {
+        "line": 4095
+      },
+      "classification": "conditional claim",
+      "formalization_required": true,
+      "current_status": "candidate resolvent criterion; not formalized",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define the accelerant resolvent and prove the endpoint-chain criterion, controlling smooth-part interactions."
+    },
+    {
+      "id": "r6_endpoint_search",
+      "remark_id": "remark_regularity",
+      "source_anchor": {
+        "line": 4104
+      },
+      "classification": "numerical observation",
+      "formalization_required": false,
+      "current_status": "capped exact-rational search; count expressly incomplete",
+      "lean_declaration": "none",
+      "evidence_artifact": "search described in main.tex; no script hash or cap replay registered",
+      "outstanding_obligation": "Archive generator, bounds, 200000-state cap, and replay/hash for the 1029 lower bound."
+    },
+    {
+      "id": "r6_q92_point_mass",
+      "remark_id": "remark_regularity",
+      "source_anchor": {
+        "line": 4118
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "asserted; smooth-part interaction remains open",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Derive the chain coefficient and geometric sum, then prove smooth terms cannot cancel or alter the singular order."
+    },
+    {
+      "id": "r6_translation_norm",
+      "remark_id": "remark_regularity",
+      "source_anchor": {
+        "line": 4126
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "Partial: Lean proves the concrete x ↦ f(x−t) representative identity almost everywhere, translation isometry, strong continuity on Lebesgue L2, and the universal difference bound ‖T_t f−f‖₂ ≤ 2‖f‖₂. The exact operator norm 2 for t ≠ 0 remains open.",
+      "lean_declaration": "WindowWeil.Paper.Concrete.hpCore_l2_any_invariant_measure_norm",
+      "evidence_artifact": "WindowWeil/Paper/Concrete/OperatorCore.lean; AxiomAudit.lean",
+      "outstanding_obligation": "Prove the essential-supremum multiplier identity and exact operator norm 2 for distinct translations."
+    },
+    {
+      "id": "r6_restricted_shift_norm",
+      "remark_id": "remark_regularity",
+      "source_anchor": {
+        "line": 4131
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "not mapped in Lean",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define restricted shifts and prove the high-frequency packet lower bound on a bounded interval."
+    },
+    {
+      "id": "r6_nonanalytic_family",
+      "remark_id": "remark_regularity",
+      "source_anchor": {
+        "line": 4134
+      },
+      "classification": "no-go",
+      "formalization_required": true,
+      "current_status": "full family not formalized",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define the parameterized operator family and prove norm nonanalyticity; constituent-shift discontinuity alone does not exclude cancellation."
+    },
+    {
+      "id": "r6_form_topology",
+      "remark_id": "remark_regularity",
+      "source_anchor": {
+        "line": 4136
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "prop:compactshift is not formalized",
+      "lean_declaration": "none; paper map lists prop:compactshift open",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Formalize common form domain, compact embedding, V-to-V-star continuity, lower bounds, and resolvent/eigenvalue continuity."
+    },
+    {
+      "id": "r6_no_differentiability_claim",
+      "remark_id": "remark_regularity",
+      "source_anchor": {
+        "line": 4138
+      },
+      "classification": "scope note",
+      "formalization_required": false,
+      "current_status": "explicit limitation",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "No proof obligation; preserve the limitation."
+    },
+    {
+      "id": "r7_coercive_necessary_condition",
+      "remark_id": "remark_after_no_uniform_gap",
+      "source_anchor": {
+        "line": 4446
+      },
+      "classification": "conditional claim",
+      "formalization_required": true,
+      "current_status": "proved at the exact abstract spectral-bottom level",
+      "lean_declaration": "WindowWeil.Spectral.coercive_lower_le_target_upper_of_exact_bottoms",
+      "evidence_artifact": "WindowWeil/Spectral.lean",
+      "outstanding_obligation": "none"
+    },
+    {
+      "id": "r7_order_one_cutoff",
+      "remark_id": "remark_after_no_uniform_gap",
+      "source_anchor": {
+        "line": 4449
+      },
+      "classification": "no-go",
+      "formalization_required": true,
+      "current_status": "proved in the corrected quantified form by the explicit threshold theorem; fixed_higgs_coefficient_eventually_exceeds_exp and no_uniform_positive_higgs_coefficient provide the fixed-b and no-uniform companion facts",
+      "lean_declaration": "WindowWeil.Spectral.exp_neg_alpha_mul_mul_exp_lt_of_threshold",
+      "evidence_artifact": "WindowWeil/Spectral.lean",
+      "outstanding_obligation": "none"
+    },
+    {
+      "id": "r7_sufficient_transfer",
+      "remark_id": "remark_after_no_uniform_gap",
+      "source_anchor": {
+        "line": 4453
+      },
+      "classification": "conditional claim",
+      "formalization_required": true,
+      "current_status": "not established by prop:nogap",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define A_T, A_W, Phi_a, R_a and separately prove R_a >= 0; failure of equality does not imply positive transfer."
+    },
+    {
+      "id": "nearby_exact_realization_no_go",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 1442
+      },
+      "classification": "no-go",
+      "formalization_required": true,
+      "current_status": "scope needs declaration-level crosswalk",
+      "lean_declaration": "none; prop:inequiv open and prop:nogap conditional",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Specify which physical Hilbert space and exact realization are excluded; do not extend prop:nogap past its hypotheses."
+    },
+    {
+      "id": "nearby_window_rate",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 1612
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "thm:A open; width has partial kernels",
+      "lean_declaration": "partial: WindowWeil.Christoffel.ratioSet_bddBelow; christoffel; christoffel_le_test; zero_coefficient_sq_le",
+      "evidence_artifact": "manuscript cites R1_arb.py and R1_analytic.py; not replayed here",
+      "outstanding_obligation": "Prove unconditional rate and window concentration with hypotheses/constants; listed kernels do not prove thm:A."
+    },
+    {
+      "id": "nearby_quantization_values",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 1590
+      },
+      "classification": "numerical observation",
+      "formalization_required": false,
+      "current_status": "finite numerical experiment reported",
+      "lean_declaration": "none",
+      "evidence_artifact": "none recorded in Lean paper map",
+      "outstanding_obligation": "Record five zero inputs, algorithm, precision, and certified error bounds."
+    },
+    {
+      "id": "nearby_galerkin_real_zero_spectrum",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 1598
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "assertion; no Lean mapping",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define finite-window operator/domain; prove all transform zeros real and equal its self-adjoint spectrum."
+    },
+    {
+      "id": "nearby_fixed_radius_certificates",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 1841
+      },
+      "classification": "certificate",
+      "formalization_required": true,
+      "current_status": "fixed-radius positivity separate from head positivity; no complete Lean declaration",
+      "lean_declaration": "none",
+      "evidence_artifact": "main.tex reports Arb 512-bit, rho-order 210, 27225 checks and errors; portable hashes not registered here",
+      "outstanding_obligation": "Replay source-native outward-rounded certificate and separately prove form positivity; do not infer cofinality."
+    },
+    {
+      "id": "nearby_eh_equivalences",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 2049
+      },
+      "classification": "proved theorem",
+      "formalization_required": true,
+      "current_status": "thm:C open; no equivalence mapping",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define CS_k, R-prime, RG, U_a, Gram factorization; prove both directions under common explicit hypotheses."
+    },
+    {
+      "id": "nearby_affine_counterexample",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 2070
+      },
+      "classification": "no-go",
+      "formalization_required": true,
+      "current_status": "proved by an explicit symmetric affine two-block quadratic family",
+      "lean_declaration": "WindowWeil.AffineObstruction.affine_twoBlock_counterexample",
+      "evidence_artifact": "WindowWeil/AffineObstruction.lean",
+      "outstanding_obligation": "none"
+    },
+    {
+      "id": "nearby_local_gauge_obstruction",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 2070
+      },
+      "classification": "no-go",
+      "formalization_required": true,
+      "current_status": "not formalized",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define admissible local multiplier gauges and prove none realizes CS_k."
+    },
+    {
+      "id": "nearby_place_coupling_obstruction",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 2070
+      },
+      "classification": "no-go",
+      "formalization_required": true,
+      "current_status": "not formalized",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define when a place/subset carries the collar coupling and prove the impossibility."
+    },
+    {
+      "id": "nearby_per_step_loss",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 2077
+      },
+      "classification": "numerical observation",
+      "formalization_required": false,
+      "current_status": "reported estimate",
+      "lean_declaration": "none",
+      "evidence_artifact": "Appendix R4 cited; no outward-rounded replay registered",
+      "outstanding_obligation": "Provide reproducible calculation, error bounds, and domain for approximately 11.6 loss and smoothness."
+    },
+    {
+      "id": "nearby_termwise_failure",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 2070
+      },
+      "classification": "no-go",
+      "formalization_required": true,
+      "current_status": "class of termwise bounds unspecified",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "Define the method class and prove it cannot resolve the stated margin."
+    },
+    {
+      "id": "nearby_measured_margins",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 2072
+      },
+      "classification": "numerical observation",
+      "formalization_required": false,
+      "current_status": "midpoint data only, 80-100 digits",
+      "lean_declaration": "none",
+      "evidence_artifact": "table tab:collar-kappa; no outward-rounded certificate registered",
+      "outstanding_obligation": "Do not infer positivity from midpoints; provide outward-rounded interval replay for any sign claim."
+    },
+    {
+      "id": "nearby_double_exponential_residual",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 4442
+      },
+      "classification": "conditional claim",
+      "formalization_required": true,
+      "current_status": "proved in the corrected pointwise form; main.tex now states the c-epsilon debit and explicitly disclaims double-exponential operator/form-norm growth",
+      "lean_declaration": "WindowWeil.Transfer.residual_lower_bound_of_coercive_decomposition",
+      "evidence_artifact": "WindowWeil/Transfer.lean",
+      "outstanding_obligation": "none"
+    },
+    {
+      "id": "nearby_counting_necessary_filter",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 4528
+      },
+      "classification": "conditional claim",
+      "formalization_required": true,
+      "current_status": "Conditional counting obstruction fully formalized: a counting function with eventual lower bound c*E^alpha (alpha >= 5) cannot have a finite normalized E log E limit after any positive affine energy rescaling. Model-specific Weyl and zeta-counting inputs remain separate.",
+      "lean_declaration": "WindowWeil.CountingObstruction.affine_rescaling_count_conflicts_with_finite_normalized_limit",
+      "evidence_artifact": "WindowWeil/CountingObstruction.lean; AxiomAudit.lean; paper_lean_map.json",
+      "outstanding_obligation": "none"
+    },
+    {
+      "id": "nearby_working_dictionary",
+      "remark_id": null,
+      "source_anchor": {
+        "line": 4337
+      },
+      "classification": "exposition",
+      "formalization_required": false,
+      "current_status": "explicitly called a construction guide, not theorem",
+      "lean_declaration": "none",
+      "evidence_artifact": "none",
+      "outstanding_obligation": "No obligation as analogy/design guide; register actual transfer under thm:condtransfer with exact hypotheses."
+    }
+  ]
+}
