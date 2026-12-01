@@ -28,3 +28,9 @@ window scripts.
 ## License
 
 Scripts: MIT License (see `LICENSE`). Numerical results (JSON, DAT): CC BY 4.0.
+## Added 2026-12-01 (manuscript v2)
+- `l1_smooth.py`: Proposition prop:L1 (limit-free norm), both sides of (L1).
+- `strip_gram.py`, `width_test.py`: Proposition prop:stripgram (strip Gram, b-dependence, |zeta| running minima).
+- `t1_t2.py`: heat trace from zeros vs from pole + Gamma + prime orbits; Hankel test.
+- `t2_discriminate.py`: Hankel test with one zero moved off the line.
+- `zeros300.json`: first 300 positive ordinates used by these scripts.

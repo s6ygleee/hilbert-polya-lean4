@@ -1,0 +1,15 @@
+{
+ "M": 16,
+ "dk": 0.01,
+ "kmax": 15.0,
+ "L": 8.0,
+ "lhs_geometry_no_zeta": 0.017082504175276188,
+ "lhs_geometry_by_parts": 0.016996257803698355,
+ "lhs_zeta_control_same_grid": null,
+ "rhs_zero_side": 0.016999106910010837,
+ "rel_geometry_vs_zeros": 0.004905979220369356,
+ "rel_parts_vs_zeros": 0.00016760329395919537,
+ "rel_geometry_vs_zeta_control": null,
+ "max_abs_tau_difference": null,
+ "F_at_tmax_over_F0": -1.5584470053866415e-08
+}

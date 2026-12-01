@@ -87,7 +87,13 @@
         "vacuum_well_shift.py",
         "wall_near_miss.py",
         "width_parameters.py",
-        "zeta_prime_threshold.py"
+        "zeta_prime_threshold.py",
+        "l1_smooth.py",
+        "strip_gram.py",
+        "width_test.py",
+        "t1_t2.py",
+        "t2_discriminate.py",
+        "l1_geometry.py"
       ],
       "outputs": [
         "contact_neighbours.json",
@@ -105,7 +111,17 @@
         "vacuum_well_shift.json",
         "wall_near_miss.json",
         "width_parameters.json",
-        "zeta_prime_threshold.json"
+        "zeta_prime_threshold.json",
+        "zeros300.json",
+        "l1_geometry.json"
+      ],
+      "commands": [
+        "python l1_smooth.py 80",
+        "python strip_gram.py",
+        "python width_test.py",
+        "python t1_t2.py",
+        "python t2_discriminate.py",
+        "python l1_geometry.py 16 0.01 15 8 nozeta"
       ]
     },
     {
@@ -121,7 +137,8 @@
         "window_christoffel.py",
         "window_consistency.py",
         "window_slope.py",
-        "window_width.py"
+        "window_width.py",
+        "l1_geometry_diag.py"
       ],
       "outputs": [
         "breathing_sqrt_1.314_1.0_-0.828.json",
