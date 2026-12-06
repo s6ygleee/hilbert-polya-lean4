@@ -1,4 +1,4 @@
-"""RUN1101 decisive test of (L1) with a kink-free deconvolved function.
+"""Numerical check of the limit-free norm identity (L1) with a smooth deconvolved test function.
 
 Choose the transform of G as A(x) = B(x) e^{-|x|/2}, B a smooth even bump on [-2, 2]. Then
   F = P^{-1} G = FT(B)          (smooth, rapidly decaying; computed without zeros)

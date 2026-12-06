@@ -1,6 +1,6 @@
 # Hilbert–Pólya operator in the torus-node model: Lean project, reproduction scripts and certificates
 
-Repository: https://github.com/s6ygleee/hilbert-polya-lean4 (release v1.1.0). The Lean project is a partial
+Repository: https://github.com/s6ygleee/hilbert-polya-lean4 (release v1.1.1). The Lean project is a partial
 formalization: it does not prove the Riemann hypothesis or formalize the whole paper;
 `lean/paper_lean_map.json` states the status of every item.
 

@@ -93,7 +93,9 @@
         "width_test.py",
         "t1_t2.py",
         "t2_discriminate.py",
-        "l1_geometry.py"
+        "l1_geometry.py",
+        "outside_energy_check.py",
+        "everywindow_T1.py"
       ],
       "outputs": [
         "contact_neighbours.json",

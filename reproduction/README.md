@@ -34,3 +34,6 @@ Scripts: MIT License (see `LICENSE`). Numerical results (JSON, DAT): CC BY 4.0.
 - `t1_t2.py`: heat trace from zeros vs from pole + Gamma + prime orbits; Hankel test.
 - `t2_discriminate.py`: Hankel test with one zero moved off the line.
 - `zeros300.json`: first 300 positive ordinates used by these scripts.
+## Added in release v1.1.1
+- `outside_energy_check.py`: the outside-energy inequality of Remark rem:everywindow against the prolate defect.
+- `everywindow_T1.py`: the least admissible log log T_1 for the every-window lower bound of Remark rem:everywindow.

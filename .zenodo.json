@@ -1,5 +1,5 @@
 {
-  "title": "Hilbert-Polya operator in the torus-node model: partial Lean 4 formalization, reproduction scripts and interval certificates (v1.1.0)",
+  "title": "Hilbert-Polya operator in the torus-node model: partial Lean 4 formalization, reproduction scripts and interval certificates (v1.1.1)",
   "upload_type": "software",
   "description": "Code and data accompanying the paper A geometric and physical model for the Hilbert-Polya operator: the torus-node vacuum, the rate of realization and shape resonances. The paper is published separately. Contents: (1) the Lean 4 project, release v1.0.0 (Lean 4.36.0, Mathlib v4.36.0), a partial formalization whose scope is stated item by item in lean/paper_lean_map.json and in Appendix C of the paper; it does not prove the Riemann hypothesis and does not formalize the whole paper; (2) the Python reproduction scripts with their JSON results, governed by reproduction/manifest.json; (3) certificate_log3/, the outward-rounded interval certificate of odd Weil positivity on the window of half-width log 3, with a replay script and SHA-256 hashes; its large intermediate matrices, not stored in Git, are attached to the GitHub release v1.0.0 as certificate_log3.tar.gz. The paper is published separately (https://doi.org/10.5281/zenodo.24651295). Code is released under the MIT License; data and certificate files under CC BY 4.0 (see LICENSES.md).",
   "creators": [
@@ -8,7 +8,7 @@
       "orcid": "0000-0002-8993-7726"
     }
   ],
-  "version": "1.1.0",
+  "version": "1.1.1",
   "access_right": "open",
   "license": "mit",
   "keywords": [

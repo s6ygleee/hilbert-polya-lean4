@@ -1,4 +1,4 @@
-"""RUN1103 T1/T2: heat trace of D^2 from zeros vs from torus orbit data; reflection positivity."""
+"""Euclidean route: heat trace of D^2 from the zeros and from the torus orbit data; Hankel positivity tests."""
 import json, os, sys
 import numpy as np
 import mpmath as mp

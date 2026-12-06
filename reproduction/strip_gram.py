@@ -1,4 +1,4 @@
-"""RUN1102 T2: Gram matrix of normalized Szego kernels of the strip |Im z| < b at the zero ordinates.
+"""Gram matrix of normalized Szego kernels of the strip |Im z| < b at the zero ordinates.
 |G_mn| = sech(pi (gamma_m - gamma_n) / (4 b)); the full kernel has a phase, but the Gram matrix with these
 moduli and the exact phases is Hermitian: G_mn = sech(pi (gamma_m - gamma_n)/(4b)) for real points
 (the conformal factor is real and positive on the centre line). Zero ordinates cached in zeros.json.
