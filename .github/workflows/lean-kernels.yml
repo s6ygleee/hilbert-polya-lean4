@@ -1,0 +1,67 @@
+name: lean-kernel-verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    defaults:
+      run:
+        working-directory: lean
+    env:
+      ELAN_NO_UPDATE_CHECK: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install bubblewrap
+        run: sudo apt-get update && sudo apt-get install -y bubblewrap
+      - name: Install the pinned Lean toolchain
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Record tool versions
+        run: |
+          mkdir -p ../ci-receipts
+          { echo "lean-toolchain: $(cat lean-toolchain)"; lean --version; lake --version; uname -a; } | tee ../ci-receipts/versions.txt
+      - name: Restore Mathlib cache
+        run: lake exe cache get
+      - name: Build
+        run: lake build WindowWeil Solution AxiomAudit 2>&1 | tee ../ci-receipts/build.log
+      - name: Axiom audit (only propext, Quot.sound, Classical.choice allowed)
+        run: python3 scripts/check_axioms.py 2>&1 | tee ../ci-receipts/axiom-audit.log
+      - name: Kernel replay of the proof file
+        run: lake env lean Solution.lean 2>&1 | tee ../ci-receipts/kernel-replay.log
+      - name: Comparator (Challenge against Solution, paranoid)
+        run: |
+          set -o pipefail
+          lake comparator --config comparator.json --paranoid --json 2>&1 | tee ../ci-receipts/comparator.log
+      - name: Independent kernels (paranoid check)
+        run: |
+          set -o pipefail
+          lake check --paranoid --json 2>&1 | tee ../ci-receipts/paranoid-check.log
+      - name: Strict mode, all three independent kernels must report
+        run: |
+          python3 - <<'EOF'
+          import json, pathlib, sys
+          r = pathlib.Path('../ci-receipts')
+          text = (r / 'comparator.log').read_text() + '\n' + (r / 'paranoid-check.log').read_text()
+          low = text.lower()
+          found = {k: [l.strip() for l in low.splitlines() if k in l] for k in ('nanoda', 'con-leche', 'lean4lean')}
+          missing = [k for k, v in found.items() if not v]
+          (r / 'independent-kernels.json').write_text(json.dumps({'missing': missing, 'receipts': found}, indent=2) + '\n')
+          if missing:
+              sys.exit('strict verification failed: missing receipts for ' + ', '.join(missing))
+          print('nanoda, con-leche and lean4lean receipts present')
+          EOF
+      - name: Upload receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lean-kernel-receipts
+          path: ci-receipts/
