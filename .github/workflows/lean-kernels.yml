@@ -21,6 +21,15 @@ jobs:
       - uses: actions/checkout@v4
       - name: Install bubblewrap
         run: sudo apt-get update && sudo apt-get install -y bubblewrap
+      - name: Add swap space for the independent kernels
+        working-directory: .
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 24G /mnt/swapfile2
+          sudo chmod 600 /mnt/swapfile2
+          sudo mkswap /mnt/swapfile2
+          sudo swapon /mnt/swapfile2
+          free -h; df -h / /mnt
       - name: Install the pinned Lean toolchain
         run: |
           curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
