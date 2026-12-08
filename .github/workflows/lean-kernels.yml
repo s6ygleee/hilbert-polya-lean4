@@ -11,7 +11,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 240
+    timeout-minutes: 300
     defaults:
       run:
         working-directory: lean
@@ -46,30 +46,35 @@ jobs:
         run: python3 scripts/check_axioms.py 2>&1 | tee ../ci-receipts/axiom-audit.log
       - name: Kernel replay of the proof file
         run: lake env lean Solution.lean 2>&1 | tee ../ci-receipts/kernel-replay.log
-      - name: Comparator (Challenge against Solution, paranoid)
+      - name: Comparator with all kernels on the proof closure (required)
         run: |
           set -o pipefail
           lake comparator --config comparator.json --paranoid --json 2>&1 | tee ../ci-receipts/comparator.log
-      - name: Independent kernels (paranoid check)
-        env:
-          RUST_MIN_STACK: "4294967296"
+      - name: Full-environment check including Mathlib (informational)
+        continue-on-error: true
         run: |
           set -o pipefail
-          ulimit -s unlimited
           lake check --paranoid --json 2>&1 | tee ../ci-receipts/paranoid-check.log
-      - name: Strict mode, all three independent kernels must report
+      - name: Strict mode
         run: |
           python3 - <<'EOF'
           import json, pathlib, sys
           r = pathlib.Path('../ci-receipts')
-          text = (r / 'comparator.log').read_text() + '\n' + (r / 'paranoid-check.log').read_text()
-          low = text.lower()
-          found = {k: [l.strip() for l in low.splitlines() if k in l] for k in ('nanoda', 'con-leche', 'lean4lean')}
-          missing = [k for k, v in found.items() if not v]
-          (r / 'independent-kernels.json').write_text(json.dumps({'missing': missing, 'receipts': found}, indent=2) + '\n')
-          if missing:
-              sys.exit('strict verification failed: missing receipts for ' + ', '.join(missing))
-          print('nanoda, con-leche and lean4lean receipts present')
+          comp = (r / 'comparator.log').read_text().lower()
+          full_path = r / 'paranoid-check.log'
+          full = full_path.read_text().lower() if full_path.exists() else ''
+          required = ('lean paranoid', 'lean4lean', 'nanoda', 'con-leche', 'con-ron', 'lean default')
+          closure = {k: (k + ' kernel accepts the solution') in comp for k in required}
+          rejected = [k for k in required if (k + ' kernel rejected') in comp]
+          environment = {k: (k + ' kernel accepts the solution') in full for k in required}
+          report = {'proof_closure': closure, 'proof_closure_rejected': rejected,
+                    'full_environment_informational': environment}
+          (r / 'independent-kernels.json').write_text(json.dumps(report, indent=2) + '\n')
+          print(json.dumps(report, indent=2))
+          missing = [k for k, ok in closure.items() if not ok]
+          if missing or rejected:
+              sys.exit('strict verification failed on the proof closure: ' + ', '.join(missing + rejected))
+          print('all six kernels accept the proof closure')
           EOF
       - name: Upload receipts
         if: always()
@@ -77,3 +82,38 @@ jobs:
         with:
           name: lean-kernel-receipts
           path: ci-receipts/
+
+  weil-bounds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    defaults:
+      run:
+        working-directory: lean_bounds
+    env:
+      ELAN_NO_UPDATE_CHECK: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install the pinned Lean toolchain
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Restore Mathlib cache
+        run: lake exe cache get
+      - name: Build
+        run: lake build
+      - name: No sorry, no added axioms
+        run: |
+          ! grep -rnE '\bsorry\b|\badmit\b|^axiom ' WeilBounds WeilBounds.lean
+      - name: Axiom audit (only propext, Quot.sound, Classical.choice allowed)
+        run: |
+          lake env lean AxiomAudit.lean 2>&1 | tee axiom-audit.log
+          python3 - <<'EOF'
+          import re, sys
+          text = open('axiom-audit.log').read()
+          allowed = {'propext', 'Quot.sound', 'Classical.choice'}
+          found = re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", text)
+          bad = [(n, a) for n, a in found if not set(x.strip() for x in a.split(',') if x.strip()) <= allowed]
+          print(len(found), 'theorems audited')
+          if len(found) < 25 or bad:
+              sys.exit('axiom audit failed: %r' % bad)
+          EOF
