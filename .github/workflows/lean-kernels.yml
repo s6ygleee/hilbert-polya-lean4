@@ -51,8 +51,11 @@ jobs:
           set -o pipefail
           lake comparator --config comparator.json --paranoid --json 2>&1 | tee ../ci-receipts/comparator.log
       - name: Independent kernels (paranoid check)
+        env:
+          RUST_MIN_STACK: "4294967296"
         run: |
           set -o pipefail
+          ulimit -s unlimited
           lake check --paranoid --json 2>&1 | tee ../ci-receipts/paranoid-check.log
       - name: Strict mode, all three independent kernels must report
         run: |
