@@ -10,6 +10,12 @@ published separately (https://doi.org/10.5281/zenodo.24651295, and arXiv) and is
 The folder `lean_bounds/` accompanies the companion paper *Effective two-sided bounds for the smallest value of
 Weil's form on windows* (Y. Lee, 2026), which also uses the scripts in `reproduction/`.
 
+Project page: [https://s6ygleee.github.io/torus-node/hilbert-polya.html](https://s6ygleee.github.io/torus-node/hilbert-polya.html)
+(the argument in five steps, what can be checked, where to report).
+
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/s6ygleee/hilbert-polya-lean4)
+The container installs Lean, the Mathlib caches and the Python packages; then follow "Checking the results" below.
+
 ## Contents
 
 | Path | Content |
