@@ -1,0 +1,8 @@
+{
+  "name": "hilbert-polya-lean4",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "hostRequirements": { "cpus": 4, "memory": "16gb" },
+  "postCreateCommand": "pip install --quiet mpmath numpy python-flint && curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none && . $HOME/.elan/env && (cd lean && lake exe cache get) && (cd lean_bounds && lake exe cache get)",
+  "remoteEnv": { "PATH": "${containerEnv:HOME}/.elan/bin:${containerEnv:PATH}" },
+  "customizations": { "vscode": { "extensions": ["leanprover.lean4"] } }
+}
