@@ -1,11 +1,11 @@
 /-
-Lemma `lem:outside` (outside energy of band-limited functions).
+Lemma `lem:outside` (outside energy of band-limited functions, sharp exponent).
 
-The analytic inputs are hypotheses: the Poisson bound for `log |G|` of an `H²` function, Jensen's
-inequality on the two parts of the Poisson measure, the integration in `x` with Cauchy-Schwarz, and
-the Plancherel identity at height `a`. The real-variable steps between them are proved here:
-the harmonic measure bound, the weighted arithmetic-geometric mean step, the height-`a` lower bound
-and the final inequality.
+The analytic inputs are hypotheses: the Phragmen-Lindelof bound on the slit plane with Jensen's
+inequality, the explicit harmonic measure after the conformal map onto a half-plane, and the
+averaging over `b ∈ [a, a+d]` (Fubini). The real-variable steps between them are proved here:
+the bound for the integrated kernel `H`, the value of the averaged kernel, the final inequality
+and the form of the constant for `L d = 1/4`.
 -/
 import Mathlib
 
@@ -13,80 +13,73 @@ namespace WeilBounds
 
 open Real
 
-/-- The harmonic measure of `(-a, a)` seen from height `a` is at most `(2/π) arctan 1 = 1/2`. -/
-theorem harmonic_measure_half : (2 / π) * Real.arctan 1 = 1 / 2 := by
-  rw [Real.arctan_one]; field_simp; ring
+/-- The integrated harmonic-measure kernel: if `s > 1`, `η > 0` and `η² (s-1) = s+1`, then
+`H(s) = 2/(η (1+η)² (s-1)²) ≤ 1/√(2(s-1))`. -/
+theorem kernel_bound {s η : ℝ} (hs : 1 < s) (hη : 0 < η) (hη2 : η ^ 2 * (s - 1) = s + 1) :
+    2 / (η * (1 + η) ^ 2 * (s - 1) ^ 2) ≤ 1 / Real.sqrt (2 * (s - 1)) := by
+  have hs1 : 0 < s - 1 := by linarith
+  have hD : 0 < η * (1 + η) ^ 2 * (s - 1) ^ 2 := by positivity
+  have hr : 0 < Real.sqrt (2 * (s - 1)) := Real.sqrt_pos.mpr (by linarith)
+  rw [div_le_div_iff₀ hD hr]
+  have hη1 : η ^ 3 * (s - 1) ^ 2 ≤ η * (1 + η) ^ 2 * (s - 1) ^ 2 := by
+    have h1 : η ^ 2 ≤ (1 + η) ^ 2 := by nlinarith
+    have h2 := mul_le_mul_of_nonneg_left h1 (by positivity : 0 ≤ η * (s - 1) ^ 2)
+    nlinarith
+  have hsq : (2 * Real.sqrt (2 * (s - 1))) ^ 2 ≤ (η ^ 3 * (s - 1) ^ 2) ^ 2 := by
+    have h1 : (2 * Real.sqrt (2 * (s - 1))) ^ 2 = 8 * (s - 1) := by
+      rw [mul_pow, Real.sq_sqrt (by linarith)]; ring
+    have h2 : (η ^ 3 * (s - 1) ^ 2) ^ 2 = (η ^ 2 * (s - 1)) ^ 3 * (s - 1) := by ring
+    rw [h1, h2, hη2]
+    have h8 : (8 : ℝ) ≤ (s + 1) ^ 3 := by nlinarith
+    nlinarith
+  have ha : 0 ≤ 2 * Real.sqrt (2 * (s - 1)) := by positivity
+  have hb : 0 ≤ η ^ 3 * (s - 1) ^ 2 := by positivity
+  have hab : 2 * Real.sqrt (2 * (s - 1)) ≤ η ^ 3 * (s - 1) ^ 2 := by nlinarith
+  linarith
 
-/-- The weighted arithmetic-geometric mean step: if `ω_O ≥ 1/2` and `ω_O + ω_I = 1`, then
-`A^{ω_O} B^{ω_I} ≤ A^{1/2} (A + 2 ω_I B)^{1/2}` for `A, B ≥ 0`. -/
-theorem amgm_step {A B ωO ωI : ℝ} (hA : 0 ≤ A) (hB : 0 ≤ B) (hωI : 0 ≤ ωI)
-    (hωO : 1 / 2 ≤ ωO) (hsum : ωO + ωI = 1) :
-    A ^ ωO * B ^ ωI ≤ A ^ (1 / 2 : ℝ) * (A + 2 * ωI * B) ^ (1 / 2 : ℝ) := by
-  rcases hA.eq_or_lt with h0 | hApos
-  · subst h0
-    rw [Real.zero_rpow (by linarith)]
-    simp only [zero_mul]
-    positivity
-  set α := ωO - 1 / 2 with hαdef
-  have hα : 0 ≤ α := by linarith
-  have hαω : 2 * α + 2 * ωI = 1 := by linarith
-  have hsplit : A ^ ωO = A ^ (1 / 2 : ℝ) * A ^ α := by
-    rw [← Real.rpow_add hApos]; congr 1; linarith
-  have hgm : A ^ (2 * α) * B ^ (2 * ωI) ≤ 2 * α * A + 2 * ωI * B :=
-    Real.geom_mean_le_arith_mean2_weighted (by linarith) (by linarith) hA hB hαω
-  have hle : 2 * α * A + 2 * ωI * B ≤ A + 2 * ωI * B := by nlinarith
-  have hroot : A ^ α * B ^ ωI = (A ^ (2 * α) * B ^ (2 * ωI)) ^ (1 / 2 : ℝ) := by
-    rw [Real.mul_rpow (Real.rpow_nonneg hA _) (Real.rpow_nonneg hB _),
-      ← Real.rpow_mul hA, ← Real.rpow_mul hB]
-    congr 2 <;> ring
-  have hmono : (A ^ (2 * α) * B ^ (2 * ωI)) ^ (1 / 2 : ℝ) ≤ (A + 2 * ωI * B) ^ (1 / 2 : ℝ) :=
-    Real.rpow_le_rpow (by positivity) (le_trans hgm hle) (by norm_num)
-  calc A ^ ωO * B ^ ωI = A ^ (1 / 2 : ℝ) * (A ^ α * B ^ ωI) := by rw [hsplit]; ring
-    _ ≤ A ^ (1 / 2 : ℝ) * (A + 2 * ωI * B) ^ (1 / 2 : ℝ) := by
-        rw [hroot]; exact mul_le_mul_of_nonneg_left hmono (Real.rpow_nonneg hA _)
+/-- The averaged kernel: `(1/d) · √((a+d)/2) · 2√d = √(2(a+d)/d)`. -/
+theorem avg_kernel {a d : ℝ} (ha : 0 ≤ a) (hd : 0 < d) :
+    (1 / d) * (Real.sqrt ((a + d) / 2) * (2 * Real.sqrt d)) = Real.sqrt (2 * (a + d) / d) := by
+  have hA : 0 ≤ (a + d) / 2 := by positivity
+  symm
+  rw [Real.sqrt_eq_iff_mul_self_eq (by positivity) (by positivity)]
+  have h1 := Real.mul_self_sqrt hA
+  have h2 := Real.mul_self_sqrt hd.le
+  have hd0 : d ≠ 0 := hd.ne'
+  field_simp
+  have : (Real.sqrt ((a + d) / 2) * (2 * Real.sqrt d)) * (Real.sqrt ((a + d) / 2) * (2 * Real.sqrt d))
+      = 4 * (Real.sqrt ((a + d) / 2) * Real.sqrt ((a + d) / 2)) * (Real.sqrt d * Real.sqrt d) := by ring
+  nlinarith [this, h1, h2]
 
-/-- At height `a`: `∫ |φ(x+ia)|² ≥ e^{-2La}` and `|G|² = e^{-2La} |φ|²` give `∫ |G|² ≥ e^{-4La}`. -/
-theorem height_lower {Iφ IG L a : ℝ} (hφ : Real.exp (-2 * (L * a)) ≤ Iφ)
-    (hG : IG = Real.exp (-2 * (L * a)) * Iφ) : Real.exp (-4 * (L * a)) ≤ IG := by
-  have h : Real.exp (-4 * (L * a)) = Real.exp (-2 * (L * a)) * Real.exp (-2 * (L * a)) := by
-    rw [← Real.exp_add]; ring_nf
-  rw [h, hG]
-  exact mul_le_mul_of_nonneg_left hφ (Real.exp_pos _).le
+/-- Final step: if the inside and outside energies add to `1` and `In ≤ K · Out`, then
+`Out ≥ 1/(1+K)`. -/
+theorem outside_final {In Out K : ℝ} (hK : 0 ≤ K) (hsum : In + Out = 1) (hIn : In ≤ K * Out) :
+    1 / (1 + K) ≤ Out := by
+  rw [div_le_iff₀ (by linarith)]
+  nlinarith
 
-/-- Final step of Lemma `lem:outside`: from `e^{-4c} ≤ I ≤ (2ε²)^{1/2} (2ε²+2)^{1/2}` and
-`0 ≤ ε ≤ 1` we get `ε² ≥ e^{-8c}/8` (here `c = L a`). -/
-theorem outside_energy_final {ε I c : ℝ} (hε : 0 ≤ ε) (hε1 : ε ≤ 1)
-    (hI : I ≤ Real.sqrt (2 * ε ^ 2) * Real.sqrt (2 * ε ^ 2 + 2))
-    (hlow : Real.exp (-4 * c) ≤ I) :
-    Real.exp (-8 * c) / 8 ≤ ε ^ 2 := by
-  have hs : Real.sqrt (2 * ε ^ 2) = Real.sqrt 2 * ε := by
-    rw [Real.sqrt_mul (by norm_num), Real.sqrt_sq hε]
-  have h2 : Real.sqrt (2 * ε ^ 2 + 2) ≤ 2 := by
-    rw [Real.sqrt_le_left (by norm_num : (0:ℝ) ≤ 2)] <;> nlinarith
-  have hsq2 : Real.sqrt 2 ^ 2 = 2 := Real.sq_sqrt (by norm_num)
-  have hs0 : 0 ≤ Real.sqrt 2 := Real.sqrt_nonneg 2
-  have hX : I ≤ 2 * Real.sqrt 2 * ε := by
-    calc I ≤ Real.sqrt (2 * ε ^ 2) * Real.sqrt (2 * ε ^ 2 + 2) := hI
-      _ = (Real.sqrt 2 * ε) * Real.sqrt (2 * ε ^ 2 + 2) := by rw [hs]
-      _ ≤ (Real.sqrt 2 * ε) * 2 := mul_le_mul_of_nonneg_left h2 (mul_nonneg hs0 hε)
-      _ = 2 * Real.sqrt 2 * ε := by ring
-  have hexp : Real.exp (-8 * c) = Real.exp (-4 * c) * Real.exp (-4 * c) := by
-    rw [← Real.exp_add]; ring_nf
-  have hpos : 0 ≤ Real.exp (-4 * c) := (Real.exp_pos _).le
-  have hsq : Real.exp (-4 * c) * Real.exp (-4 * c) ≤ (2 * Real.sqrt 2 * ε) * (2 * Real.sqrt 2 * ε) :=
-    mul_self_le_mul_self hpos (le_trans hlow hX)
-  have h8 : (2 * Real.sqrt 2 * ε) * (2 * Real.sqrt 2 * ε) = 8 * ε ^ 2 := by
-    have : (2 * Real.sqrt 2 * ε) * (2 * Real.sqrt 2 * ε) = 4 * (Real.sqrt 2 ^ 2) * ε ^ 2 := by ring
-    rw [this, hsq2]; ring
-  rw [hexp]
-  linarith [hsq, h8]
+/-- The constant for `d = 1/(4L)`: `e^{2L(a+d)} √(2(a+d)/d) = e^{1/2} √(8La+2) e^{2La}`. -/
+theorem K_quarter {L a : ℝ} (hL : 0 < L) :
+    Real.exp (2 * L * (a + 1 / (4 * L))) * Real.sqrt (2 * (a + 1 / (4 * L)) / (1 / (4 * L)))
+      = Real.exp (1 / 2) * Real.sqrt (8 * L * a + 2) * Real.exp (2 * L * a) := by
+  have h1 : 2 * L * (a + 1 / (4 * L)) = 2 * L * a + 1 / 2 := by field_simp; ring
+  have h2 : 2 * (a + 1 / (4 * L)) / (1 / (4 * L)) = 8 * L * a + 2 := by field_simp; ring
+  rw [h1, h2, Real.exp_add]; ring
 
-/-- Lemma `lem:outside` from its named analytic inputs, for `‖φ‖ = 1` and `c = L a`:
-the outside energy `ε²` satisfies `ε² ≥ e^{-8La}/8`. -/
-theorem outside_energy {ε Iφ IG L a : ℝ} (hε : 0 ≤ ε) (hε1 : ε ≤ 1)
-    (hCS : IG ≤ Real.sqrt (2 * ε ^ 2) * Real.sqrt (2 * ε ^ 2 + 2))
-    (hφ : Real.exp (-2 * (L * a)) ≤ Iφ) (hG : IG = Real.exp (-2 * (L * a)) * Iφ) :
-    Real.exp (-8 * (L * a)) / 8 ≤ ε ^ 2 :=
-  outside_energy_final hε hε1 hCS (height_lower hφ hG)
+/-- Lemma `lem:outside` from its named analytic input, for `‖φ‖ = 1`: if the energy `In` inside
+`(-a, a)` and the energy `Out` outside add to `1`, and the averaged slit-plane bound
+`In ≤ e^{2L(a+d)} √(2(a+d)/d) · Out` holds, then `Out ≥ 1/(1 + e^{2L(a+d)} √(2(a+d)/d))`. -/
+theorem outside_energy {In Out L a d : ℝ} (hsum : In + Out = 1)
+    (havg : In ≤ Real.exp (2 * L * (a + d)) * Real.sqrt (2 * (a + d) / d) * Out) :
+    1 / (1 + Real.exp (2 * L * (a + d)) * Real.sqrt (2 * (a + d) / d)) ≤ Out :=
+  outside_final (by positivity) hsum havg
+
+/-- The form used later, with `L d = 1/4`. -/
+theorem outside_energy_quarter {In Out L a : ℝ} (hL : 0 < L) (hsum : In + Out = 1)
+    (havg : In ≤ Real.exp (2 * L * (a + 1 / (4 * L)))
+        * Real.sqrt (2 * (a + 1 / (4 * L)) / (1 / (4 * L))) * Out) :
+    1 / (1 + Real.exp (1 / 2) * Real.sqrt (8 * L * a + 2) * Real.exp (2 * L * a)) ≤ Out := by
+  have h := outside_energy hsum havg
+  rwa [K_quarter hL] at h
 
 end WeilBounds

@@ -1,36 +1,49 @@
-"""Constants of the effective lower bound for lambda(L) on every window, under RH (Remark rem:everywindow).
+"""Constants of the effective lower bound for lambda(L) on every window, under RH (Corollary cor:everywindow).
 
-For parameters kappa > 0, theta in (0,1) and a window half-width L, the proposition needs a height T_1
-above which every interval [t, t+delta] contains an ordinate, where
-    m     = least even integer >= 4 L (1+kappa) T_1 + 1/2 log(2T_1+delta) + 1/2 log(1+L) + log(1/theta) + 4,
-    B     = L + 2 e m / (kappa T_1),     delta = pi (1-theta) / B.
-Gap criterion (under RH, Simonic: |S(t)| <= 0.96 log t / loglog t for t >= 2 pi):
-an interval (t, t+delta] contains an ordinate if
-    F(t) = delta (1/2 log(t/2pi) - 1/t^2)/pi - 1.92 log(t+delta)/loglog t > 0,
-using theta(t+delta)-theta(t) >= delta min theta' and theta'(t) >= 1/2 log(t/2pi) - 1/t^2 (t >= 10).
-F(T_1) > 0 implies delta loglog T_1 > 3.84 pi, hence F' > 0 on [T_1, oo) and F > 0 there.
-We work with x = loglog T_1 (T_1 = exp(exp(x))) in mpmath, find the least admissible x on a grid of L
-and check the clean bound x <= c L + c0 used in the paper. Also checks theta'(t) >= ... on [10, 1e4].
+Proposition prop:everywindow with the Kaiser-Bessel cutoff: for kappa > 0, eps, eps_K in (0,1) and T_1,
+    c = L (1+kappa) T_1,  E = 1/(1 + e^{1/2} sqrt(8c+2) e^{2c}),
+    alpha >= 4 with 2.0101 e^2 sqrt(alpha) log((2+eps_K)/eps_K) e^{-2 alpha} <= (pi eps^2 E/(24 L T_1))^{1/2},
+    B = L + 4 alpha (1+eps_K)/(kappa T_1),  delta = pi (1-eps)/B,
+and the bound lambda(L) >= pi eps^2 E/(4 delta) holds if every interval [t, t+delta], t >= T_1, contains an
+ordinate. Gap criterion (under RH, Simonic: |S(t)| <= 0.96 log t / loglog t for t >= 2 pi):
+    F(t) = delta (1/2 log(t/2pi) - 1/t^2)/pi - 1.92 log(t+delta)/loglog t > 0.
+We work with x = loglog T_1 and alpha = c/2 + log T_1 (the choice of the corollary), find the least
+admissible x on a grid of L, and check the clean bound x = 12.2 L + 6. Also checks theta'(t) >= ... on
+[10, 1e4].
 Usage: python everywindow_T1.py
 """
 import mpmath as mp
 
 mp.mp.dps = 40
-KAPPA, THETA = mp.mpf(30), mp.mpf('0.03')
-C_SLOPE, C0 = 93, 6
+KAPPA, EPS, EPSK = mp.mpf(30), mp.mpf('0.03'), mp.mpf('0.001')
+C_SLOPE, C0 = mp.mpf('12.2'), 6
 
 
-def admissible(L, x, kappa=KAPPA, theta=THETA):
+def admissible(L, x):
     L, x = mp.mpf(L), mp.mpf(x)
     logT = mp.e ** x
     iT = mp.exp(-logT)  # 1/T_1, never forming T_1 itself
-    # m <= 4L(1+kappa)T_1 + r, r = ceil slack; so m/T_1 <= 4L(1+kappa) + r/T_1
-    r = (mp.log(3) + logT) / 2 + mp.log(1 + L) / 2 + mp.log(1 / theta) + 6
-    B = L + 2 * mp.e * (4 * L * (1 + kappa) + r * iT) / kappa
-    delta = mp.pi * (1 - theta) / B
+    # alpha/T_1 = c/(2 T_1) + log T_1 / T_1, c/T_1 = L (1 + kappa)
+    alpha_over_T = L * (1 + KAPPA) / 2 + logT * iT
+    B = L + 4 * alpha_over_T * (1 + EPSK) / KAPPA
+    delta = mp.pi * (1 - EPS) / B
     lhs = delta * ((logT - mp.log(2 * mp.pi)) / 2 - iT ** 2) / mp.pi
     rhs = mp.mpf('1.92') * (logT + mp.log1p(delta * iT)) / x
-    return lhs > rhs, B / L, delta
+    return lhs > rhs, B / L
+
+
+def alpha_condition(L, x):
+    """log of (right side / left side) of the alpha condition for alpha = c/2 + log T_1; must be >= 0."""
+    L, x = mp.mpf(L), mp.mpf(x)
+    logT = mp.e ** x
+    logc = mp.log(L * (1 + KAPPA)) + logT
+    # c = e^{logc}; alpha = c/2 + logT. Work with logs, using log E >= -2c - log(1 + 1.65 (8c+2)).
+    c = mp.e ** logc
+    alpha = c / 2 + logT
+    log_lhs = mp.log(mp.mpf('2.0101')) + 2 + mp.log(alpha) / 2 + mp.log(mp.log((2 + EPSK) / EPSK)) - 2 * alpha
+    logE = -2 * c - mp.log(1 + mp.mpf('1.65') * (8 * c + 2))
+    log_rhs = (mp.log(mp.pi * EPS ** 2) + logE - mp.log(24 * L) - logT) / 2
+    return log_rhs - log_lhs
 
 
 def least_x(L):
@@ -58,12 +71,13 @@ def check_theta_prime():
 
 if __name__ == '__main__':
     print('min over t in [10,1e4] of theta\'(t) - (1/2 log(t/2pi) - 1/t^2):', mp.nstr(check_theta_prime(), 5))
-    print(' L       least loglog T1   c*L+c0   B/L      ok')
+    print(' L       least loglog T1   12.2L+6   B/L      gap ok   alpha ok')
     ok_all = True
     for L in [0.05, 0.1, 0.2, 0.3, 0.5, 0.75, 1, 1.5, 2, 3, 5, 10, 20, 50]:
         x = least_x(L)
         bound = C_SLOPE * L + C0
-        ok = admissible(L, bound)[0]
-        ok_all &= ok
-        print(f'{L:6}  {mp.nstr(x, 8):>14}  {bound:8.2f}  {mp.nstr(admissible(L, bound)[1], 6):>7}  {ok}')
-    print('all admissible at x = %d L + %d:' % (C_SLOPE, C0), ok_all)
+        ok, BL = admissible(L, bound)
+        aok = alpha_condition(L, bound) >= 0
+        ok_all &= ok and aok
+        print(f'{L:6}  {mp.nstr(x, 8):>14}  {mp.nstr(bound, 6):>8}  {mp.nstr(BL, 6):>7}  {ok}  {aok}')
+    print('all admissible at x = 12.2 L + 6:', ok_all)

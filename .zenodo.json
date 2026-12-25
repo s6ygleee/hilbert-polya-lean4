@@ -1,14 +1,14 @@
 {
-  "title": "Hilbert-Polya operator in the torus-node model: partial Lean 4 formalization, reproduction scripts and interval certificates (v1.2.0)",
+  "title": "Hilbert-Polya operator in the torus-node model: partial Lean 4 formalization, reproduction scripts and interval certificates (v1.3.0)",
   "upload_type": "software",
-  "description": "Code and data accompanying the paper A geometric and physical model for the Hilbert-Polya operator: the torus-node vacuum, the rate of realization and shape resonances. The paper is published separately. Contents: (1) the Lean 4 project, release v1.0.0 (Lean 4.36.0, Mathlib v4.36.0), a partial formalization whose scope is stated item by item in lean/paper_lean_map.json and in Appendix C of the paper; it does not prove the Riemann hypothesis and does not formalize the whole paper; (2) the Python reproduction scripts with their JSON results, governed by reproduction/manifest.json; (3) certificate_log3/, the outward-rounded interval certificate of odd Weil positivity on the window of half-width log 3, with a replay script and SHA-256 hashes; its large intermediate matrices, not stored in Git, are attached to the GitHub release v1.0.0 as certificate_log3.tar.gz. The paper is published separately (https://doi.org/10.5281/zenodo.24651295). Code is released under the MIT License; data and certificate files under CC BY 4.0 (see LICENSES.md).",
+  "description": "Code and data accompanying the paper A geometric and physical model for the Hilbert-Polya operator: the torus-node vacuum, the rate of realization and shape resonances (https://doi.org/10.5281/zenodo.24651294), and its companion paper Explicit lower bounds for the smallest value of Weil's form on every window (https://doi.org/10.5281/zenodo.25623313). Version 1.3.0 extends lean_bounds/, the Lean 4 project WeilBounds for the companion paper, by the Kaiser-Bessel cutoff, the barrier proposition, the lower bound for the width and the elementary steps of the double-exponential lower bound (Theorem D); the corollary now proves the gap condition for all t >= T1. Analytic inputs and certified numerical values enter as hypotheses; the axiom audit covers 45 declarations and admits only propext, Quot.sound and Classical.choice, and there is no sorry. It also adds the reproduction scripts kaiser_check.py and barrier_check.py. lean/ and certificate_log3/ are unchanged from release 1.2.0. Contents: (1) the Lean 4 project lean/ (Lean 4.36.0, Mathlib v4.36.0), a partial formalization whose scope is stated item by item in lean/paper_lean_map.json; it does not prove the Riemann hypothesis and does not formalize the whole paper; (2) lean_bounds/, the Lean 4 project WeilBounds, as above; (3) the Python reproduction scripts with their JSON results, governed by reproduction/manifest.json; (4) certificate_log3/, the outward-rounded interval certificate of odd Weil positivity on the window of half-width log 3, with a replay script and SHA-256 hashes; its large intermediate matrices are included here as certificate_log3.tar.gz. Code is released under the MIT License; data and certificate files under CC BY 4.0 (see LICENSES.md).",
   "creators": [
     {
       "name": "Lee, Youngik (Tom)",
       "orcid": "0000-0002-8993-7726"
     }
   ],
-  "version": "1.2.0",
+  "version": "1.3.0",
   "access_right": "open",
   "license": "mit",
   "keywords": [

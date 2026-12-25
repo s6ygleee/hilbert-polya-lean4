@@ -1,5 +1,9 @@
 import WeilBounds.OutsideEnergy
+import WeilBounds.Kaiser
 import WeilBounds.Sampling
 import WeilBounds.EveryWindow
 import WeilBounds.Corollary
+import WeilBounds.Barrier
+import WeilBounds.WidthLower
 import WeilBounds.TheoremA
+import WeilBounds.TheoremD

@@ -114,6 +114,6 @@ jobs:
           found = re.findall(r"'([^']+)' depends on axioms: \[([^\]]*)\]", text)
           bad = [(n, a) for n, a in found if not set(x.strip() for x in a.split(',') if x.strip()) <= allowed]
           print(len(found), 'theorems audited')
-          if len(found) < 25 or bad:
+          if len(found) < 45 or bad:
               sys.exit('axiom audit failed: %r' % bad)
           EOF
