@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and discussion
+    url: https://github.com/s6ygleee/torus-node/discussions
+    about: Ask about the model, the proofs or how to start.
+  - name: Starter tasks and credit
+    url: https://www.levakuda.com/torus-node/for-researchers.html
+    about: Tasks with time estimates, open problems and how contributions are credited.
