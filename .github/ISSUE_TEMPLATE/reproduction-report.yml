@@ -1,0 +1,48 @@
+name: Reproduction report
+description: Report a build, axiom audit, certificate or numerical reproduction, pass or fail.
+title: "[Reproduction] "
+labels: ["verification"]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What you reproduced
+      description: For example the full verifier, one certificate directory, Theorem A.
+    validations: {required: true}
+  - type: input
+    id: revision
+    attributes:
+      label: Tag or commit
+      description: Output of `git rev-parse HEAD`.
+    validations: {required: true}
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, CPU and RAM, Lean/Python/Node versions.
+    validations: {required: true}
+  - type: textarea
+    id: commands
+    attributes:
+      label: Commands run
+      render: text
+    validations: {required: true}
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options: ["Passed", "Failed", "Partly passed"]
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The last 50 lines here; attach the full log as a file.
+      render: text
+    validations: {required: true}
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Credit
+      options:
+        - label: Acknowledge me by name or handle in the release notes.

@@ -1,0 +1,28 @@
+name: Error or gap
+description: A Lean statement that does not match the paper, a missing premise, or a wrong number.
+title: "[Error] "
+labels: ["bug"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Where
+      description: Lean declaration and file, or paper item (lean/paper_lean_map.json).
+    validations: {required: true}
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or missing
+      description: Quote the statement and explain the mismatch, missing premise or error.
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: A counterexample, computation, Lean snippet or reference.
+  - type: checkboxes
+    id: credit
+    attributes:
+      label: Credit
+      options:
+        - label: Acknowledge me by name or handle.
