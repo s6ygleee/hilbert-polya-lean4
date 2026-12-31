@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the paper it accompanies."
+title: "Hilbert-Polya operator in the torus-node model: partial Lean 4 formalization, reproduction scripts and interval certificates"
+type: software
+authors:
+  - family-names: "Lee"
+    given-names: "Youngik (Tom)"
+    orcid: "https://orcid.org/0000-0002-8993-7726"
+version: "1.3.0"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.24657362"
+license: MIT
+repository-code: "https://github.com/s6ygleee/hilbert-polya-lean4"
+url: "https://www.levakuda.com/torus-node/hilbert-polya.html"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24657362"
+    description: "Concept DOI of all releases (resolves to the latest)"
+  - type: doi
+    value: "10.5281/zenodo.25585868"
+    description: "Release v1.3.0"
+keywords:
+  - Hilbert-Polya operator
+  - Riemann zeta function
+  - Weil positivity
+  - Lean 4
+  - interval arithmetic
+  - torus-node model
+preferred-citation:
+  type: article
+  title: "A geometric and physical model for the Hilbert-Polya operator: the torus-node vacuum, the rate of realization and shape resonances"
+  authors:
+    - family-names: "Lee"
+      given-names: "Youngik (Tom)"
+      orcid: "https://orcid.org/0000-0002-8993-7726"
+  year: 2026
+  doi: "10.5281/zenodo.24651294"
+  publisher:
+    name: "Zenodo"
+references:
+  - type: article
+    title: "Explicit lower bounds for the smallest value of Weil's form on every window"
+    authors:
+      - family-names: "Lee"
+        given-names: "Youngik (Tom)"
+    year: 2026
+    doi: "10.5281/zenodo.25623313"
